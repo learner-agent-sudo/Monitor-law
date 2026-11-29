@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-11-28T03:33:50.815Z",
+  "checked": "2026-11-29T02:40:20.742Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -20,7 +20,7 @@
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
       "ok": true,
-      "found": 32,
+      "found": 25,
       "read": 100,
       "error": null
     },
@@ -29,7 +29,7 @@
       "name": "European Data Protection Supervisor",
       "type": "official",
       "ok": true,
-      "found": 2,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -38,7 +38,7 @@
       "name": "CNIL (France)",
       "type": "official",
       "ok": true,
-      "found": 3,
+      "found": 2,
       "read": 10,
       "error": null
     },
@@ -64,17 +64,17 @@
       "id": "federal-register",
       "name": "Federal Register",
       "type": "official",
-      "ok": false,
-      "found": 0,
-      "read": 0,
-      "error": "unexpected response shape"
+      "ok": true,
+      "found": 2,
+      "read": 2,
+      "error": "1 of 3 queries failed: unexpected response shape"
     },
     {
       "id": "ftc",
       "name": "Federal Trade Commission",
       "type": "official",
       "ok": true,
-      "found": 3,
+      "found": 2,
       "read": 10,
       "error": null
     },
@@ -92,7 +92,7 @@
       "name": "Congress bills (GovInfo)",
       "type": "official",
       "ok": true,
-      "found": 100,
+      "found": 83,
       "read": 100,
       "error": null
     },
@@ -101,7 +101,7 @@
       "name": "California Attorney General",
       "type": "official",
       "ok": true,
-      "found": 4,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -137,7 +137,7 @@
       "name": "Inside Privacy (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -173,7 +173,7 @@
       "name": "Hunton Privacy & Information Security Law",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -191,7 +191,7 @@
       "name": "Debevoise Data Blog",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 200,
       "error": null
     },
@@ -200,7 +200,7 @@
       "name": "Global Policy Watch (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 2,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -209,7 +209,7 @@
       "name": "Law.asia",
       "type": "analysis",
       "ok": true,
-      "found": 10,
+      "found": 6,
       "read": 10,
       "error": null
     },
@@ -218,8 +218,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 24,
-      "read": 24,
+      "found": 23,
+      "read": 23,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 22,
-      "read": 22,
+      "found": 31,
+      "read": 31,
       "error": null
     },
     {
@@ -236,8 +236,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 121,
-      "read": 121,
+      "found": 95,
+      "read": 95,
       "error": null
     }
   ],
@@ -255,6 +255,21 @@
       "jurisdiction": "India",
       "kind": "legislation",
       "summary": "India Inc tightens third-party vendor checks over data breach liability ahead of DPDP Act deadline",
+      "summaryBy": "source"
+    },
+    {
+      "id": "a36c4f23425c",
+      "track": "privacy",
+      "title": "Global Privacy Assembly tells AI agent makers privacy law already applies",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ0tiUllZMnFjTjE4MUl4XzdFTUdaVi1ScXpldU9kTTZDd2xxV28wUnN0NzgyYXRqX04xajlmQkh1X3ctR2ZXVE5jY2RVM21Hb2FySmxJLTI5RDItMHdmWlU0RUNaWlhuOGhCZDF0ZnpvVkwzeUI1VXVkU0o3ZF9wNjE3WHpPTU54RDNJX0tKMkFrNV93akE?oc=5",
+      "source": "PPC Land",
+      "sourceType": "news",
+      "published": "2026-11-28",
+      "found": "2026-11-29",
+      "region": "asia",
+      "jurisdiction": "Asia",
+      "kind": "legislation",
+      "summary": "Global Privacy Assembly tells AI agent makers privacy law already applies",
       "summaryBy": "source"
     },
     {
