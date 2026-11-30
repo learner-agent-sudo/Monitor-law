@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-11-29T02:40:20.742Z",
+  "checked": "2026-11-30T02:59:04.206Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -11,7 +11,7 @@
       "name": "European Commission (Digital Strategy)",
       "type": "official",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -74,7 +74,7 @@
       "name": "Federal Trade Commission",
       "type": "official",
       "ok": true,
-      "found": 2,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -92,7 +92,7 @@
       "name": "Congress bills (GovInfo)",
       "type": "official",
       "ok": true,
-      "found": 83,
+      "found": 36,
       "read": 100,
       "error": null
     },
@@ -101,7 +101,7 @@
       "name": "California Attorney General",
       "type": "official",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -146,7 +146,7 @@
       "name": "Inside Global Tech (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -200,7 +200,7 @@
       "name": "Global Policy Watch (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -209,7 +209,7 @@
       "name": "Law.asia",
       "type": "analysis",
       "ok": true,
-      "found": 6,
+      "found": 7,
       "read": 10,
       "error": null
     },
@@ -218,8 +218,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 23,
-      "read": 23,
+      "found": 22,
+      "read": 22,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 31,
-      "read": 31,
+      "found": 21,
+      "read": 21,
       "error": null
     },
     {
@@ -236,12 +236,57 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 95,
-      "read": 95,
+      "found": 80,
+      "read": 80,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "76126994e1ee",
+      "track": "privacy",
+      "title": "Hackers have AI, but does Hong Kong’s privacy law have teeth?",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkxIeFo4eHh5RVJLNDRad2lMY1VtMWVORGV0VE1pWkdtT3ZoaFNLLWFBa1ZPc1pzb2dJNUlTTDZhRUtiaVJnZmNleXZEWUFrRGdoMVAxY1hmVmhVWV84bExOaFRDTGVfWkRtbE1yaEotQmVFV1o5SVcxM3E0TWxFZHJBTnhDbXhRdmhFZ25sMDRlTl9vUUFhZC1RdTRzcTh6bUdaWEhlT0JWU01NVVZtazktR2LSAbQBQVVfeXFMT2Znb3lEc0x1MjRReGVGekItWHlEQkl2MWpPRk91elNNaS1yd0c1UUFUSVd4ZGFiNGZJNnk2Yk1wMGtscm5OVmFXM2tVQUNBSmNsM2xRd3pObTRnWENQQm1hYXg5TEU3U1N0enJaUWczamNTMGd1MG9CVUNibGRiV0ZfYzlPbThaOVQ4eG9RU2p4dWhuYWFUX1JsMncxVElLTS0yQkRtR1ZVd21xM2hhTlZpNm1z?oc=5",
+      "source": "South China Morning Post",
+      "sourceType": "news",
+      "published": "2026-11-30",
+      "found": "2026-11-30",
+      "region": "asia",
+      "jurisdiction": "Hong Kong",
+      "kind": "legislation",
+      "summary": "Hackers have AI, but does Hong Kong’s privacy law have teeth?",
+      "summaryBy": "source"
+    },
+    {
+      "id": "3d9da80418a1",
+      "track": "privacy",
+      "title": "GDPR Enforcement 2026 Record Fines Mean: A Cost and Action Plan for Founders",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWs2d1I1a1NvQTc5UU15b25GMjlaMFJLc0lyM2VFOVlSdXVEOXFIR2NXSmNsTXlJanFpbGZmbHBXd3JrcXJuYVcxS205SG82dmNNaG9nR0Zpb1VBZUw3ck12QUY0U3ZCNmdhdE1tR2d4R01MOGJ5MkRJWkNIXzBTUEI0WWRuVlRJNmJIZWoxLUl4dw?oc=5",
+      "source": "Global Advisory Experts",
+      "sourceType": "news",
+      "published": "2026-11-29",
+      "found": "2026-11-30",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "enforcement",
+      "summary": "GDPR Enforcement 2026 Record Fines Mean: A Cost and Action Plan for Founders",
+      "summaryBy": "source"
+    },
+    {
+      "id": "a0e9f8b73e7e",
+      "track": "privacy",
+      "title": "Finance world resets for data privacy rules, faces DPDP compliance test",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQenlad3lkYzhQMW1CUWh5WXNJVVJSSzgtUldLQ0E4UF9SMHJKUXNXbU9IN0hNVy1xY3FfTjhvQk9ydTR5VnRucnlFUzEwVTJhNVFZR1VzRGg5WWtiZkZHemxkSGpEeWdpQkxQc2FCajFXckVMbGlBYm9MV0wtOWktLXJsOWVDSGdhRkMwajQ2N2lMRzdyMUxOQlVkNmRYM3NxZ2RXS0FyZFFaVUdSOU55WXFfN29kcDh1QUt0R3U4OE1RTDdXRjd5SUlOZHFmX3pGcGs40gHYAUFVX3lxTE9rR3BEajg5aGJNaWJvLUpfMlltOUN4Nk5xLVJPOFVNOG1aSnpnSHk3ZW9iVEd6WU1VVmhCV1RhRG9hNUJqM0dGQlVEcXlzcW1ZU1NvRnJSSTZlQlBoT3Riai1qa19Bckd4NDBFREVSdkptcFljV0ZackFVeDFZeHhRS3lrdm4wbDlhT3A3MlZ6TlM5MmYyMndBTDVZNTdXWm43QWd2OXkwNmVfeUJoX0RmSGNyeWZ0TEVjRzF6Wm5sblJoT2tnVFpCX2E1ZGZJeVRNaktkdU5hdw?oc=5",
+      "source": "Business Standard",
+      "sourceType": "news",
+      "published": "2026-11-29",
+      "found": "2026-11-30",
+      "region": "asia",
+      "jurisdiction": "India",
+      "kind": "regulation",
+      "summary": "Finance world resets for data privacy rules, faces DPDP compliance test",
+      "summaryBy": "source"
+    },
     {
       "id": "3dfb3acbbb28",
       "track": "privacy",
@@ -270,6 +315,36 @@
       "jurisdiction": "Asia",
       "kind": "legislation",
       "summary": "Global Privacy Assembly tells AI agent makers privacy law already applies",
+      "summaryBy": "source"
+    },
+    {
+      "id": "07ddd95ed75c",
+      "track": "privacy",
+      "title": "DPDP Act: AI Training Commercial Research Definition Gap",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVFp4NlJHWHgwSWtUYjlua0Rmem9BOXBTaHViaC1EQ0c3RzFqS1ZBa2RsanI0VzdsZVlneFBSbUg0ZDRIeHRRUU9KOTdDbEFMd0NIX0ExWll4TkxBZzZzSXhxNmFUcTFBQlhvbFFqd3ZpbWU4WnBOaXBOM3BQdllyNHFQVlFZQUxUWUUteGxUd1FNYWEyRmc4SmRoemtib1Y2SnllV1c0VS11NHNNRU9xR3RkeHZCdVhjTlJBaVY2OTgza29na1E?oc=5",
+      "source": "Wansom AI",
+      "sourceType": "news",
+      "published": "2026-11-28",
+      "found": "2026-11-30",
+      "region": "asia",
+      "jurisdiction": "India",
+      "kind": "legislation",
+      "summary": "DPDP Act: AI Training Commercial Research Definition Gap",
+      "summaryBy": "source"
+    },
+    {
+      "id": "410e723d99a1",
+      "track": "privacy",
+      "title": "Illinois county court portal hit by cybersecurity incident, officials say personal data not compromised",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPUTVJY0dNa0hqbFJseGRLNUVPYVlsVExJVXpneUVvN2VEYWxRSzJKTV81TkYwcTNqOXJNWk5vNzRreERvdUtmSUtNenV2d2ZVa1AzREJjZ0xYeEFTZkxxYUs0X0Y2dG03cXVQaDNvems4aExIZnFZM1J1eXhQM25WdlhZR0xGY1JfSUpHM3Z6eVZEanJuVGpXN3B6cjRmQjdNa0ljUlJRdkxQNnFNdVRFSlQ2MDlzRFRVTS1RS0tnR0dJSkd4OEc4UDdIS3Z0LVl2R3lacERrc3JUMmtCazlISlFERFBwNmN0aTZXbEJ6TTctenpRWTFJNnJxTHBZaFBncDBVVmtJTjlUUQ?oc=5",
+      "source": "Hindustan Times",
+      "sourceType": "news",
+      "published": "2026-11-28",
+      "found": "2026-11-30",
+      "region": "us",
+      "jurisdiction": "Illinois",
+      "kind": "court",
+      "summary": "Illinois county court portal hit by cybersecurity incident, officials say personal data not compromised",
       "summaryBy": "source"
     },
     {
@@ -390,6 +465,21 @@
       "jurisdiction": "India",
       "kind": "legislation",
       "summary": "DPDP Act and GDPR: What global enterprises need to know about data privacy",
+      "summaryBy": "source"
+    },
+    {
+      "id": "c90aa636772b",
+      "track": "privacy",
+      "title": "Is AI Hiring Safe Under the Data Privacy Act? Eight Steps Philippine Employers Should Take",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jNzhxeTV4SEZ6cTN1VUZIc2UxY0VWRXUtSzZxMUk2VTlOb1RXRlM0LW1Md1hQQjMzRTg5WnprcVc2OFdvQjIwcmJLT0treGwwRlZPRllNQ3VqRnhHZmFqZjNROEI2ejZlaFo0TnRzRWh0VllNSFNNbnhVdw?oc=5",
+      "source": "Dugout Philippines",
+      "sourceType": "news",
+      "published": "2026-11-27",
+      "found": "2026-11-30",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "Is AI Hiring Safe Under the Data Privacy Act? Eight Steps Philippine Employers Should Take",
       "summaryBy": "source"
     },
     {
