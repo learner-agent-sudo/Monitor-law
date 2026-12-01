@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-11-30T02:59:04.206Z",
+  "checked": "2026-12-01T10:13:51.714Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -11,7 +11,7 @@
       "name": "European Commission (Digital Strategy)",
       "type": "official",
       "ok": true,
-      "found": 0,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -20,7 +20,7 @@
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
       "ok": true,
-      "found": 25,
+      "found": 24,
       "read": 100,
       "error": null
     },
@@ -29,7 +29,7 @@
       "name": "European Data Protection Supervisor",
       "type": "official",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -38,7 +38,7 @@
       "name": "CNIL (France)",
       "type": "official",
       "ok": true,
-      "found": 2,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -57,7 +57,7 @@
       "type": "official",
       "ok": true,
       "found": 0,
-      "read": 670,
+      "read": 671,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "name": "Congress bills (GovInfo)",
       "type": "official",
       "ok": true,
-      "found": 36,
+      "found": 33,
       "read": 100,
       "error": null
     },
@@ -101,7 +101,7 @@
       "name": "California Attorney General",
       "type": "official",
       "ok": true,
-      "found": 0,
+      "found": 2,
       "read": 10,
       "error": null
     },
@@ -164,7 +164,7 @@
       "name": "Privacy Matters (DLA Piper)",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -182,7 +182,7 @@
       "name": "Privacy World (Squire Patton Boggs)",
       "type": "analysis",
       "ok": true,
-      "found": 0,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -191,7 +191,7 @@
       "name": "Debevoise Data Blog",
       "type": "analysis",
       "ok": true,
-      "found": 0,
+      "found": 1,
       "read": 200,
       "error": null
     },
@@ -209,7 +209,7 @@
       "name": "Law.asia",
       "type": "analysis",
       "ok": true,
-      "found": 7,
+      "found": 10,
       "read": 10,
       "error": null
     },
@@ -218,8 +218,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 22,
-      "read": 22,
+      "found": 46,
+      "read": 46,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 21,
-      "read": 21,
+      "found": 22,
+      "read": 22,
       "error": null
     },
     {
@@ -236,12 +236,72 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 80,
-      "read": 80,
+      "found": 113,
+      "read": 113,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "7a2681363215",
+      "track": "privacy",
+      "title": "Reddit Users Turn to Forums for Privacy Law Advice",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPenBKYVdiTzVkV2tlRVB5TllROTFnUE90SkNTTHZtVGhFXzFxdWUzQmlSaE91R3hzbUdTa0kzVDFZTnRmenBJQ1U0clYtRUlTeFQydi1RRDJfWFZFb1lrbGEtZWFxWXRwTVRkR2FlT2ppSURRN3lSWnhZMDFkaFpTcm12QVctWWN5?oc=5",
+      "source": "Wisevoter",
+      "sourceType": "news",
+      "published": "2026-12-01",
+      "found": "2026-12-01",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "legislation",
+      "summary": "Reddit Users Turn to Forums for Privacy Law Advice",
+      "summaryBy": "source"
+    },
+    {
+      "id": "b318c81c255b",
+      "track": "privacy",
+      "title": "Hong Kong to consult lawmakers on privacy law amendments Dec. 21",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORVQ5RGJFdWI3RTNqbld4eFlfYXVyQ2hDRnFza29DOEh3U092WVpLU00xZzhsRTRzN1ZhR1c0V0V1MVdGWlFsUnJCWF90ZWl2UXh3NzZ3Yy15RnRiWU1YMDdLQ0FvXzF1SmVaODBQdmpmbkU0bFR1cDdKajZ0T0RvNzlmSG8tVTJlVU4xUEVUVzFxbmpCUTZmeVFVenhodEhKaHFzUFNzT05tZ2NmUlN3bno4VUs5Yk1PUnNwWkQwTFVZa1VWWDlF0gFaQVVfeXFMTTd3bVVIcE1rbE91UzUxT0JhWnF0alFTNGl4amdISGtQT0dnVTU5cFRXMGZ3VTBuM09UZ1RqUEIycTA3cm1GYW02NXBzQXloeXh2UWQwSUwtT0Jn?oc=5",
+      "source": "MLex",
+      "sourceType": "news",
+      "published": "2026-12-01",
+      "found": "2026-12-01",
+      "region": "asia",
+      "jurisdiction": "Hong Kong",
+      "kind": "legislation",
+      "summary": "Hong Kong to consult lawmakers on privacy law amendments Dec. 21",
+      "summaryBy": "source"
+    },
+    {
+      "id": "16948267bcc0",
+      "track": "privacy",
+      "title": "DPDP Act Compliance North India: A Founder's Budget, Timeline and Operating Plan",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObFpMbWdVc0kyWGdxSXJfTE4wbDBmUm1iUjJ6dGxYRW9MbHdWSWQ5Q1FCVExTQzFQUmNtNW9Lem4tOUstVU5WYnhJMjZrUHF6YjRrMS1OTWpsQ3BJeGpwMlI4NVBUaGkwSVRJTGRjMEZCcGFKUVlIWWl2MHJKYnVIVnlSLTIxMGdkLV8wU19rOA?oc=5",
+      "source": "Global Advisory Experts",
+      "sourceType": "news",
+      "published": "2026-12-01",
+      "found": "2026-12-01",
+      "region": "asia",
+      "jurisdiction": "India",
+      "kind": "legislation",
+      "summary": "DPDP Act Compliance North India: A Founder's Budget, Timeline and Operating Plan",
+      "summaryBy": "source"
+    },
+    {
+      "id": "cc71f116183d",
+      "track": "privacy",
+      "title": "SMEs fear cost of Hong Kong’s proposed data breach reporting rules",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcUVrem5Ma2RHSEtqa283REdPdzJrXzdaa3dqSzBIaXEwd3hpWDMyQzRBaWdLODhPUENYYnBJQzN4MHljUVE2czlvWUM0Mmt4OGR3MVZBdkpPSmpyZXRFcS1Sd25DRXl6c09fX1FuaF91b0lmeF9uRzdubENFSmNXdVAybjZTTW5EdXdyVjlGdnh5UTMwLWxPZzZXRTNRaGVlWDdadXN5YkRUSjFqOGxQdmNaYmwzNGtZODlRb1dUY9IBvwFBVV95cUxOcUVrem5Ma2RHSEtqa283REdPdzJrXzdaa3dqSzBIaXEwd3hpWDMyQzRBaWdLODhPUENYYnBJQzN4MHljUVE2czlvWUM0Mmt4OGR3MVZBdkpPSmpyZXRFcS1Sd25DRXl6c09fX1FuaF91b0lmeF9uRzdubENFSmNXdVAybjZTTW5EdXdyVjlGdnh5UTMwLWxPZzZXRTNRaGVlWDdadXN5YkRUSjFqOGxQdmNaYmwzNGtZODlRb1dUYw?oc=5",
+      "source": "South China Morning Post",
+      "sourceType": "news",
+      "published": "2026-12-01",
+      "found": "2026-12-01",
+      "region": "asia",
+      "jurisdiction": "Hong Kong",
+      "kind": "regulation",
+      "summary": "SMEs fear cost of Hong Kong’s proposed data breach reporting rules",
+      "summaryBy": "source"
+    },
     {
       "id": "76126994e1ee",
       "track": "privacy",
@@ -255,6 +315,96 @@
       "jurisdiction": "Hong Kong",
       "kind": "legislation",
       "summary": "Hackers have AI, but does Hong Kong’s privacy law have teeth?",
+      "summaryBy": "source"
+    },
+    {
+      "id": "876ff2c2473b",
+      "track": "privacy",
+      "title": "2026 Year in Review: Video Privacy Protection Act Litigation Trends",
+      "url": "https://www.privacyworld.blog/2026/11/2026-year-in-review-video-privacy-protection-act-litigation-trends/",
+      "source": "Privacy World (Squire Patton Boggs)",
+      "sourceType": "analysis",
+      "published": "2026-11-30",
+      "found": "2026-12-01",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "I. Introduction Nearly four decades after its enactment, the federal Video Privacy Protection Act (VPPA), 18 U.S.C. § 2710, remains one of the most actively litigated privacy statutes in the U.S. 2026 was a notable year in this area of law, as the plaintiff’s bar continued to bring putative class a…",
+      "summaryBy": "source"
+    },
+    {
+      "id": "6711e8fbc2bd",
+      "track": "privacy",
+      "title": "Durov says Spain is investigating Telegram over an alleged breach of EU data protection rules",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX1p1TU1NbmEyVVAzM1F6QnhpOC1wUTlJOW5CaG1iSTZvaC1mcGw3LVktR3Q0VXRlTzNjSk54ZWZ4MUhwMmJodGR6Rm9rU3E3OWViNVZHdm9QLURpVUhYVV9XcXVRVXhxU3lNbVZOelNnaFVvQ1NGTGE4TURXeXVuRmNmS3RhQXhUSWM5SU1YWjV2d3VSaXRBZzJUTlJVNEdHMkVWSVFVclhkaVRNTGpxLW5JNF9GS2N2WW9lZ2FlSUxUY0hOVllTNTd30gHPAUFVX3lxTFBjSTA4TXJsTGs3SVplVHZELUxPVXR4eUhvUUtVNGh5eXp5bk1UTnRiN3FXZTJsQ0ZKVXJzdWRSaFlINUxkcFA3ci1Gb2RsUm5RRjlocFVpcGJRVjRickJWS3NlSkV4Q3ZRaW1ub3R3MjdjTkFQRXZibk5YZ2Jhb0FJZzdhdkppYkViaDF6d2pnVXBHbkhGVkh1Yk44WTI3bjRubHFwZDBrMHJnT0k5U3ZmMU9hdE1talF5bDlSMllCR0lxQkRWMHVsNHcxbDRaNA?oc=5",
+      "source": "Meduza",
+      "sourceType": "news",
+      "published": "2026-11-30",
+      "found": "2026-12-01",
+      "region": "eu",
+      "jurisdiction": "Spain",
+      "kind": "regulation",
+      "summary": "Durov says Spain is investigating Telegram over an alleged breach of EU data protection rules",
+      "summaryBy": "source"
+    },
+    {
+      "id": "245c1116ffed",
+      "track": "privacy",
+      "title": "SH&P Contributes To Latham & Watkins’ 2026 Comparison Of Egypt’s Data Protection Law And The GDPR",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcl9teXFhSkdUU0xkNldoODZXM3BLdnVMR2x2ZlZ1UnlpbGM3WDVET29uOEwwV1Y2MjhyNGtIY2ZmM3BDd2lwejhfVlNYN3d4WGJzdUpUVm1qUm16UFhWWVJhZkNwRnF6VHN1cjExTlZKTjNOMDFRaHBoRVF2VktVN3pRRXZGNlNfQ2FSbkk0ekhmcmVuZEJjMUVpcWNZNnBHQXprdml6anV2WnkyOVJzSkJKSXBnZC1lT0E2dG5sa1RMRkpMczBDSmtqaTZHTVBQZ2JnTUxSaC1pUzE5YnpzOGtlNWhVVTFs?oc=5",
+      "source": "Legal 500",
+      "sourceType": "news",
+      "published": "2026-11-30",
+      "found": "2026-12-01",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "legislation",
+      "summary": "SH&P Contributes To Latham & Watkins’ 2026 Comparison Of Egypt’s Data Protection Law And The GDPR",
+      "summaryBy": "source"
+    },
+    {
+      "id": "1c065ab90d56",
+      "track": "privacy",
+      "title": "The DPDP regulatory landmine - The case for defensible compliance",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOalQxams2RldjYnhVQ1JBUWx2aWN4MldmWERlanNTNDlQY3hiR0lVeWR1WWE1YjFYY1UwVHJ5QUpiYXRYRFJNM0pWZzJiQjBFWDFtVE9sdzNLRV84dW0wYjliRVpiQTRRaWt5SXBUdUhWWUFjcFFxMm1Dd1gyU2lUUlFQYWlEai1iMVExWU1MeF9rdWtKX2pqTHM2a2dMckVDbHN5U1JDWXBockpTZ095QzF30gG_AUFVX3lxTFBFU0t1R0tjOHdpWTFPeGV6anBycEJ0T0VaMGZHSGRoNlV2dVBNZXNvQVhWbE9TWGFCa0R4TExJeEZySFZveW9HRlRpbjZJZVZYX0VVSlR0eVgza0F0Ny1wd2lISE5sbWpsRTZJSWlEc3l6NUlIQk9iRlZMZjJRUDVzVUl5UkFyZzJXemxQdG9kMWNTMmtvV0tFWUQ2QXFoa2lYQm1SZ1RnU29LVVVqZkpwaDUyNW8wNkZTRFlIaEZJ?oc=5",
+      "source": "Bar and Bench",
+      "sourceType": "news",
+      "published": "2026-11-30",
+      "found": "2026-12-01",
+      "region": "asia",
+      "jurisdiction": "India",
+      "kind": "other",
+      "summary": "The DPDP regulatory landmine - The case for defensible compliance",
+      "summaryBy": "source"
+    },
+    {
+      "id": "a2cc60b81d66",
+      "track": "privacy",
+      "title": "Coupang privacy fine exposes Korea-U.S. regulatory clash",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc0xNbVZnaFh4SWtJOGJSZUdkWU1NRnE1emh4MjdhV3Q2UHZlSjU4OHh1RkdHeElRNGh5RzVYd1BmRWhITUJkZlJOOWhxYnc4RVl5V2w0bXpOWmdpWVhaaDdtSVJua0pUZ3RkbHRpUG1VZ054TmtkeVpSNzhqLUdpYVNUZWhpUkJyRnpvMlc1UWpCVEJTWVB1VVFHOGNkWU42SFE?oc=5",
+      "source": "디지털투데이",
+      "sourceType": "news",
+      "published": "2026-11-30",
+      "found": "2026-12-01",
+      "region": "asia",
+      "jurisdiction": "South Korea",
+      "kind": "enforcement",
+      "summary": "Coupang privacy fine exposes Korea-U.S. regulatory clash",
+      "summaryBy": "source"
+    },
+    {
+      "id": "5166d4ae7c2d",
+      "track": "privacy",
+      "title": "Why Hong Kong Data Hacks Keep Spiking While Privacy Fines Stay Tiny",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbngxYnIwdWdRbFRUUzFMUE1NYzNDUWd6clVPeDh2Si1zamVHNXRHY2M2NzU1NEoxVjJ2TUpZWTNpcGM1bUVQSGtWLVNJTGdGTXpBVWRGSFVyQmJMdzRveXJ3UzNIeE1oY2MwMklDX1hfcjVqRklGZDd5MGx3SzNqbWV1Z28yWk9LQUE?oc=5",
+      "source": "ИФЗ РАН",
+      "sourceType": "news",
+      "published": "2026-11-30",
+      "found": "2026-12-01",
+      "region": "asia",
+      "jurisdiction": "Hong Kong",
+      "kind": "enforcement",
+      "summary": "Why Hong Kong Data Hacks Keep Spiking While Privacy Fines Stay Tiny",
       "summaryBy": "source"
     },
     {
@@ -345,6 +495,21 @@
       "jurisdiction": "Illinois",
       "kind": "court",
       "summary": "Illinois county court portal hit by cybersecurity incident, officials say personal data not compromised",
+      "summaryBy": "source"
+    },
+    {
+      "id": "82f54c052361",
+      "track": "privacy",
+      "title": "Ray-Ban Meta privacy lawsuit: the vzbv's two tracks",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YUExDWi1qc0JNN2JTUENPbUxtR0hCNVFvY1R1WlNoUC1IN2tZdlhCVWVCbzlYY3NmTUFBc2F0LU1oZ1lMbUZZdVdrSkFpT2ZCQVBqNWQ1U1d1SzV3dTBNLURnVDJrWnBtOXpOTUdPeVRUNnFxdUpkZkpuWDE?oc=5",
+      "source": "NeoTeo",
+      "sourceType": "news",
+      "published": "2026-11-28",
+      "found": "2026-12-01",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "court",
+      "summary": "Ray-Ban Meta privacy lawsuit: the vzbv's two tracks",
       "summaryBy": "source"
     },
     {
@@ -480,6 +645,21 @@
       "jurisdiction": "United States",
       "kind": "legislation",
       "summary": "Is AI Hiring Safe Under the Data Privacy Act? Eight Steps Philippine Employers Should Take",
+      "summaryBy": "source"
+    },
+    {
+      "id": "5cb37a19f414",
+      "track": "privacy",
+      "title": "Meta’s Italian fine spotlights legal risk from mismatched EU privacy laws",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUmpYQ2p6d0YzQThOWktkSXpxSkpXMjNJcHk3NjVqWHJicDNDQVF4T3BVYUtFR3c1QXVYMGpWZTY0cFNwVlZldnJQWjQ1eGFucFhuN1JDU2luaDgyOVA2OFA5Mm83LUFMQnFBaGhBVGNrczhYZGdwZlVaS1A0dURIZHJZdXdjeHZrWmYzaWoxdTJhdVFNUkM2REl2RUhfN0tPMXpqVXRocWx6aHIwaGFnVXNPWGxzdFXSAVpBVV95cUxPQVVMS0hYelpuQjR1MHZjYzhsX3A1LXNYNVpsM1h5cm4xZlIyVmF6cW16UkkzN3dEa0NHbURjMHFDRWpVWGhNV241czlJZnF5UVVaWVYxRjY5UUE?oc=5",
+      "source": "MLex",
+      "sourceType": "news",
+      "published": "2026-11-27",
+      "found": "2026-12-01",
+      "region": "eu",
+      "jurisdiction": "Italy",
+      "kind": "enforcement",
+      "summary": "Meta’s Italian fine spotlights legal risk from mismatched EU privacy laws",
       "summaryBy": "source"
     },
     {
