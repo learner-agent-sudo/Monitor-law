@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-12-01T10:13:51.714Z",
+  "checked": "2026-12-02T17:02:38.118Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -11,7 +11,7 @@
       "name": "European Commission (Digital Strategy)",
       "type": "official",
       "ok": true,
-      "found": 1,
+      "found": 3,
       "read": 10,
       "error": null
     },
@@ -20,7 +20,7 @@
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
       "ok": true,
-      "found": 24,
+      "found": 40,
       "read": 100,
       "error": null
     },
@@ -29,7 +29,7 @@
       "name": "European Data Protection Supervisor",
       "type": "official",
       "ok": true,
-      "found": 0,
+      "found": 4,
       "read": 10,
       "error": null
     },
@@ -38,7 +38,7 @@
       "name": "CNIL (France)",
       "type": "official",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -57,7 +57,7 @@
       "type": "official",
       "ok": true,
       "found": 0,
-      "read": 671,
+      "read": 673,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "name": "Federal Trade Commission",
       "type": "official",
       "ok": true,
-      "found": 0,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -83,7 +83,7 @@
       "name": "NIST",
       "type": "official",
       "ok": true,
-      "found": 0,
+      "found": 1,
       "read": 40,
       "error": null
     },
@@ -92,7 +92,7 @@
       "name": "Congress bills (GovInfo)",
       "type": "official",
       "ok": true,
-      "found": 33,
+      "found": 58,
       "read": 100,
       "error": null
     },
@@ -101,7 +101,7 @@
       "name": "California Attorney General",
       "type": "official",
       "ok": true,
-      "found": 2,
+      "found": 5,
       "read": 10,
       "error": null
     },
@@ -200,7 +200,7 @@
       "name": "Global Policy Watch (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 0,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -218,8 +218,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 46,
-      "read": 46,
+      "found": 24,
+      "read": 24,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 22,
-      "read": 22,
+      "found": 24,
+      "read": 24,
       "error": null
     },
     {
@@ -236,12 +236,42 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 113,
-      "read": 113,
+      "found": 92,
+      "read": 92,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "4a870f67f178",
+      "track": "privacy",
+      "title": "Biometric features in smart glasses could trigger AI Act rules, EU commissioner warns",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNekZrYzJSX0kyN2o2aTE4VnlCYTdnQ0ktNXpITjVQeUE5YVk4TGtNT1l1dW5LX0NpeF9WN28zUlF5aUJEdWQ2VDVjQVhyREp1OGN0VXlRbHViSkhLQmJmWnpHcDFDbjdFUjg2ZXRaVmVfZWExemFyZkJ3b3pNaWpNQWdVWVJ0M1BOdjB3eVFfdnFod2VHV1VILVlVaGZkc25IVWREMW8zS080RHo2MThsM1lKSThVdWpXQXhEWVhCM3Y?oc=5",
+      "source": "Biometric Update",
+      "sourceType": "news",
+      "published": "2026-12-02",
+      "found": "2026-12-02",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "legislation",
+      "summary": "Biometric features in smart glasses could trigger AI Act rules, EU commissioner warns",
+      "summaryBy": "source"
+    },
+    {
+      "id": "43b7d604311d",
+      "track": "privacy",
+      "title": "New privacy law | Companies will face stricter rules on the personal data they collect in this state",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNmdNOU9XVWgzT3M5cXJobkFZUUdPenBlbEViVTB5M202OW9yakVIWi0zU0ZlZmlGTXpibGRLWlNSWk1PTmJ6TVpuMHRFYmNXX1owZkgySkV2bHZPd1pBb3FXZ3E3TzVPVUYyWG9jYU9GSUkwc1MtdkdGaElpR1JMWGRvZ1ppeU5jbmNKVjJDNEV1LUdvbGZna2h6SjNPYlBSLVNBc1d3NUdzUFZVMmRTaGlfZ3RuRFpqUGtEaUxMTmM2bzFNRmtwcFc0NjFkUQ?oc=5",
+      "source": "El Cronista",
+      "sourceType": "news",
+      "published": "2026-12-02",
+      "found": "2026-12-02",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "New privacy law | Companies will face stricter rules on the personal data they collect in this state",
+      "summaryBy": "source"
+    },
     {
       "id": "7a2681363215",
       "track": "privacy",
@@ -300,6 +330,81 @@
       "jurisdiction": "Hong Kong",
       "kind": "regulation",
       "summary": "SMEs fear cost of Hong Kong’s proposed data breach reporting rules",
+      "summaryBy": "source"
+    },
+    {
+      "id": "3c0636957b2e",
+      "track": "privacy",
+      "title": "Thin Paperwork Now A Liability: EDPB Tightens The Rules On One Of GDPR's Most Misused Clauses",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU3BRX1hmbG5sTGpDdTB2Q0hjRGRkRlRYMEdyS2pYRmJ5YTNZSjZhRzlmSm4tcHAyTU53Zy1BWHVmNjdlUENpdXJaMnFYNmJrQ1VyemFhWC1UeHVtTGFrNXUzUTdGN2lHeWVKYVl6ajhNTlpMbDZvZ21rNjE2aEVPdHQyZU0xalpUSXdZMy1veV9uUlI2RDE2OWVnR0x6S2FYcGRaSzRrMGxyWTBHcnF0b1pLQlR0MWtlWFpfOA?oc=5",
+      "source": "London Insider",
+      "sourceType": "news",
+      "published": "2026-12-01",
+      "found": "2026-12-02",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "regulation",
+      "summary": "Thin Paperwork Now A Liability: EDPB Tightens The Rules On One Of GDPR's Most Misused Clauses",
+      "summaryBy": "source"
+    },
+    {
+      "id": "e057bd3c2089",
+      "track": "privacy",
+      "title": "Flurry of Privacy Enforcement Actions Highlights Importance of Website Privacy Controls",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR0gyVzluM25EMkYySWZVWUtwZWJLeFZGSGJVQXBtS2RFY2tXZWp6VnRkT0JBUHRqQWpJMEl4UDlQS3FTbDBzU1NUam91aFJ1LW4za0VxdFA2WlJVanBBbmVqTjZEZFJkWlBNVkVoZWVaR2dwVTBIUGd6UGJiYlNpcXVNMFp0QUU?oc=5",
+      "source": "JD Supra",
+      "sourceType": "news",
+      "published": "2026-12-01",
+      "found": "2026-12-02",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "enforcement",
+      "summary": "Flurry of Privacy Enforcement Actions Highlights Importance of Website Privacy Controls",
+      "summaryBy": "source"
+    },
+    {
+      "id": "8b107247f678",
+      "track": "privacy",
+      "title": "Polaris Fined Over Opt-Out Failures In First Minnesota Privacy Act Action",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORUhBRVJRcHlQTmdHT0xBQmZfSEtiZExQaC03eEZMTzZzenplRUtvQXNGeXh1UXFITE8zS3R6U2Y3VzlzR3NFSThvaktEb2txaEhDMW1kdk9UbE91Rk55SndMRHFuU2FVVXNsTWlPTlhyVDFzS2ZXQ1RBUUtXNW1TcEMyTm1KdlN6UzhIYWhSaS1ZbHZuemFaMVpQUHB2aXc5T3RLc3c3dTNhMDlzSDRMY005SjVUcEFUR3BNTVktcmlWeXRmVVpaQ0h2c3BkQQ?oc=5",
+      "source": "Legal 500",
+      "sourceType": "news",
+      "published": "2026-12-01",
+      "found": "2026-12-02",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "enforcement",
+      "summary": "Polaris Fined Over Opt-Out Failures In First Minnesota Privacy Act Action",
+      "summaryBy": "source"
+    },
+    {
+      "id": "edef5e750513",
+      "track": "privacy",
+      "title": "Hong Kong plans mandatory data breach reporting law after wave of cyberattacks",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZGNWblQ2WXZhQmtMOVBkdWtwRVJzWFdXbVRHVVdHRGNRZHlPWGxsZzJvS1Zzb1Z2Z1doZUpSV040Rm5vTWZNVDFjd21LYVVYNVpCTWRiMTI5a2NTNzJYTVZ6YnhMenNRZk5QNTJqOHR0eVVPUTE3eW1pYWU0Uzh1dTJYU204QXZuZi1KX2pxSUhSNWUzZTU0RUdaeHZIc2FSM2R2a3ZnUS1IeDF5WENueVdEUQ?oc=5",
+      "source": "Hong Kong Free Press HKFP",
+      "sourceType": "news",
+      "published": "2026-12-01",
+      "found": "2026-12-02",
+      "region": "asia",
+      "jurisdiction": "Hong Kong",
+      "kind": "legislation",
+      "summary": "Hong Kong plans mandatory data breach reporting law after wave of cyberattacks",
+      "summaryBy": "source"
+    },
+    {
+      "id": "0acf43b32c1f",
+      "track": "privacy",
+      "title": "Indian Firms Lag on Data Minimisation for DPDP Act: PwC",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZE40TEc2UUZmeWZWbWsxeFBORXMxb1h1b2hqdWQtQWlwSUtlcE9wcVladk83cmFNdFY3d3VSMm1uQmpudXRVVHZEd0tUREhsQnZjcGpoQm1zQWp3VkplLUJoSzBueURWR3hhM1FNVk8yS3lEUnF0a1J2djUwbjRKZG9PaG5aa0lDM1J0SzBwbW1leEVkZEwtTTVZMmZUWkV4T1g1ZC13LXNjQdIBrwFBVV95cUxNS0MzQXpSSjRkNHZwSXV2UndmQ05Wa29jenRyT0txRnZ1OWp6Rk45Y2h5V1hBVGRjSU1ZT1phcF9icW1xaGZ2UWNhX0N5TXR4aTVnbHY5bjBhVU1TU3VjX2xrTUFuRUxFaFZpVzQ0MVotbmh1M2xRb2w1VW8tM19iaGRSRXNEc2dWNTkyVmFDRU80Y3g4TnZnZHlMR01tZlJ4SzJVRGIxaERWZHYyWXJZ?oc=5",
+      "source": "Rediff Money",
+      "sourceType": "news",
+      "published": "2026-12-01",
+      "found": "2026-12-02",
+      "region": "asia",
+      "jurisdiction": "India",
+      "kind": "legislation",
+      "summary": "Indian Firms Lag on Data Minimisation for DPDP Act: PwC",
       "summaryBy": "source"
     },
     {
@@ -405,6 +510,21 @@
       "jurisdiction": "Hong Kong",
       "kind": "enforcement",
       "summary": "Why Hong Kong Data Hacks Keep Spiking While Privacy Fines Stay Tiny",
+      "summaryBy": "source"
+    },
+    {
+      "id": "b170aeb1fbbb",
+      "track": "privacy",
+      "title": "Data Privacy in 2027: TikTok, Facebook, and US Laws",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1veUlkSVRud2VfYWliTDFnNmhlWl8yRDgzenA5bnhjRDMyTEpocXJ2MXlwRWh5MmdyYmNKNWVTNTFWY1A3QURqRWFyRFhDbXUwUEFOeXBXdjFkZw?oc=5",
+      "source": "Coursera",
+      "sourceType": "news",
+      "published": "2026-11-30",
+      "found": "2026-12-02",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "Data Privacy in 2027: TikTok, Facebook, and US Laws",
       "summaryBy": "source"
     },
     {
