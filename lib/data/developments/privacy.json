@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-12-02T17:02:38.118Z",
+  "checked": "2026-12-03T21:12:49.092Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -20,7 +20,7 @@
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
       "ok": true,
-      "found": 40,
+      "found": 54,
       "read": 100,
       "error": null
     },
@@ -38,7 +38,7 @@
       "name": "CNIL (France)",
       "type": "official",
       "ok": true,
-      "found": 0,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -57,7 +57,7 @@
       "type": "official",
       "ok": true,
       "found": 0,
-      "read": 673,
+      "read": 674,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "name": "Federal Trade Commission",
       "type": "official",
       "ok": true,
-      "found": 1,
+      "found": 5,
       "read": 10,
       "error": null
     },
@@ -92,7 +92,7 @@
       "name": "Congress bills (GovInfo)",
       "type": "official",
       "ok": true,
-      "found": 58,
+      "found": 93,
       "read": 100,
       "error": null
     },
@@ -101,7 +101,7 @@
       "name": "California Attorney General",
       "type": "official",
       "ok": true,
-      "found": 5,
+      "found": 8,
       "read": 10,
       "error": null
     },
@@ -128,7 +128,7 @@
       "name": "Future of Privacy Forum",
       "type": "analysis",
       "ok": true,
-      "found": 0,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -137,7 +137,7 @@
       "name": "Inside Privacy (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 0,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -155,7 +155,7 @@
       "name": "Data Protection Report (Norton Rose Fulbright)",
       "type": "analysis",
       "ok": true,
-      "found": 0,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -182,7 +182,7 @@
       "name": "Privacy World (Squire Patton Boggs)",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 2,
       "read": 10,
       "error": null
     },
@@ -218,8 +218,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 24,
-      "read": 24,
+      "found": 59,
+      "read": 59,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 24,
-      "read": 24,
+      "found": 26,
+      "read": 26,
       "error": null
     },
     {
@@ -242,6 +242,66 @@
     }
   ],
   "items": [
+    {
+      "id": "883086845d52",
+      "track": "privacy",
+      "title": "EDPB Makes Automated Decision-Making in Recruitment a 2027 Enforcement Priority",
+      "url": "https://www.insideprivacy.com/data-privacy/edpb-makes-automated-decision-making-in-recruitment-a-2027-enforcement-priority/",
+      "source": "Inside Privacy (Covington)",
+      "sourceType": "analysis",
+      "published": "2026-12-03",
+      "found": "2026-12-03",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "regulation",
+      "summary": "The European Data Protection Board (“EDPB”) has selected automated decision-making (“ADM”) in recruitment as the focus of its 2027 Coordinated Enforcement Framework (“CEF”) action. The initiative will in particular examine compliance with Article 22 of the General Data Protection Regulation (“GDPR”…",
+      "summaryBy": "source"
+    },
+    {
+      "id": "58dc69c01f89",
+      "track": "privacy",
+      "title": "No Opt-Out November: CalPrivacy and California OAG Lodge $7.5 Million in Fines for Opt-Out Failures over Three-Week Span",
+      "url": "https://www.privacyworld.blog/2026/12/no-opt-out-november-calprivacy-and-california-oag-lodge-7-5-million-in-fines-for-opt-out-failures-over-three-week-span/",
+      "source": "Privacy World (Squire Patton Boggs)",
+      "sourceType": "analysis",
+      "published": "2026-12-03",
+      "found": "2026-12-03",
+      "region": "us",
+      "jurisdiction": "California",
+      "kind": "enforcement",
+      "summary": "Companies with websites and/or apps that use third-party advertising cookies, pixels, SDKs, or other tracking technologies should take note: California regulators are reviewing the process for and testing whether opt-outs actually work, and a “Do Not Sell or Share My Personal Information” link or a…",
+      "summaryBy": "source"
+    },
+    {
+      "id": "aa75222fc2b5",
+      "track": "privacy",
+      "title": "Cyberattacks put Hong Kong's data protection law reform back on the agenda",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbTEzSlZucnpJcllzYlJxRjFJazZ6bmdYOEtwaTlXY05GTFVwd2xiM1plRTJsNWhranFzNWtVRi1WRUQteHlTMHFOT2wyQ1NZV044eU5JSGVncGFJSzFLWF8wQ3lueXhoQVZ6bHo0Qi14ZTAtdG0yeHVCanJpLU95S0M4VmxDSlc5SHpSNVF2V0dVTGZiZWVSVkExd1RXcmt3Qm1QMXJCb2hlVnpmVWc?oc=5",
+      "source": "Hogan Lovells Cadwalader",
+      "sourceType": "news",
+      "published": "2026-12-03",
+      "found": "2026-12-03",
+      "region": "asia",
+      "jurisdiction": "Hong Kong",
+      "kind": "legislation",
+      "summary": "Cyberattacks put Hong Kong's data protection law reform back on the agenda",
+      "summaryBy": "source"
+    },
+    {
+      "id": "a9abf4e333f7",
+      "track": "privacy",
+      "title": "Montana on the Brain, Again: Proposed Neural Privacy Changes for Neurotech Companies",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHVGSHNTUktXODdPWU9hcEVGYUFNU040RWhlQ3ZDclJMUGx3dW5HWXFCTFRBQVpQZ3JUQXlmSkFoV2F1aWstQjhuQnlueTZVdzZ6QzVTSDdwMWlqeHAteDNNNXNXRFJXaUFvTFJsZF9oMEh1a2RNbUVrU1NsUU5yRnZMMWQ?oc=5",
+      "source": "JD Supra",
+      "sourceType": "news",
+      "published": "2026-12-03",
+      "found": "2026-12-03",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "other",
+      "summary": "Montana on the Brain, Again: Proposed Neural Privacy Changes for Neurotech Companies",
+      "summaryBy": "source"
+    },
     {
       "id": "4a870f67f178",
       "track": "privacy",
@@ -270,6 +330,36 @@
       "jurisdiction": "United States",
       "kind": "legislation",
       "summary": "New privacy law | Companies will face stricter rules on the personal data they collect in this state",
+      "summaryBy": "source"
+    },
+    {
+      "id": "a1b0f3ad1e0a",
+      "track": "privacy",
+      "title": "Vinted shadow bans test EU privacy disclosure duties before top court",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNODY3cGxXdFkwSTNHczRVV3dMQUZ2NzQ1WHFBNXZwUktSMkFzdUdhaW1Za1I0QUVmTEZsbm1sNUYxaUkxVW0tRVh0NVRsZnR3X0puNTRBMmF4UTYwTkR2Njg1TmpkMm9sanptZVZsaGNMRXJjN19Rc3kxRldzQm1NQkhlVGo2aHAwWXFfekFvV0RNQnU2VkNzTWJSdmxvcDNzbl8teWJXQnlYcnNlMHlzLThB0gFaQVVfeXFMTlNwenVvRmV0a18zRXB6UV9mdFhEQzVKanpISkJfbHJ3c2U2RmlnUXhxZHJ6LUpOc0xXQk1PREdROUlmaW43YVlsYjQ2WHl1cFBMV2doZ2U1NnlB?oc=5",
+      "source": "MLex",
+      "sourceType": "news",
+      "published": "2026-12-02",
+      "found": "2026-12-03",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "court",
+      "summary": "Vinted shadow bans test EU privacy disclosure duties before top court",
+      "summaryBy": "source"
+    },
+    {
+      "id": "c85c137606c7",
+      "track": "privacy",
+      "title": "Digital Personal Data Protection Act, 2023 Phase II Commences – Less Than Six Months To Prepare For The Core Compliance Obligations",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQSnJ0NVF4TjZJMFk1VHJEaTRZWnQ2ZDA2M3QwYm00S09PaFhkWldhVkFKRkc2NHpWeEk0R3dOQ3NOTzh5XzJIVDd4M1Q5Q3czeXhaNTEyaXpwdVJ3NjltUzF2OWQ0WFlubDdYU2R2dVA1bVQ3eWthdDE0TXF3S3p6RXk5NWRzLV9tbXdMUTNQcjhXVjRidXc1NWVnNDh2X2pvV0dTTDJ6OEZVQlp0VUtkOGhYblZETWFKVzlmTUtOSGFJalVwM1NDa0pWR2ZFWTBEU2FKclh0T2dJNWNNMlhsTElIUUpFR1hpbTV3UmZYSk9mN0JKSFRGYkhvS0gtWERLS2FKOUxJeE9fQ1dj?oc=5",
+      "source": "Legal 500",
+      "sourceType": "news",
+      "published": "2026-12-02",
+      "found": "2026-12-03",
+      "region": "asia",
+      "jurisdiction": "Asia",
+      "kind": "legislation",
+      "summary": "Digital Personal Data Protection Act, 2023 Phase II Commences – Less Than Six Months To Prepare For The Core Compliance Obligations",
       "summaryBy": "source"
     },
     {
@@ -405,6 +495,36 @@
       "jurisdiction": "India",
       "kind": "legislation",
       "summary": "Indian Firms Lag on Data Minimisation for DPDP Act: PwC",
+      "summaryBy": "source"
+    },
+    {
+      "id": "7c66215df4d3",
+      "track": "privacy",
+      "title": "The Garante's recent 805M euro sanction on the ePrivacy Directive",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVDN3MEtkYkZ1UkhPOGRNWDJKNF9mMFZVQlB2U1pfekFHbEVfNDFVcGw1aVJPczFLM2U5Y1JZZW5iWEFkb2NOWUsza2xFT05GNHNpZmhjSjlPMjU4V2NHbkI1dk90UmpGNVE2YlUzQ0kxdlhQQS1qdTZsZmdsem9kOGxfQkRNUXc2Mk84YW5QazIzZWFC?oc=5",
+      "source": "IAPP",
+      "sourceType": "news",
+      "published": "2026-12-01",
+      "found": "2026-12-03",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "enforcement",
+      "summary": "The Garante's recent 805M euro sanction on the ePrivacy Directive",
+      "summaryBy": "source"
+    },
+    {
+      "id": "8ed754279b85",
+      "track": "privacy",
+      "title": "Florida DMV Breach Puts Privacy Law Under Scrutiny, 30-Day Rule [2026]",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jYVdvaXkzNzZMVHM0aHlFTUdNcGlKV21vZXlFcHFlMEZ0UnY0NWJYSzlsMUswal9qM2pIUG5HNThNQmdHNzNBVkh6czdhY3BIQjZpZHB0bUxqbmx3NFBldHZHRXRyU19SMG8ySjAwWF9DdW9j?oc=5",
+      "source": "shattered.io",
+      "sourceType": "news",
+      "published": "2026-12-01",
+      "found": "2026-12-03",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "Florida DMV Breach Puts Privacy Law Under Scrutiny, 30-Day Rule [2026]",
       "summaryBy": "source"
     },
     {
@@ -555,6 +675,21 @@
       "jurisdiction": "India",
       "kind": "regulation",
       "summary": "Finance world resets for data privacy rules, faces DPDP compliance test",
+      "summaryBy": "source"
+    },
+    {
+      "id": "bf5932717061",
+      "track": "privacy",
+      "title": "EU Reaches Agreement On New Data Protection Laws",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZlgxRDgtNHQxTDhEcUZxN3ZpS0lxcl90WjY0djZBOEJraHBuSXdPLU5DUXY1bU03NE1Wdnl3WnBDVjN6a19CdFRVd1FwT05hOFEtY2tYWC1mUHQxVUN2R2RLdjJzRXNUMDdoMU80N244TWo3b2JPT0NEZnVUYmM1ekdOVjBMbG5TZTJJOWJuVkdLN1FtSmpKdTZOQnRjVDhYZHU4QlpxUGJrclRHTFE?oc=5",
+      "source": "Legal 500",
+      "sourceType": "news",
+      "published": "2026-11-29",
+      "found": "2026-12-03",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "legislation",
+      "summary": "EU Reaches Agreement On New Data Protection Laws",
       "summaryBy": "source"
     },
     {
