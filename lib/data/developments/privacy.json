@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-12-03T21:12:49.092Z",
+  "checked": "2026-12-04T10:49:31.473Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -20,7 +20,7 @@
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
       "ok": true,
-      "found": 54,
+      "found": 60,
       "read": 100,
       "error": null
     },
@@ -29,7 +29,7 @@
       "name": "European Data Protection Supervisor",
       "type": "official",
       "ok": true,
-      "found": 4,
+      "found": 2,
       "read": 10,
       "error": null
     },
@@ -38,7 +38,7 @@
       "name": "CNIL (France)",
       "type": "official",
       "ok": true,
-      "found": 1,
+      "found": 2,
       "read": 10,
       "error": null
     },
@@ -64,8 +64,8 @@
       "id": "federal-register",
       "name": "Federal Register",
       "type": "official",
-      "ok": true,
-      "found": 2,
+      "ok": false,
+      "found": 0,
       "read": 2,
       "error": "1 of 3 queries failed: unexpected response shape"
     },
@@ -92,7 +92,7 @@
       "name": "Congress bills (GovInfo)",
       "type": "official",
       "ok": true,
-      "found": 93,
+      "found": 100,
       "read": 100,
       "error": null
     },
@@ -218,8 +218,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 59,
-      "read": 59,
+      "found": 57,
+      "read": 57,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 26,
-      "read": 26,
+      "found": 27,
+      "read": 27,
       "error": null
     },
     {
@@ -236,12 +236,57 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 92,
-      "read": 92,
+      "found": 52,
+      "read": 52,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "41ae3b5c0ad4",
+      "track": "privacy",
+      "title": "S. 5822 (IS) - To amend the Foreign Intelligence Surveillance Act of 1978 to improve transparency, and for other purposes.",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s5822is",
+      "source": "Congress bills (GovInfo)",
+      "sourceType": "official",
+      "published": "2026-12-04",
+      "found": "2026-12-04",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+      "summaryBy": "source"
+    },
+    {
+      "id": "a4be345e83da",
+      "track": "privacy",
+      "title": "Won Law Firm holds seminar on corporate data privacy and AI",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS1lJNGkzSzRqR3Q2N09TTHJtbDBCQ0ZZUFJXMG95VTJ4QlhqX3JOR21IOS1QUFNVVGJqZkpZNEoyUmc2VTI1ZF9GNm9JS0xWOW1hSkVTUDBpZFRPMzhHbHlXOHJMbDF4b0dhZ2duOVBfZ2YzbEZ4RHdvVUhqUlNqQdIBlAFBVV95cUxNbnhwV2RuMW51NFNoVWZ1dzZ0N3MwREtHRWozVGtfZzNYVHBncVZlblhpSmFRNkdxMWxDQ0tJMWoxR3JHTmJYb3dUX3pnR1BrSDBHUWZ4MWdXUXgwa1RhUnY4Vm5UUXFpT1l5Qk90eW1UOFQ5bEF6Nl81WWgwel9SYWFCRGhmTHBPR193TGlHdUJjX1gz?oc=5",
+      "source": "Chosunbiz",
+      "sourceType": "news",
+      "published": "2026-12-04",
+      "found": "2026-12-04",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "legislation",
+      "summary": "Won Law Firm holds seminar on corporate data privacy and AI",
+      "summaryBy": "source"
+    },
+    {
+      "id": "0f99f18bdf4c",
+      "track": "privacy",
+      "title": "Texas’ Incoming Attorney General Says He Won’t Enforce Women’s Privacy Law",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWUVydE45bWNmczBEbkFDZkFoRUZPUEQzQnpJZzlIMm1EZ2tJOUF5ZkE0ZVRRa2tScmxZZHAtdzlubjJvd3NVeE5CWVBUcEhGVF9ySnRXbU9lbGJiZjVuNXNpTlBfSTdYN08wWkNFYTZyaENJbUlnSThJSVFOSXNZdFp1Q2VvNkZQYWJUMnBiTXFrRFdwSFBHTzgzZWt3YUNBakRoejlSUFl5YTgwclRJeUV2S0l5anhMaHA3a2Y3VGJ6UVpaSFdRRXQwLXVXWWctdUZVQWZRczIxbjN5Wk1JdUJZeGdLVDRoNkHSAcwBQVVfeXFMUFFEUzZ3WFFHdmlkMzF1QWZZaXRHcmU3dVZ5dFVTai1DZTBzbzE4cWc5Q0hycnM4ZGdXS3FqM1gyVUxjbGNNYnRmZmEzY3A5cHZQSGZ6a3RKWUtYQ3FBd18xLWYzdkRjYmhVbUM5WWZfWWszcjItUTBzbm1YcnZPYi1Ga3BCeWtZd3lvekNnRXFUUlFyNnlnV3RnanJFZzhHNWRHakVMS0RoamRtNzNEMVFzWXJyR0JWdXNaVXhhUzF2VWRwSnp2YkE2S0Ju?oc=5",
+      "source": "NewsRadio 740 KTRH",
+      "sourceType": "news",
+      "published": "2026-12-04",
+      "found": "2026-12-04",
+      "region": "us",
+      "jurisdiction": "Texas",
+      "kind": "legislation",
+      "summary": "Texas’ Incoming Attorney General Says He Won’t Enforce Women’s Privacy Law",
+      "summaryBy": "source"
+    },
     {
       "id": "883086845d52",
       "track": "privacy",
@@ -300,6 +345,21 @@
       "jurisdiction": "United States",
       "kind": "other",
       "summary": "Montana on the Brain, Again: Proposed Neural Privacy Changes for Neurotech Companies",
+      "summaryBy": "source"
+    },
+    {
+      "id": "0bc54c0c1214",
+      "track": "privacy",
+      "title": "Four companies get Italian GDPR fines over unsolicited marketing emails",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFpiaFBOOUozSjUyOWdTc0RuU0xwcVp5V2JRbzd1UjgyQ3J0Q2JmMnBEeVBXYUlmeEp3cm9GZkNaQ0p3b0ZOM21GdWpPSHV1ZFU2ZHJ6QkV1bUVxdHhUbWl4aTZVcUwyNjJuWTJaUkttTDR1Y2ZnTzM4OC00S09oYjltUDVtdGdaQm5vd2hkd0hiQXkyNktRZDQwLUtiS2pVQjJ4N3dJZTE0QkFNa0dSclJxTTPSAVpBVV95cUxOLTRnV1d3bHN0UUEzWVhnY1NWSGgtbXFWNWFDNVVIV0FoUGR3UHcxSll3U3VhS3M1U2xFVVlqbldZb0MtUEVDWkxJdmQxWXpKYnpXaF8tcnQ0eVE?oc=5",
+      "source": "MLex",
+      "sourceType": "news",
+      "published": "2026-12-03",
+      "found": "2026-12-04",
+      "region": "eu",
+      "jurisdiction": "Italy",
+      "kind": "enforcement",
+      "summary": "Four companies get Italian GDPR fines over unsolicited marketing emails",
       "summaryBy": "source"
     },
     {
