@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-12-04T10:49:31.473Z",
+  "checked": "2026-12-05T03:08:51.432Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -20,7 +20,7 @@
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
       "ok": true,
-      "found": 60,
+      "found": 48,
       "read": 100,
       "error": null
     },
@@ -38,7 +38,7 @@
       "name": "CNIL (France)",
       "type": "official",
       "ok": true,
-      "found": 2,
+      "found": 3,
       "read": 10,
       "error": null
     },
@@ -57,7 +57,7 @@
       "type": "official",
       "ok": true,
       "found": 0,
-      "read": 674,
+      "read": 675,
       "error": null
     },
     {
@@ -66,8 +66,8 @@
       "type": "official",
       "ok": false,
       "found": 0,
-      "read": 2,
-      "error": "1 of 3 queries failed: unexpected response shape"
+      "read": 0,
+      "error": "unexpected response shape"
     },
     {
       "id": "ftc",
@@ -101,7 +101,7 @@
       "name": "California Attorney General",
       "type": "official",
       "ok": true,
-      "found": 8,
+      "found": 5,
       "read": 10,
       "error": null
     },
@@ -121,7 +121,7 @@
       "ok": false,
       "found": 0,
       "read": 0,
-      "error": "HTTP 520"
+      "error": "response is not a feed"
     },
     {
       "id": "fpf",
@@ -191,7 +191,7 @@
       "name": "Debevoise Data Blog",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 200,
       "error": null
     },
@@ -218,8 +218,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 57,
-      "read": 57,
+      "found": 62,
+      "read": 62,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 27,
-      "read": 27,
+      "found": 49,
+      "read": 49,
       "error": null
     },
     {
@@ -236,8 +236,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 52,
-      "read": 52,
+      "found": 106,
+      "read": 106,
       "error": null
     }
   ],
@@ -285,6 +285,51 @@
       "jurisdiction": "Texas",
       "kind": "legislation",
       "summary": "Texas’ Incoming Attorney General Says He Won’t Enforce Women’s Privacy Law",
+      "summaryBy": "source"
+    },
+    {
+      "id": "03fccc5c53e6",
+      "track": "privacy",
+      "title": "Five EU states seek common privacy rules for smart glasses",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMQTZnWHpfZllSaUtBdWVnVXltTDVpLTQySXpXWW5CZkE3YVU0TGVkYVFLb1NJZmdYMWNwZ3EzN3RLckQ4STBkQnBINjctSWFrbENuZ3k0T214M08tVXhWcW1TNlF4UmM?oc=5",
+      "source": "Digital Watch Observatory",
+      "sourceType": "news",
+      "published": "2026-12-04",
+      "found": "2026-12-05",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "regulation",
+      "summary": "Five EU states seek common privacy rules for smart glasses",
+      "summaryBy": "source"
+    },
+    {
+      "id": "04a3ded8aef3",
+      "track": "privacy",
+      "title": "Beijing court sees rise in personal information protection cases",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIRkZaWDBfZm1mcE9uSFFDeTcxQ3p6T0FmYjU0WW9WanhLR1lLeW8zWW9LQnJrbVhDTU9vLVB6LUMzTExZV0lqTF9jUnBCRTRXaUxKd1VJRmVCZ2sxU1hWaVV5R1laSHU1SkRjU3F5M2tKVnlVN052a3ZobVgtQQ?oc=5",
+      "source": "China Daily",
+      "sourceType": "news",
+      "published": "2026-12-04",
+      "found": "2026-12-05",
+      "region": "asia",
+      "jurisdiction": "China",
+      "kind": "court",
+      "summary": "Beijing court sees rise in personal information protection cases",
+      "summaryBy": "source"
+    },
+    {
+      "id": "c877b21e59d0",
+      "track": "privacy",
+      "title": "Cross-Border Data Transfers & Cloud Computing Under India's DPDP Act (Video)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS25EeTU4YkVzaVU0eWZuS0lLX3VrbzlLdWtkZWZHUzFGY2NTUHB4LXlnVmxpR3FtWTgyTmFZSXZoTUNXekxIUkx0YkNqdHEyeGtid0kyaHR0eE1ZMzAyMV8tUkwtUDltSVdpbk5vVkhKU1BTamJLMmxLU2NHTFlMNEJGblh1RlRnWHQwektkOHhQLTFfdlV1cHRKaWlQRUp1ajFLb0lsdmowSVc4bjBtMkZZSUFRVnZYZmRYSlcyWjRaeF9SSGc?oc=5",
+      "source": "Legal 500",
+      "sourceType": "news",
+      "published": "2026-12-04",
+      "found": "2026-12-05",
+      "region": "asia",
+      "jurisdiction": "India",
+      "kind": "legislation",
+      "summary": "Cross-Border Data Transfers & Cloud Computing Under India's DPDP Act (Video)",
       "summaryBy": "source"
     },
     {
@@ -363,6 +408,21 @@
       "summaryBy": "source"
     },
     {
+      "id": "630c84b99a9d",
+      "track": "privacy",
+      "title": "As We Approach Year End, Where Do We Stand With US State Children's Privacy Laws?",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYW1jeUUwYURRa0FSSjFjMTFZZy1TUjZvRDY4a2RrVXVyNEw1ajNJNXBrWU9mMmhfaE95RGR6QnZiX0o0YnhjalU1d2VWZ2c4Nlg5U3dRZUZ1clNpM19DeU50UFpBYUkzLTl2M2R0bEN6ZWRiMEVpVVpUMVQxQmlBYUstWHc?oc=5",
+      "source": "JD Supra",
+      "sourceType": "news",
+      "published": "2026-12-03",
+      "found": "2026-12-05",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "As We Approach Year End, Where Do We Stand With US State Children's Privacy Laws?",
+      "summaryBy": "source"
+    },
+    {
       "id": "4a870f67f178",
       "track": "privacy",
       "title": "Biometric features in smart glasses could trigger AI Act rules, EU commissioner warns",
@@ -420,6 +480,36 @@
       "jurisdiction": "Asia",
       "kind": "legislation",
       "summary": "Digital Personal Data Protection Act, 2023 Phase II Commences – Less Than Six Months To Prepare For The Core Compliance Obligations",
+      "summaryBy": "source"
+    },
+    {
+      "id": "a5de25633fee",
+      "track": "privacy",
+      "title": "Wellstar Settles Patient Data Privacy Suit for $4.25M",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckJ4NFB2bkhjYjRRcjVleGVMam5ORGVvc2JzUE9BTzN0ZEhoanRrVWRoYkc1M1FtLXBEZE9TRXhVSFUzQVAyMFJOY2hsd2hCYldkYXpFLThCTWsyUllXSnhiRDcyQ3ZMVkIxR3dYdUNab05uWF9qdGtLWlpJbGJKeDVNZEFicTBLcWZWSW5R?oc=5",
+      "source": "Wisevoter",
+      "sourceType": "news",
+      "published": "2026-12-02",
+      "found": "2026-12-05",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "enforcement",
+      "summary": "Wellstar Settles Patient Data Privacy Suit for $4.25M",
+      "summaryBy": "source"
+    },
+    {
+      "id": "d71fc134d4c9",
+      "track": "privacy",
+      "title": "Hong Kong Data Breaches Expose Millions as Experts Demand Tougher Cybersecurity Laws",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeXIzMUxQQ0hUTXN3Ykg5R2R2SFVtY2pneEdxT3dlMEdlRzNSQ0lrY0RBbkxCcG1GSl9lVGhmSy1kQnZ6SzhDT1NxcGQyWlBSVmhUUXpKeXJFU0VWWHZXOWYtQkR5ZlRmdDZIUHhZWm9SbWxMeHJxbWllV1p0RU9kbDZhOC1xRGlqMFdoSk53ajNqeEpUb1k4T1BCRGtJSmN1aVhQY1dmczI2SnBa?oc=5",
+      "source": "Sri Lanka Guardian",
+      "sourceType": "news",
+      "published": "2026-12-02",
+      "found": "2026-12-05",
+      "region": "asia",
+      "jurisdiction": "Hong Kong",
+      "kind": "legislation",
+      "summary": "Hong Kong Data Breaches Expose Millions as Experts Demand Tougher Cybersecurity Laws",
       "summaryBy": "source"
     },
     {
@@ -585,6 +675,36 @@
       "jurisdiction": "United States",
       "kind": "legislation",
       "summary": "Florida DMV Breach Puts Privacy Law Under Scrutiny, 30-Day Rule [2026]",
+      "summaryBy": "source"
+    },
+    {
+      "id": "481073ae85f1",
+      "track": "privacy",
+      "title": "Keeping up with California: What evolving privacy laws mean for OOH",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRXhIUGdjdGR1V1l0N3l6NWZiSlIyajI4a3d2SEg0YmxCUk9LYzE0N0VNcUhoNWRyakVXU25JeGlfbG9hSnlGUHBScVdNdGpOeTh1ZnNiMG5BdmtaQ3dkOVlrUEVmYUxfekxyVGFNVGtWZ0ptWWxTWnRkdFNwMEVfR3VUVjBjajFPS0hWVVFWX3RNVDBuVFVVOVR1cUVqUVRELTFlRVBHUndTUTdHa1E?oc=5",
+      "source": "Digital Signage Today",
+      "sourceType": "news",
+      "published": "2026-12-01",
+      "found": "2026-12-05",
+      "region": "us",
+      "jurisdiction": "California",
+      "kind": "legislation",
+      "summary": "Keeping up with California: What evolving privacy laws mean for OOH",
+      "summaryBy": "source"
+    },
+    {
+      "id": "1e1ace18a30c",
+      "track": "privacy",
+      "title": "Chevrier Pushes Utah Flock Camera Privacy Bill for 2027",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd3R0VFZyRks2aVZRZUszV2hMVDZYZWI5R3JsTUpXU1JWRWNGQ3NvTWVrWkpjOXM0Q3U3STdlY3VHbTY0d0lZbk5wNnlnZURyRDd1cFQzM3Y5eU9vZXdxb01ub3lFeWtfYzlnUmdvbDBBQXFBWmJCVy1JNE1vdnVqU1pfSDVCN2NYVHZ0X1VoMWNPaWdhc2N1aV9MekZGc1pfTzZJ?oc=5",
+      "source": "Hoodline",
+      "sourceType": "news",
+      "published": "2026-12-01",
+      "found": "2026-12-05",
+      "region": "us",
+      "jurisdiction": "Utah",
+      "kind": "legislation",
+      "summary": "Chevrier Pushes Utah Flock Camera Privacy Bill for 2027",
       "summaryBy": "source"
     },
     {
