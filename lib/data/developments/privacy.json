@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-12-05T03:08:51.432Z",
+  "checked": "2026-12-06T02:47:24.823Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -11,7 +11,7 @@
       "name": "European Commission (Digital Strategy)",
       "type": "official",
       "ok": true,
-      "found": 3,
+      "found": 2,
       "read": 10,
       "error": null
     },
@@ -20,7 +20,7 @@
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
       "ok": true,
-      "found": 48,
+      "found": 32,
       "read": 100,
       "error": null
     },
@@ -101,7 +101,7 @@
       "name": "California Attorney General",
       "type": "official",
       "ok": true,
-      "found": 5,
+      "found": 4,
       "read": 10,
       "error": null
     },
@@ -200,7 +200,7 @@
       "name": "Global Policy Watch (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -218,8 +218,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 62,
-      "read": 62,
+      "found": 61,
+      "read": 61,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 49,
-      "read": 49,
+      "found": 36,
+      "read": 36,
       "error": null
     },
     {
@@ -236,12 +236,42 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 106,
-      "read": 106,
+      "found": 111,
+      "read": 111,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "5121fc61e3e1",
+      "track": "privacy",
+      "title": "S. 4199 (RS) - Youth AI Privacy Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s4199rs",
+      "source": "Congress bills (GovInfo)",
+      "sourceType": "official",
+      "published": "2026-12-05",
+      "found": "2026-12-06",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+      "summaryBy": "source"
+    },
+    {
+      "id": "6bc777bd651b",
+      "track": "privacy",
+      "title": "Ireland’s privacy regulator secures pledges against AI training on private messages",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa2hZTTBSdjBYOGhVZVZJTVBGVmJXblhtZVlld3RRaVFDR3NsUnpEaE9WcTZTSEVKa0JvQ1JSMFYtYjNESHJGUEhCYThzZ0JjdG5RNmVLQkNkSXdPQnRxNERYZXd3WjdUNjAyQS1IQTJlbl9VM3pxMGZfVUFkUm8xTGVsUlphcDV1MERDclByUEh2SF9SWkJOUGR0LTdqZzhQZkhncFRZU09xWGV3X0RQZWhyZ0g0SFJK?oc=5",
+      "source": "Superpower Daily",
+      "sourceType": "news",
+      "published": "2026-12-05",
+      "found": "2026-12-06",
+      "region": "eu",
+      "jurisdiction": "Ireland",
+      "kind": "regulation",
+      "summary": "Ireland’s privacy regulator secures pledges against AI training on private messages",
+      "summaryBy": "source"
+    },
     {
       "id": "41ae3b5c0ad4",
       "track": "privacy",
@@ -510,6 +540,51 @@
       "jurisdiction": "Hong Kong",
       "kind": "legislation",
       "summary": "Hong Kong Data Breaches Expose Millions as Experts Demand Tougher Cybersecurity Laws",
+      "summaryBy": "source"
+    },
+    {
+      "id": "ce7db38c9ff0",
+      "track": "privacy",
+      "title": "Takeaways from the Disney CCPA $2.75 Million Settlement",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HNVU1SGZETVdZOXF2dlhCN3VqaHppMnl3Y1YwRzZLbWxLTFQxbjdMWmxRN3JWbmJYOUhlNW9XTEF1akNqRm5yNGVIYVZFUQ?oc=5",
+      "source": "Frankfurt Kurnit Klein + Selz",
+      "sourceType": "news",
+      "published": "2026-12-02",
+      "found": "2026-12-06",
+      "region": "us",
+      "jurisdiction": "California",
+      "kind": "enforcement",
+      "summary": "Takeaways from the Disney CCPA $2.75 Million Settlement",
+      "summaryBy": "source"
+    },
+    {
+      "id": "cea182987ebc",
+      "track": "privacy",
+      "title": "Privacy Is Changing the Rules of Advertising. Measurement Must Change How It Earns Trust",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ1hNWHNaUWg0UWJjQjdsQWF4U2NOUVlUWHpnY2d6RUVjanNDUjM5RWtxbFV6Z0FFMUdqSHJkRG9tam9mc3g0cUV2WFlmTmxkaG0wcW82a19zNnYzR1pPWFVrak5ESWhLVFh5Y21sZlc4X1owd2R6R3ZTdFFTRFVaUThzRy1DX0tybGhLeDAwaWF4d2t0MGNlVGJCRjBnZkxCWlg0VFNQRkVwTkpEcG1Udi1kT3owam8?oc=5",
+      "source": "MediaNews4U",
+      "sourceType": "news",
+      "published": "2026-12-02",
+      "found": "2026-12-06",
+      "region": "asia",
+      "jurisdiction": "Asia",
+      "kind": "regulation",
+      "summary": "Privacy Is Changing the Rules of Advertising. Measurement Must Change How It Earns Trust",
+      "summaryBy": "source"
+    },
+    {
+      "id": "89a266f9e460",
+      "track": "privacy",
+      "title": "Privacy watchdog consults Legco on data breach rules",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TTjlvUGg3ajFTZ2g3MUdtRzQ1eXlUTTlNT1lvRmxuZG9Wa0RSODZmTm9KcVhpaGpPdTdkUFAtQVQ3SjQxWkdRWDhhUnMxMGI2YUtubHFyZkFCZ0FXRFctcmF6ZE9zbjVyY2ptODJHOA?oc=5",
+      "source": "香港電台新聞網",
+      "sourceType": "news",
+      "published": "2026-12-02",
+      "found": "2026-12-06",
+      "region": "asia",
+      "jurisdiction": "Asia",
+      "kind": "regulation",
+      "summary": "Privacy watchdog consults Legco on data breach rules",
       "summaryBy": "source"
     },
     {
