@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-12-06T02:47:24.823Z",
+  "checked": "2026-12-07T02:54:48.125Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -11,7 +11,7 @@
       "name": "European Commission (Digital Strategy)",
       "type": "official",
       "ok": true,
-      "found": 2,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -20,7 +20,7 @@
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
       "ok": true,
-      "found": 32,
+      "found": 27,
       "read": 100,
       "error": null
     },
@@ -29,7 +29,7 @@
       "name": "European Data Protection Supervisor",
       "type": "official",
       "ok": true,
-      "found": 2,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -74,7 +74,7 @@
       "name": "Federal Trade Commission",
       "type": "official",
       "ok": true,
-      "found": 5,
+      "found": 4,
       "read": 10,
       "error": null
     },
@@ -83,7 +83,7 @@
       "name": "NIST",
       "type": "official",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 40,
       "error": null
     },
@@ -101,7 +101,7 @@
       "name": "California Attorney General",
       "type": "official",
       "ok": true,
-      "found": 4,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -110,7 +110,7 @@
       "name": "Hong Kong Government press releases",
       "type": "official",
       "ok": true,
-      "found": 100,
+      "found": 79,
       "read": 100,
       "error": null
     },
@@ -121,7 +121,7 @@
       "ok": false,
       "found": 0,
       "read": 0,
-      "error": "response is not a feed"
+      "error": "HTTP 520"
     },
     {
       "id": "fpf",
@@ -182,7 +182,7 @@
       "name": "Privacy World (Squire Patton Boggs)",
       "type": "analysis",
       "ok": true,
-      "found": 2,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -218,8 +218,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 61,
-      "read": 61,
+      "found": 67,
+      "read": 67,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 36,
-      "read": 36,
+      "found": 26,
+      "read": 26,
       "error": null
     },
     {
@@ -236,12 +236,42 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 111,
-      "read": 111,
+      "found": 116,
+      "read": 116,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "1414b3551735",
+      "track": "privacy",
+      "title": "California Data Breach Law & the AG Breach List Explained",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY3dlTWxlT2xMcGU4OFFyNGV6U3k5YW55b0h0WXA5bE9zS0lIeGRRbXFxck5lZzZ0NkxGa2d0dXpyX0w4MzZaLU14VlMtR3dORzZxUHpzeXNBcHd0dFdvWUZuRFZZTTB2dDRxd3huZk9SbHNYWWM5dlhkdDN1ZHBidEl3OXA2UlBncFg0N3ZyRmpVT1lxb0JVVlZlUEltRFBy?oc=5",
+      "source": "openclassactions.com",
+      "sourceType": "news",
+      "published": "2026-12-07",
+      "found": "2026-12-07",
+      "region": "us",
+      "jurisdiction": "California",
+      "kind": "legislation",
+      "summary": "California Data Breach Law & the AG Breach List Explained",
+      "summaryBy": "source"
+    },
+    {
+      "id": "492a79f3be0c",
+      "track": "privacy",
+      "title": "OJ:L_202602068: Commission Delegated Regulation (EU) 2026/2068 of 18 September 2026 supplementing Regulation (EU) 2022/2371 of the European Parliament and of the Council as regards the granting of partial access of third countries and international organisations to the functionalities of the digital platform for surveillance",
+      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602068",
+      "source": "EU Official Journal (EUR-Lex)",
+      "sourceType": "official",
+      "published": "2026-12-06",
+      "found": "2026-12-07",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "legislation",
+      "summary": "OJ:L_202602068: Commission Delegated Regulation (EU) 2026/2068 of 18 September 2026 supplementing Regulation (EU) 2022/2371 of the European Parliament and of the Council as regards the granting of partial access of third countries and international organisations to the functionalities of the digita…",
+      "summaryBy": "source"
+    },
     {
       "id": "5121fc61e3e1",
       "track": "privacy",
@@ -450,6 +480,21 @@
       "jurisdiction": "United States",
       "kind": "legislation",
       "summary": "As We Approach Year End, Where Do We Stand With US State Children's Privacy Laws?",
+      "summaryBy": "source"
+    },
+    {
+      "id": "a007c1617b9e",
+      "track": "privacy",
+      "title": "EDPB Targets AI Hiring: Fines Up to €20M Under GDPR",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNemdWTm5JcnFaMFpyV0YtN01SSXFRY3RLUF9XZVRQOFYwd3laM190cl9MVEpQYnJYQjZUQ2k1c215OU9GelpIM0NRdnJGa0J1V0NCdzc2QmdWYWtVeXBrVUliMkFRVllLQTJOU1lVVGxiRmpyMTdIdVFod2lDWGpkYmZjanpCTmp6WXdncS1nMDNlZTJocU5J?oc=5",
+      "source": "shattered.io",
+      "sourceType": "news",
+      "published": "2026-12-03",
+      "found": "2026-12-07",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "enforcement",
+      "summary": "EDPB Targets AI Hiring: Fines Up to €20M Under GDPR",
       "summaryBy": "source"
     },
     {
