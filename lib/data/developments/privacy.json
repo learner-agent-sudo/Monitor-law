@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-12-08T07:18:29.630Z",
+  "checked": "2026-12-09T06:11:54.981Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -20,7 +20,7 @@
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
       "ok": true,
-      "found": 17,
+      "found": 33,
       "read": 100,
       "error": null
     },
@@ -57,17 +57,17 @@
       "type": "official",
       "ok": true,
       "found": 0,
-      "read": 675,
+      "read": 677,
       "error": null
     },
     {
       "id": "federal-register",
       "name": "Federal Register",
       "type": "official",
-      "ok": false,
-      "found": 0,
-      "read": 0,
-      "error": "unexpected response shape"
+      "ok": true,
+      "found": 1,
+      "read": 1,
+      "error": "2 of 3 queries failed: unexpected response shape"
     },
     {
       "id": "ftc",
@@ -83,7 +83,7 @@
       "name": "NIST",
       "type": "official",
       "ok": true,
-      "found": 0,
+      "found": 1,
       "read": 40,
       "error": null
     },
@@ -92,8 +92,8 @@
       "name": "Congress bills (GovInfo)",
       "type": "official",
       "ok": true,
-      "found": 82,
-      "read": 100,
+      "found": 81,
+      "read": 99,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
       "name": "California Attorney General",
       "type": "official",
       "ok": true,
-      "found": 1,
+      "found": 2,
       "read": 10,
       "error": null
     },
@@ -110,7 +110,7 @@
       "name": "Hong Kong Government press releases",
       "type": "official",
       "ok": true,
-      "found": 79,
+      "found": 100,
       "read": 100,
       "error": null
     },
@@ -137,7 +137,7 @@
       "name": "Inside Privacy (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 0,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -173,7 +173,7 @@
       "name": "Hunton Privacy & Information Security Law",
       "type": "analysis",
       "ok": true,
-      "found": 0,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -182,7 +182,7 @@
       "name": "Privacy World (Squire Patton Boggs)",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -191,7 +191,7 @@
       "name": "Debevoise Data Blog",
       "type": "analysis",
       "ok": true,
-      "found": 2,
+      "found": 3,
       "read": 200,
       "error": null
     },
@@ -218,8 +218,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 62,
-      "read": 62,
+      "found": 64,
+      "read": 64,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 26,
-      "read": 26,
+      "found": 42,
+      "read": 42,
       "error": null
     },
     {
@@ -236,12 +236,27 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 109,
-      "read": 109,
+      "found": 98,
+      "read": 98,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "e20462f17ec2",
+      "track": "privacy",
+      "title": "New HK guidelines to tackle data breach risks in AI era",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVUVpmdnBlbDFha3hkaUo5Ty0zNjBNVlFNRHRZNFUtWGpJcVRGaGZULXFPQnkzRU9GRFFhVEs1aXZ1TmVXVG4xSjE5eHhIdU1xeVZJR2FRejY?oc=5",
+      "source": "chinadailyhk",
+      "sourceType": "news",
+      "published": "2026-12-09",
+      "found": "2026-12-09",
+      "region": "asia",
+      "jurisdiction": "Asia",
+      "kind": "guidance",
+      "summary": "New HK guidelines to tackle data breach risks in AI era",
+      "summaryBy": "source"
+    },
     {
       "id": "7415d783f56a",
       "track": "privacy",
@@ -285,6 +300,126 @@
       "jurisdiction": "India",
       "kind": "other",
       "summary": "CropLife India Takes Regulatory Data Protection Demand Across India’s Key Crop Sectors",
+      "summaryBy": "source"
+    },
+    {
+      "id": "13bc6e09cf1f",
+      "track": "privacy",
+      "title": "CalPrivacy to Hold December Board Meeting on Enforcement Rulemaking Petition and Executive Director Recruitment",
+      "url": "https://www.hunton.com/privacy-and-cybersecurity-law-blog/calprivacy-to-hold-december-board-meeting-on-enforcement-rulemaking-petition-and-executive-director-recruitment",
+      "source": "Hunton Privacy & Information Security Law",
+      "sourceType": "analysis",
+      "published": "2026-12-08",
+      "found": "2026-12-09",
+      "region": "us",
+      "jurisdiction": "California",
+      "kind": "regulation",
+      "summary": "On December 17, 2026, the California Privacy Protection Agency (“CalPrivacy”) Board will hold a public meeting to consider a rulemaking petition on enforcement procedures and the agency’s Executive Director recruitment process. Continue Reading &rsaquo;",
+      "summaryBy": "source"
+    },
+    {
+      "id": "3e59f739b3fe",
+      "track": "privacy",
+      "title": "Kenya High Court Declares US$2.5 Billion U.S. Health Funding Deal Unconstitutional Over Medical Data Privacy",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPXzNheTRaV1cyRUtTVnRhRmZ1QU9jYmQ5RUgwYUluZWFzZkw0YTVMU2tqUUVzcU1kRWEzRkhSMjZTaFJPeHllTksxQ0lfQUU0TkJWQlZldGR0VkRSbjNsTFhWelozZ2ZiVzhrWW1QTW00UVBUUzRoeTFMTjByWHc4eGdiM2RzU3pJVEh3SVA3M0JvdEVKbnkwM2lRbExCeGxQQVZYY0tKMEh0OXY0?oc=5",
+      "source": "The Zimbabwe Mail",
+      "sourceType": "news",
+      "published": "2026-12-08",
+      "found": "2026-12-09",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "court",
+      "summary": "Kenya High Court Declares US$2.5 Billion U.S. Health Funding Deal Unconstitutional Over Medical Data Privacy",
+      "summaryBy": "source"
+    },
+    {
+      "id": "1e040c37af79",
+      "track": "privacy",
+      "title": "NH DOJ says it's reviewing Apple watch feature that may violate state privacy law",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORHNjTzBsVktHNS02Q0g1ckxsbFUxY2JGZ0FhSEJFTl9VdWlMNW9UbWlWTjZiZ3ZxYVlGeUdUeEh2VGZzNXg0MjVlTTJqeDBGYjNzSVc0bC05WG1oQmFVNTVYRHRhLTBLejdKcTNDamMxZ253SGZBelBaTnU1WVB5NmRsa1pSM3Rmd216LVlJNA?oc=5",
+      "source": "WMUR",
+      "sourceType": "news",
+      "published": "2026-12-08",
+      "found": "2026-12-09",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "NH DOJ says it's reviewing Apple watch feature that may violate state privacy law",
+      "summaryBy": "source"
+    },
+    {
+      "id": "a359d91d768e",
+      "track": "privacy",
+      "title": "Big tech group challenges Vermont’s children’s social media privacy law",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEphWnBDTmtCVVFiSHFBSzlBdWprXzQyUzZWSkhkcENvakdnVEtybHJjNzNNcGt0czhmOFdtaW9KdWJCdjlyOGRnT3E5T2RveDJqVnpkM0Y4Z3VVRlY1dDB6czR5OGhsaWxUVFFTeU5jRWFTVE5yVWtTZVhrM05yOEhjcGdETHpxTmF5cWpvd3ZOOEFNb0xZUlFJZHBOYXo3YUtxMXA0QjNkTm01?oc=5",
+      "source": "Magic 96.7",
+      "sourceType": "news",
+      "published": "2026-12-08",
+      "found": "2026-12-09",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "Big tech group challenges Vermont’s children’s social media privacy law",
+      "summaryBy": "source"
+    },
+    {
+      "id": "3e0c7494e41b",
+      "track": "privacy",
+      "title": "Kenyan Court Strikes Down Trump's $2.45 Billion 'America First' Health Deal Over Patient Data Privacy",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT3h2VDd4dGxvbkhKU3FxUTltV3BpY29NSm9mSjJnSUVQbWZBVlA0Skx4cUN2T2pPbXFIZVZIcDhJOUlWY2pUaVJOMWhMdUxoY0p4NWJiazM5VDdRd3RiMHdhZVJoa0pDNE03ZlZwVkpfcVVIbWFDVVF3ZWlLU0pZZ0dKNi12YTR1Skx1SlFJMXBMa1dnY25XNV9hVFpxdExHRjZZV1RGYV85aXFoUkNrVWNyUzRfWUZqaVE0M1daNjBHUTVUV19YaEl0MFQySDlfU1d2MFliTlFWek1ZbUQ3eVN5OC1sc1l1Z2Iw?oc=5",
+      "source": "Health and Me",
+      "sourceType": "news",
+      "published": "2026-12-08",
+      "found": "2026-12-09",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "court",
+      "summary": "Kenyan Court Strikes Down Trump's $2.45 Billion 'America First' Health Deal Over Patient Data Privacy",
+      "summaryBy": "source"
+    },
+    {
+      "id": "d39f124dff9c",
+      "track": "privacy",
+      "title": "Court cancels Sh208b Kenya-US health deal over data privacy, Constitutional breaches",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPblk0UVZ5cTR4aUN0SEZWdXlfaTBfRU1yUm9VLW9OUGlwQWtGMUJJSTdvOWtvM3RvWGVmNlRIYXh6VDJsQ0VjTzZlRkZ5aVQtRTgyc0VCZkI3SWpocjNmMWdiUDlxX1lMSU5LVC1SRXFLcUpvOXE0b0MyYXRoNHQ4aWxwRjJreTlPeXNxdDRQa0gtdEFCSnFZSjdfNDJPaTJHN2ZuUGQzY2hER3V4MXRxOE1LQ0x4YUstZDBVNFByQ3RIVGdVNEFVTW9rak9jUG9XLWRxTGYwaTZuSi1YMWNTc1Z2dkpnTTA?oc=5",
+      "source": "The Standard",
+      "sourceType": "news",
+      "published": "2026-12-08",
+      "found": "2026-12-09",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "court",
+      "summary": "Court cancels Sh208b Kenya-US health deal over data privacy, Constitutional breaches",
+      "summaryBy": "source"
+    },
+    {
+      "id": "de179a0b674c",
+      "track": "privacy",
+      "title": "Hong Kong announces proposed cybersecurity and data protection reforms following surge in data breaches",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTDdteUpWcW50ZnR3NWNFRnNSYWZqY29tNWtBZ0Q2cEpBMTM4UlNwLTNESGJwQ2ZCTjEzbHoydVNhR2Qxbm1PYjRPNDQzcERDVnkwMlZud1JEeUtnT0hYM1Nvblg0RWh6NFZ5dWVodTBZc2xISlgyYzBEWUJKV3l4VDlYQWs2U3FLU0VFQVVwVFZGVnBWY2hyc2NHMHFQYlh1bzhEY2Jib0xlWWRoWnVvZGFSMjJCRkM3bHU5TEtyYzdSdWxVa1Z4UzFfT3JSdw?oc=5",
+      "source": "Norton Rose Fulbright",
+      "sourceType": "news",
+      "published": "2026-12-08",
+      "found": "2026-12-09",
+      "region": "asia",
+      "jurisdiction": "Hong Kong",
+      "kind": "other",
+      "summary": "Hong Kong announces proposed cybersecurity and data protection reforms following surge in data breaches",
+      "summaryBy": "source"
+    },
+    {
+      "id": "bff79e51d29f",
+      "track": "privacy",
+      "title": "Hong Kong privacy watchdog updates social media guidelines amid wave of data breaches",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUHNXM29WWjZyRlJFOTVSQmFxc0R4YmJuMGVEaThEblR3aXlkRmVuZkpLVTc2b2w3YXpKZjFkM3ljek1nR3FfTFc3aXhDdFNJN09iWlJHNUF4QWFyTTA4OGo1V1NocGJSSEktSzdfM3ZQTnlUb2RTWTdhTUxXSkRGNEstLVpLWV9YQW4wa0RxNmVyYnpZUEtOaWs0X0NFcUhCbW1ackJaal90RnM1Yzhid0FjVWJYT2R6dnVEOQ?oc=5",
+      "source": "Hong Kong Free Press HKFP",
+      "sourceType": "news",
+      "published": "2026-12-08",
+      "found": "2026-12-09",
+      "region": "asia",
+      "jurisdiction": "Hong Kong",
+      "kind": "guidance",
+      "summary": "Hong Kong privacy watchdog updates social media guidelines amid wave of data breaches",
       "summaryBy": "source"
     },
     {
@@ -555,6 +690,21 @@
       "jurisdiction": "Asia",
       "kind": "legislation",
       "summary": "Pesticides Management Bill Faces Data Protection Dispute",
+      "summaryBy": "source"
+    },
+    {
+      "id": "4992f54a7182",
+      "track": "privacy",
+      "title": "Hong Kong needs modern privacy laws as AI-driven cyber threats surge, warns Exco member",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaDBvRGd1VXJrdFU4SWk0NWFoUmdSYWh4cnpzbVotQWhBMGdXNC0zZkppNVd2amRIbkt5Z2tTV1I0YXQ1bUNmbklIRWdSVzREaFZyYUc4bWlSc2xEQXpvSnJOMjhsQjFuV2hZN0V6NU5YSFIwVHRUS2twWVREeHQ0YzF3QnNNdW9YVlVCQTBObzloRGVBNzRMcG9XSmdCb1Z1?oc=5",
+      "source": "China Labour Bulletin",
+      "sourceType": "news",
+      "published": "2026-12-07",
+      "found": "2026-12-09",
+      "region": "asia",
+      "jurisdiction": "Hong Kong",
+      "kind": "legislation",
+      "summary": "Hong Kong needs modern privacy laws as AI-driven cyber threats surge, warns Exco member",
       "summaryBy": "source"
     },
     {
