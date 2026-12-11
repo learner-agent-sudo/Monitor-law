@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-12-10T09:58:35.488Z",
+  "checked": "2026-12-11T11:11:08.838Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -20,7 +20,7 @@
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
       "ok": true,
-      "found": 42,
+      "found": 47,
       "read": 100,
       "error": null
     },
@@ -38,7 +38,7 @@
       "name": "CNIL (France)",
       "type": "official",
       "ok": true,
-      "found": 2,
+      "found": 4,
       "read": 10,
       "error": null
     },
@@ -57,7 +57,7 @@
       "type": "official",
       "ok": true,
       "found": 0,
-      "read": 679,
+      "read": 680,
       "error": null
     },
     {
@@ -65,16 +65,16 @@
       "name": "Federal Register",
       "type": "official",
       "ok": true,
-      "found": 1,
-      "read": 1,
-      "error": "2 of 3 queries failed: unexpected response shape"
+      "found": 2,
+      "read": 2,
+      "error": "1 of 3 queries failed: unexpected response shape"
     },
     {
       "id": "ftc",
       "name": "Federal Trade Commission",
       "type": "official",
       "ok": true,
-      "found": 1,
+      "found": 2,
       "read": 10,
       "error": null
     },
@@ -101,7 +101,7 @@
       "name": "California Attorney General",
       "type": "official",
       "ok": true,
-      "found": 5,
+      "found": 9,
       "read": 10,
       "error": null
     },
@@ -137,7 +137,7 @@
       "name": "Inside Privacy (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 2,
       "read": 10,
       "error": null
     },
@@ -146,7 +146,7 @@
       "name": "Inside Global Tech (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 0,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -155,7 +155,7 @@
       "name": "Data Protection Report (Norton Rose Fulbright)",
       "type": "analysis",
       "ok": true,
-      "found": 2,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -218,8 +218,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 51,
-      "read": 51,
+      "found": 55,
+      "read": 55,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 56,
-      "read": 56,
+      "found": 55,
+      "read": 55,
       "error": null
     },
     {
@@ -236,12 +236,27 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 113,
-      "read": 113,
+      "found": 107,
+      "read": 107,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "4953097bec75",
+      "track": "privacy",
+      "title": "Massachusetts Legislature Passes Social Media Legislation That Combats Manipulative Design. Now, It Should Pass a Strong Data Privacy Law.",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZXFLZTNFcW4tU1F4aFY4YVI2WnVuRzJ2TUNLUVRtdmRqcmdGS2JwTWxwWElzVmdGdDZZNmx2MnpPcVZndERXOU5VOE1Zak5wVlBUYzVJbTdfUnlKUzVyZ0JfLTZSSnFvT1hhREFPTEIyNEpLcDFGNkFSbkl3UGg1YW1vcFBvN1JnOW1JUDNhRTFXSnpWUV9maVV3eHA3am1yLVRKaXdVcmU5OWRpeExvSV83aFNqNmZLNm5mU08yalh0a3ZfVXZieV92NksxLW1OZ0hYSDEyWm91cko5Q2hEb01Fbzl3UVBJ?oc=5",
+      "source": "EPIC – Electronic Privacy Information Center",
+      "sourceType": "news",
+      "published": "2026-12-11",
+      "found": "2026-12-11",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "Massachusetts Legislature Passes Social Media Legislation That Combats Manipulative Design. Now, It Should Pass a Strong Data Privacy Law.",
+      "summaryBy": "source"
+    },
     {
       "id": "af6db5a6f964",
       "track": "privacy",
@@ -300,6 +315,141 @@
       "jurisdiction": "India",
       "kind": "legislation",
       "summary": "Compare India’s parental-consent model under the DPDP Act, 2023 with age-based restriction approaches of the UK and Australia. How effectively does Section 9 balance child safety with governance constraints? – GKToday",
+      "summaryBy": "source"
+    },
+    {
+      "id": "11f3d8cec7d5",
+      "track": "privacy",
+      "title": "CCPA Compliance vs GDPR: 4% Fines vs Opt-Out Rules",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNTdTcHdyX2w3cnFZSG9BYUJsVXFycXZueWJ2TTBSUXhZMzFMSGI2aTlxLVQtYXowY0hDQzlSWkktQTI0bmJkaFZDSkNEano3MGdwZThYX3Z5T210cHh6MEhNTGt6RElWb01hZGVhNUduVFRqcjhhYTlsbmZhQ1A4V1pHTV9Gb3lSc3ZCRloyVQ?oc=5",
+      "source": "shattered.io",
+      "sourceType": "news",
+      "published": "2026-12-10",
+      "found": "2026-12-11",
+      "region": "us",
+      "jurisdiction": "California",
+      "kind": "enforcement",
+      "summary": "CCPA Compliance vs GDPR: 4% Fines vs Opt-Out Rules",
+      "summaryBy": "source"
+    },
+    {
+      "id": "513c925aa5a4",
+      "track": "privacy",
+      "title": "ICO issues guidance on automated decision-making tech amid mounting data protection concerns",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbm5hVURqMmZ0S0Q1eS0yRlhjZFdqV005SEVXb25nbi0xc0tyMjZsYnhKZTBtd3BrSUU5ZXhYMWxQdEVFM0V3LVZNQS1sSXZKU2RnQUNmZGhsRjNpWUoxMzdnZEU4cTI3NEhraVFKRmlUb3pfSWc4MGxWN2J0N3FoZk5IUWxCR3JPdGxLYmxmSHM0Sl83Vkl5d0l0aTNpNVpkMUY5SWgwVktWdVFTSldHLVA2QWVINkh2VFQ3clNpUklTRVhSbWp3OG9LYXVNMDRNWGRBUW8xMmVKWk9M?oc=5",
+      "source": "IT Pro",
+      "sourceType": "news",
+      "published": "2026-12-10",
+      "found": "2026-12-11",
+      "region": "other",
+      "jurisdiction": "United Kingdom",
+      "kind": "guidance",
+      "summary": "ICO issues guidance on automated decision-making tech amid mounting data protection concerns",
+      "summaryBy": "source"
+    },
+    {
+      "id": "7bbabf1602aa",
+      "track": "privacy",
+      "title": "Congress Can Learn Lessons From a Video Privacy Law Passed in the 1980s",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOHVuUEhhc0MwU21KWVBIckxKUXc5QjhyczF0U3ltMHpzeHF0dV9BWVVTNEhoRnRhLVQ4ZDJGVnFISXVMbWd0QS1QY2Y3ZVhQcDFyUHd4SnJVRVBSaGY2cWxQbkxteHI5c3M3NTFjT09oa0dOTUxBMjdQZEo4Q0pFa3NaRUhMMkpOSHROZEVyMldWVkhfMHhUcTk4bw?oc=5",
+      "source": "Electronic Frontier Foundation",
+      "sourceType": "news",
+      "published": "2026-12-10",
+      "found": "2026-12-11",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "Congress Can Learn Lessons From a Video Privacy Law Passed in the 1980s",
+      "summaryBy": "source"
+    },
+    {
+      "id": "d238cd714030",
+      "track": "privacy",
+      "title": "Unanimous Supreme Court Ruling Broadens Consumer Protections Under 1988 Privacy Law",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0I5RWpURnQ2T1pBdUxobl9aZ2ZMUkpvYU85Q0VTV21ZdFJMeVJERzE5ekpXRVMxZHBCYU5ZYUl6RzhiT0hadTJlN0F3S29vd1RxaEFMa1JHUER0eXdqNWxNQm40NlFKM0JVZTZCeEttYWFlck9hUTZ1SGJGN09QOXNIZXVSNWlzU2djeHVlWkFyY2hicTNDSnNjMDlXaXktNlFfQWNYSGVHbEpmZ0RzODBpWlZBNFhZc09ONi1n?oc=5",
+      "source": "The Maine Wire",
+      "sourceType": "news",
+      "published": "2026-12-10",
+      "found": "2026-12-11",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "court",
+      "summary": "Unanimous Supreme Court Ruling Broadens Consumer Protections Under 1988 Privacy Law",
+      "summaryBy": "source"
+    },
+    {
+      "id": "2ac0db3adee6",
+      "track": "privacy",
+      "title": "Beyond enforcement: What it will take to make India's data protection laws work",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeEYwVnhaTmo0b1dDU054QmUyUzVxWHdrNjl3M3oxVXBnNmVwTDdxdDdRZ19fQWRRRnVyRFk3S3hSQlhhWlFLcGswYmdIS2FzZjVUOXdWYmllNFM0eE5tbU1BWHBFaUxBVURHTzB0dGZjdG91YmduX1d1bGRtdjQtQ1JLbWpURlgwQWR2VU1jZ0RWMU1MczZFTE9mU1Y4Vmo0SjQxVA?oc=5",
+      "source": "IAPP",
+      "sourceType": "news",
+      "published": "2026-12-10",
+      "found": "2026-12-11",
+      "region": "asia",
+      "jurisdiction": "India",
+      "kind": "legislation",
+      "summary": "Beyond enforcement: What it will take to make India's data protection laws work",
+      "summaryBy": "source"
+    },
+    {
+      "id": "b7c761aeeb6c",
+      "track": "privacy",
+      "title": "Moscow court jails investigative journalist over personal data case",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYTlnd1dOV01aLWZ1bVVNSVR3ajNVenFvbk1DUHJzeUxLT2xXTk1QMHhDX2xNbTZMS29fR1VOZlU1bVZkUkVVTHR1Q2tYOUJUQ0xCWWN1SEZiYXdRY24yZWRLZ1VERFVPbUlzaTRjLVA4czhVZlQtaWN5YjlWVDJieGNyZHNTdVJqbHVLWUZlZW1feW83?oc=5",
+      "source": "Yahoo",
+      "sourceType": "news",
+      "published": "2026-12-10",
+      "found": "2026-12-11",
+      "region": "asia",
+      "jurisdiction": "Asia",
+      "kind": "court",
+      "summary": "Moscow court jails investigative journalist over personal data case",
+      "summaryBy": "source"
+    },
+    {
+      "id": "54b1d463c1d6",
+      "track": "privacy",
+      "title": "Regulating Personal Data Collection and the Need for Data Minimisation Under India's Data Protection Framework",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMVBKZVQ2QjUwS3d5ZGNyQUVoN1dDc2NrRThBam4weXo4aFJHdnRMQlpKdllydzVFN282bkR0VzhTenBRd3B2MFlCSlVfdU16M1VsM3ZaTlExV1F1VG1KMkhzaE1VVTZTVG5UUkZnT0tseEpZeVVybkltZHJNdENjS1I1WWhRQjNjMWlGNGk4QmFZOHFqYWRHNHRZOWJyblBNMWh0WTlIQ0g0dkNKc0xMVkdBMDNhdGZCQ19uZUZCN2JLODV2RmZwLU9GQUpzcDJISFVMbE9qUVUwT3VqNmxjX3p3?oc=5",
+      "source": "CyberPeace",
+      "sourceType": "news",
+      "published": "2026-12-10",
+      "found": "2026-12-11",
+      "region": "asia",
+      "jurisdiction": "India",
+      "kind": "standard",
+      "summary": "Regulating Personal Data Collection and the Need for Data Minimisation Under India's Data Protection Framework",
+      "summaryBy": "source"
+    },
+    {
+      "id": "b7a024f52940",
+      "track": "privacy",
+      "title": "DPDP Act 2023 and Small Clinics: What Doctors Must Do With Patient Data and Consent",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVDAtUjVGaXkwbXdKa0tidFlWQ29aRlVuWm5xSGd6YmZtZWY3dDYwSUpiM2N1NmFvc1lWS1dCbzVjLUw2M2tOOWFkNFFYUHdRSjB2ZjVTb0N5dTFDQy1DRkZvT2NydXQzRW1WNWlPNXpxdW10WmxnRk1ySnlFSERXWFI2OEFDcTQ5UHpPSjVTa0pZQWFoMG5TUWdENjJLRkhIY3c0WFJrYWdpbnhmaFRhSGh6RVFKbWRFMHljV3NFVVRPNzg3M052OVlQMEM?oc=5",
+      "source": "Legal Service India",
+      "sourceType": "news",
+      "published": "2026-12-10",
+      "found": "2026-12-11",
+      "region": "asia",
+      "jurisdiction": "India",
+      "kind": "legislation",
+      "summary": "DPDP Act 2023 and Small Clinics: What Doctors Must Do With Patient Data and Consent",
+      "summaryBy": "source"
+    },
+    {
+      "id": "7063bd5f63ab",
+      "track": "privacy",
+      "title": "DPDP Rules Did What Lobbying Couldn’t: A Seat for the CLO",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZjVSdWVLQV9GYVNpT2JvcEhCQVlVTDR0V2hMbUgzQjRPYXRzMmtfemlLU2xmbTlXeTA2M2FyY3pYUlNtM0Zjd3dIQ0JoaFFNS1pfbkYxeFFQRDZkRnJCOURGMWlLV0NKb0R0YkxBY0dsUS1qQ2QzaDFFdWlHV0JoNUx5X0tDYXM?oc=5",
+      "source": "TradeFlock",
+      "sourceType": "news",
+      "published": "2026-12-10",
+      "found": "2026-12-11",
+      "region": "asia",
+      "jurisdiction": "India",
+      "kind": "regulation",
+      "summary": "DPDP Rules Did What Lobbying Couldn’t: A Seat for the CLO",
       "summaryBy": "source"
     },
     {
@@ -480,6 +630,36 @@
       "jurisdiction": "Asia",
       "kind": "legislation",
       "summary": "Data Protection Bill Will End Misuse of Consumer Data, Penalise Violators: Minister",
+      "summaryBy": "source"
+    },
+    {
+      "id": "78564acf1a0c",
+      "track": "privacy",
+      "title": "Justices Take Broad View Of Video Privacy Law's Reach",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONGxmUlJqRGtrYnBrQWNKd3JCZ3pKOHNIQmpJWFN3WUFNZVUya1pCdWlaN1lFdXpTeW9YRnpCRmhRdDhnT1ctM3o4Ny0yRHlyWGhDSWg5SW5lWnFWLVFWaGZjQTNKaDJLYjhPNG9kcVk4OUJnTnFQMEplU3BoYWlFNmR4dmJJS3dXMkhmckhTQ3N1Wm8yLVBrOTBweXpyOGJjbDcxUnlvRdIBVkFVX3lxTE11ejZjcDFBdmlER1h6Q2FGX1dmUEtnTUFnOEpxY2ZoVG43NmkySHB3aEJZQ2JxY2piUVRfR0dKODNBMlpIN1FIbzg1UlFFN2lSMXhTdjh3?oc=5",
+      "source": "Law360",
+      "sourceType": "news",
+      "published": "2026-12-09",
+      "found": "2026-12-11",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "Justices Take Broad View Of Video Privacy Law's Reach",
+      "summaryBy": "source"
+    },
+    {
+      "id": "c89fd6f6d5e5",
+      "track": "privacy",
+      "title": "Malaysia’s PDPA Rules, Rewritten as App Requirements",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOUJNRVlkeUVZMmtvS1dyX3VvQmFEaFJ3X2pjMEhGSm8wU2cwa1NhWm8yOHNjLW41WUpJNlByVnlQZDNCeUJaM2JubFQzTmNjSDhxRmlTbk9YajFqS1RTWkdWWEotNU5ZSjF2QVlIcjhoa2d2OEduZjhGX21tMTY2bXhiMVc0b2M?oc=5",
+      "source": "Tech Critter",
+      "sourceType": "news",
+      "published": "2026-12-09",
+      "found": "2026-12-11",
+      "region": "asia",
+      "jurisdiction": "Malaysia",
+      "kind": "regulation",
+      "summary": "Malaysia’s PDPA Rules, Rewritten as App Requirements",
       "summaryBy": "source"
     },
     {
