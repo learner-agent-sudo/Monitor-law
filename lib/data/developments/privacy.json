@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-12-11T11:11:08.838Z",
+  "checked": "2026-12-12T11:32:06.465Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -11,7 +11,7 @@
       "name": "European Commission (Digital Strategy)",
       "type": "official",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -20,7 +20,7 @@
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
       "ok": true,
-      "found": 47,
+      "found": 42,
       "read": 100,
       "error": null
     },
@@ -29,7 +29,7 @@
       "name": "European Data Protection Supervisor",
       "type": "official",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -66,7 +66,7 @@
       "type": "official",
       "ok": true,
       "found": 2,
-      "read": 2,
+      "read": 3,
       "error": "1 of 3 queries failed: unexpected response shape"
     },
     {
@@ -101,7 +101,7 @@
       "name": "California Attorney General",
       "type": "official",
       "ok": true,
-      "found": 9,
+      "found": 10,
       "read": 10,
       "error": null
     },
@@ -121,7 +121,7 @@
       "ok": false,
       "found": 0,
       "read": 0,
-      "error": "HTTP 520"
+      "error": "response is not a feed"
     },
     {
       "id": "fpf",
@@ -155,7 +155,7 @@
       "name": "Data Protection Report (Norton Rose Fulbright)",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -164,7 +164,7 @@
       "name": "Privacy Matters (DLA Piper)",
       "type": "analysis",
       "ok": true,
-      "found": 3,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -173,7 +173,7 @@
       "name": "Hunton Privacy & Information Security Law",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 2,
       "read": 10,
       "error": null
     },
@@ -182,7 +182,7 @@
       "name": "Privacy World (Squire Patton Boggs)",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 2,
       "read": 10,
       "error": null
     },
@@ -191,7 +191,7 @@
       "name": "Debevoise Data Blog",
       "type": "analysis",
       "ok": true,
-      "found": 3,
+      "found": 1,
       "read": 200,
       "error": null
     },
@@ -218,8 +218,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 55,
-      "read": 55,
+      "found": 50,
+      "read": 50,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 55,
-      "read": 55,
+      "found": 46,
+      "read": 46,
       "error": null
     },
     {
@@ -236,9 +236,9 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 107,
-      "read": 107,
-      "error": null
+      "found": 59,
+      "read": 59,
+      "error": "1 of 2 queries failed: HTTP 429"
     }
   ],
   "items": [
@@ -255,6 +255,66 @@
       "jurisdiction": "United States",
       "kind": "legislation",
       "summary": "Massachusetts Legislature Passes Social Media Legislation That Combats Manipulative Design. Now, It Should Pass a Strong Data Privacy Law.",
+      "summaryBy": "source"
+    },
+    {
+      "id": "2fb3d727eab4",
+      "track": "privacy",
+      "title": "Nine Privacy Regulators Collaborate on Global Privacy Control Signal Enforcement: CalPrivacy, California Office of the Attorney General, and Seven Other State Attorneys General Launch Bipartisan Sweep Targeting Ignored Opt-Out Signals",
+      "url": "https://www.privacyworld.blog/2026/12/nine-privacy-regulators-collaborate-on-global-privacy-control-signal-enforcement-calprivacy-california-office-of-the-attorney-general-and-seven-other-state-attorneys-general-launch-bipartisan-sweep/",
+      "source": "Privacy World (Squire Patton Boggs)",
+      "sourceType": "analysis",
+      "published": "2026-12-11",
+      "found": "2026-12-12",
+      "region": "us",
+      "jurisdiction": "California",
+      "kind": "regulation",
+      "summary": "On December 9, 2026, the California Privacy Protection Agency (CalPrivacy), California Attorney General Rob Bonta, and attorneys general of seven other states announced a bipartisan investigative sweep into possible noncompliance with Global Privacy Control (GPC) and other opt-out preference signal…",
+      "summaryBy": "source"
+    },
+    {
+      "id": "e50f06ecc0ba",
+      "track": "privacy",
+      "title": "Google Fined By Irish Privacy Regulator For Location Data 09/22/2026",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR01ydXFIU0FycVF0OFZ0VDVPTndldkp4ZHlBT29PQWlxSlhzdjhqbUt2a0syWmprTjJyS0kzWmhNS2NaY2piZFhrQVpyY2ZaRE8ybUc0cG51dnJOZDdveldwdElObklDTm5raS05Y1BObkRybG5DeW9UZWR0SG9ZMll3bVloMTVRMHVnZDRENjYwcy1tdW91NVl1LWdxWUtFQVh2cmtRaEhqR3BCMWc?oc=5",
+      "source": "MediaPost",
+      "sourceType": "news",
+      "published": "2026-12-11",
+      "found": "2026-12-12",
+      "region": "eu",
+      "jurisdiction": "Ireland",
+      "kind": "enforcement",
+      "summary": "Google Fined By Irish Privacy Regulator For Location Data 09/22/2026",
+      "summaryBy": "source"
+    },
+    {
+      "id": "eae60ef18fdd",
+      "track": "privacy",
+      "title": "Europe’s AI Data Proposal Splits Privacy Watchdogs and Advocates",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUtuNVYzalV5dDlsNXhyVGkwaXZNZmhMMlRNMDh3UElLbnR3YllmVm9Lb0tVS1E2alBkQml5VVNhN1NhelBRb3BDWlA5TjFLUEVnWUM3anNfXzlteVZYdmxzYmlOTUpQMkIwZ2FPTFhOazI1VmpwaUlkUFk4aVlMQmI0WXRNWXM1SWVLZF9nT2NBUGtCY3M4?oc=5",
+      "source": "Gadget Review",
+      "sourceType": "news",
+      "published": "2026-12-11",
+      "found": "2026-12-12",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "other",
+      "summary": "Europe’s AI Data Proposal Splits Privacy Watchdogs and Advocates",
+      "summaryBy": "source"
+    },
+    {
+      "id": "163b41eac5a5",
+      "track": "privacy",
+      "title": "Human-Centered Attacks and Fragmented State Laws Reshape Data Privacy Risk",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbjZFcjlWeVIzN04wZjVzdFJyZ2pmTVZ6anRibENFZlJWVmQxOWFXRVY4Qy1sX2dJZGEtcVlyaE1jemtEQWlkVzJqYmVkMk5HaGg4cWVEbVdOTmZDdEdwSGVnV2I1TnJtd21ZSDYtRWlvTS1DVi1nLWVyVEd3dUpnUnJCSGlINUd0QnpGaklHNFNCZ2xNcGhhVF8tcTg5TjI3X3Bmbi1EOA?oc=5",
+      "source": "Risk & Insurance",
+      "sourceType": "news",
+      "published": "2026-12-11",
+      "found": "2026-12-12",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "Human-Centered Attacks and Fragmented State Laws Reshape Data Privacy Risk",
       "summaryBy": "source"
     },
     {
@@ -450,6 +510,21 @@
       "jurisdiction": "India",
       "kind": "regulation",
       "summary": "DPDP Rules Did What Lobbying Couldn’t: A Seat for the CLO",
+      "summaryBy": "source"
+    },
+    {
+      "id": "5ec63e25aa0a",
+      "track": "privacy",
+      "title": "Why A 1988 Video Privacy Law Just Caught Every Newsletter Publisher Off Guard",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeUJEWFhKVTRJRTRhZFFaalBuMHpxUUt6TG1KalJYT2xSa1puY3JqM3duTzV6WHVzWFpXZ3VZUGxoRm5rMEd6UVFpRjV5b3pucGJDWU0tRXRDR2ZTMHJPdGtRZms1UG5Xcnh0dGNNZlFHZl9lLWlzYU9qVW42TjhmT2V0M29DSGliR2pfdHl1b2VvTkZsaEE?oc=5",
+      "source": "ИФЗ РАН",
+      "sourceType": "news",
+      "published": "2026-12-10",
+      "found": "2026-12-12",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "Why A 1988 Video Privacy Law Just Caught Every Newsletter Publisher Off Guard",
       "summaryBy": "source"
     },
     {
@@ -660,6 +735,21 @@
       "jurisdiction": "Malaysia",
       "kind": "regulation",
       "summary": "Malaysia’s PDPA Rules, Rewritten as App Requirements",
+      "summaryBy": "source"
+    },
+    {
+      "id": "82825c857305",
+      "track": "privacy",
+      "title": "Updates to California’s Privacy Laws [Day 5 of 12 Days of California Labor and Employment: 2026 Year in Review]",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb1U1RTFIR1RNREVLSjZERmF5RDY5dTZPR21lUjNjWk1wNGVsdWo0XzBNUHdBUVRfcVhUSDc5ZXBaOE82em1CUEQ1enNpS0ZldTkxaVBvdm40aXprQTd2OWdaMU9aRG5KQlZOQWdMUWI0S2EtcDF5TUNfa1VGRERCOGhZejdtdw?oc=5",
+      "source": "JD Supra",
+      "sourceType": "news",
+      "published": "2026-12-09",
+      "found": "2026-12-12",
+      "region": "us",
+      "jurisdiction": "California",
+      "kind": "legislation",
+      "summary": "Updates to California’s Privacy Laws [Day 5 of 12 Days of California Labor and Employment: 2026 Year in Review]",
       "summaryBy": "source"
     },
     {
