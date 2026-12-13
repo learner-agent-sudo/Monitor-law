@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-12-12T11:32:06.465Z",
+  "checked": "2026-12-13T09:18:27.988Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -20,7 +20,7 @@
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
       "ok": true,
-      "found": 42,
+      "found": 26,
       "read": 100,
       "error": null
     },
@@ -38,7 +38,7 @@
       "name": "CNIL (France)",
       "type": "official",
       "ok": true,
-      "found": 4,
+      "found": 3,
       "read": 10,
       "error": null
     },
@@ -66,7 +66,7 @@
       "type": "official",
       "ok": true,
       "found": 2,
-      "read": 3,
+      "read": 2,
       "error": "1 of 3 queries failed: unexpected response shape"
     },
     {
@@ -83,7 +83,7 @@
       "name": "NIST",
       "type": "official",
       "ok": true,
-      "found": 2,
+      "found": 1,
       "read": 40,
       "error": null
     },
@@ -121,7 +121,7 @@
       "ok": false,
       "found": 0,
       "read": 0,
-      "error": "response is not a feed"
+      "error": "HTTP 520"
     },
     {
       "id": "fpf",
@@ -137,7 +137,7 @@
       "name": "Inside Privacy (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 2,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -173,7 +173,7 @@
       "name": "Hunton Privacy & Information Security Law",
       "type": "analysis",
       "ok": true,
-      "found": 2,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -218,8 +218,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 50,
-      "read": 50,
+      "found": 55,
+      "read": 55,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 46,
-      "read": 46,
+      "found": 53,
+      "read": 53,
       "error": null
     },
     {
@@ -236,12 +236,42 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 59,
-      "read": 59,
-      "error": "1 of 2 queries failed: HTTP 429"
+      "found": 107,
+      "read": 107,
+      "error": null
     }
   ],
   "items": [
+    {
+      "id": "917c8eb89934",
+      "track": "privacy",
+      "title": "India’s Privacy Law Faces Its Real-World Test",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mMzBzdFRNaWpXdmNoU0ItV2F1N2hrMXRUOUhkcWxfS0dYNmVraWVpT09GVlhXZV9tNkNrXzl5R1d1UFhFWkZ2LTR6akdrWmw3SXpLN0RqbHpwQzNpaS1HYlVnc2lweVFNc2FhR00wS1JWT2RWMkcxSjhCLXdUVm8?oc=5",
+      "source": "South Asian Herald",
+      "sourceType": "news",
+      "published": "2026-12-13",
+      "found": "2026-12-13",
+      "region": "asia",
+      "jurisdiction": "India",
+      "kind": "legislation",
+      "summary": "India’s Privacy Law Faces Its Real-World Test",
+      "summaryBy": "source"
+    },
+    {
+      "id": "84aa3eb1786b",
+      "track": "privacy",
+      "title": "Australia weighs EU-style privacy rules after major data breaches",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOGJaLTZxWWZRSWRaX201TGNKd084WHRVY010c1dkNnFldk9ERFIyREp6NHhlUnpKc0pLRTdwZ0FaOURHemZ0aWRDWDY3c1FGR2NLdFQ5QmpoTjlCQWE0TmdwOW5WZ2doYngxUGItS2VCVjRCQ2txNm1mb3VIdDFtQUVVSXI2azlRSHhfSHA3NkVvUHVISzY4aDhWbkFhbmJodGJfMkl6SGFjSHFS?oc=5",
+      "source": "Dosya Haber",
+      "sourceType": "news",
+      "published": "2026-12-12",
+      "found": "2026-12-13",
+      "region": "other",
+      "jurisdiction": "Australia",
+      "kind": "regulation",
+      "summary": "Australia weighs EU-style privacy rules after major data breaches",
+      "summaryBy": "source"
+    },
     {
       "id": "4953097bec75",
       "track": "privacy",
@@ -315,6 +345,21 @@
       "jurisdiction": "United States",
       "kind": "legislation",
       "summary": "Human-Centered Attacks and Fragmented State Laws Reshape Data Privacy Risk",
+      "summaryBy": "source"
+    },
+    {
+      "id": "edeee86a913e",
+      "track": "privacy",
+      "title": "Viewpoint: California’s New Insurance Privacy Law – A To-Do List for Insurers, Producers",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2NVhVZlRHRVlwelg0M2lQVlJyRmdna2JwbTFvWUgzRmoxLU5tTlJxTnlwU0ttSGhsbEkwcGQ2QkhNVVRVTkcxU29QdDVOUjl4R2ZKdTh2Qy1QTDl4UlM5cm50aXRiaFpmdEViYWxOT2pTQQ?oc=5",
+      "source": "Insurance Journal",
+      "sourceType": "news",
+      "published": "2026-12-11",
+      "found": "2026-12-13",
+      "region": "us",
+      "jurisdiction": "California",
+      "kind": "legislation",
+      "summary": "Viewpoint: California’s New Insurance Privacy Law – A To-Do List for Insurers, Producers",
       "summaryBy": "source"
     },
     {
@@ -525,6 +570,36 @@
       "jurisdiction": "United States",
       "kind": "legislation",
       "summary": "Why A 1988 Video Privacy Law Just Caught Every Newsletter Publisher Off Guard",
+      "summaryBy": "source"
+    },
+    {
+      "id": "0ddb4f21ab31",
+      "track": "privacy",
+      "title": "Data Privacy and Cybersecurity Client Alert | December 2026 | Bought The Candy, Not The Movie? The Supreme Court Grants You Consumer Status Under The VPPA",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUUNUN0poZ2pTdlJKSTBwMkxqWVlJX3B2MFZxX0VlbVlUU3pXWjB2WVYzOUFvWWZSMnd4blZNb05paE9vUC15c1RJdlZsWHlUeW56ZDg3QWxBakRXM0xtczFaUG5BdGQzckRDMTFaVXZJUFdSWUpjeVlERGhFREtpZS02ZWFCeTA?oc=5",
+      "source": "JD Supra",
+      "sourceType": "news",
+      "published": "2026-12-10",
+      "found": "2026-12-13",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "court",
+      "summary": "Data Privacy and Cybersecurity Client Alert | December 2026 | Bought The Candy, Not The Movie? The Supreme Court Grants You Consumer Status Under The VPPA",
+      "summaryBy": "source"
+    },
+    {
+      "id": "32e6de80d6ea",
+      "track": "privacy",
+      "title": "Supreme Court revives online privacy lawsuit. What it could mean for your personal data",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVDlXUlRIYU9RRmk3R2hnM2pEUDg2ZHhIbGRFd3R1VHY5T2o3cUtGQy1xZkw1cGhzaElkbkxtVEZibm5pSnFacjBlemZYVTlLWTB3bE1xbllDWFoxMjFTc2RRVTEtazZJSHZsU2pETmIyTDlsdVRHZGJwaTZEcTVWeTM5cG1oWG40aTZfNWNOdHd2Q0dMT2xzWGF2ZlVDdG5BRWxNZzZWVU42dmJ5T09tQkl5RGluNTJEWF9pSlB0LVNMdUgyaWhBctIB3AFBVV95cUxNb2tkRUtDSlpMU0R5OWxVUkVQZU5JTkxJZzhWaFJ3ejVLOTBtMVhGak90dHlPMVhGalY2WXlvS180aktKTnBGM2tud3h5dndZVXJLS3VQRl9QNkZqMTltallXVWtibENXTndwa1R3dFNTcVhsSlAzNlB3Zk9NWUlFNGtYUWM5U1dOOTBsWnR5WEk1VHBXNHJNVWN3S2RyakhkUm9SclZUWVVLeG40LVMya19RYmtkOW5OcFFIN0hVcWFWMHhFRVl5X25NaTdHWXQwckpfdHB2U3V0VjBD?oc=5",
+      "source": "MassLive.com",
+      "sourceType": "news",
+      "published": "2026-12-10",
+      "found": "2026-12-13",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "court",
+      "summary": "Supreme Court revives online privacy lawsuit. What it could mean for your personal data",
       "summaryBy": "source"
     },
     {
@@ -750,6 +825,21 @@
       "jurisdiction": "California",
       "kind": "legislation",
       "summary": "Updates to California’s Privacy Laws [Day 5 of 12 Days of California Labor and Employment: 2026 Year in Review]",
+      "summaryBy": "source"
+    },
+    {
+      "id": "89695c38a6e0",
+      "track": "privacy",
+      "title": "Singapore considers regulatory review as AI glasses raise privacy issues",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdFd3ODhIRzF3T3JaWEJKNE9EdFVERmo2VE9iQk5MOUpWUEJfN3Z4MFItSGRUSnQ5NnY4R0JOT2dmekpUWEc2SjZQUjQwSjB3aGcyZTZuUEhnU0pYYWtza1BrcExWQzRSUDRRTG82WjVzN05lYXptOVdFWERNTlpIZVJXRE5pYWp6Vm1raXFKZnE4REFjcUg5Uw?oc=5",
+      "source": "Latest news from Azerbaijan",
+      "sourceType": "news",
+      "published": "2026-12-09",
+      "found": "2026-12-13",
+      "region": "asia",
+      "jurisdiction": "Singapore",
+      "kind": "other",
+      "summary": "Singapore considers regulatory review as AI glasses raise privacy issues",
       "summaryBy": "source"
     },
     {
