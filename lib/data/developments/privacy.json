@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-12-13T09:18:27.988Z",
+  "checked": "2026-12-14T09:43:14.644Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -20,7 +20,7 @@
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
       "ok": true,
-      "found": 26,
+      "found": 36,
       "read": 100,
       "error": null
     },
@@ -38,7 +38,7 @@
       "name": "CNIL (France)",
       "type": "official",
       "ok": true,
-      "found": 3,
+      "found": 4,
       "read": 10,
       "error": null
     },
@@ -73,17 +73,17 @@
       "id": "ftc",
       "name": "Federal Trade Commission",
       "type": "official",
-      "ok": true,
-      "found": 2,
-      "read": 10,
-      "error": null
+      "ok": false,
+      "found": 0,
+      "read": 0,
+      "error": "HTTP 404"
     },
     {
       "id": "nist",
       "name": "NIST",
       "type": "official",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 40,
       "error": null
     },
@@ -101,7 +101,7 @@
       "name": "California Attorney General",
       "type": "official",
       "ok": true,
-      "found": 10,
+      "found": 5,
       "read": 10,
       "error": null
     },
@@ -128,7 +128,7 @@
       "name": "Future of Privacy Forum",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -164,7 +164,7 @@
       "name": "Privacy Matters (DLA Piper)",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -218,8 +218,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 55,
-      "read": 55,
+      "found": 68,
+      "read": 68,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 53,
-      "read": 53,
+      "found": 44,
+      "read": 44,
       "error": null
     },
     {
@@ -236,12 +236,42 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 107,
-      "read": 107,
+      "found": 114,
+      "read": 114,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "9324535046e7",
+      "track": "privacy",
+      "title": "China issues guidelines to clarify identification of personal information",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSEJBaEg3R29DX29MVjl2djdJTldLNm5Bbm9NcEZwbEQ2VUQyVEJkNUFPSHRFaHRKX09mS0pjNTNMejR1cFhEblJvNVRxbTdMZVpoSnFOTUpkM0FWZWR1NVRfdlNTX1FJUml6Ymg4VDE1MVplR3ZaZ0Itb2xJOEIybjhjc1BnNGhPLUJSdldOck5uZlllTEtzMkIwZ25pMDY2VFIyVl9xNUdBSGcxeTc0bXlMSE1vMWJKbF95N3pvYjlidGhyUXNLY1NVZ25XX2NIeWFTWNIBWkFVX3lxTE9oSzM4Y2k1NERuQlItYXhLMzd1Z190X2pVOXRJcGc2RzlRQ0ZHMVp4T3dWeEU0ekhUaFpZN0h1cE5iSWx5YXVZdnZSZnh0SHZIa0RHNmRiNi1hQQ?oc=5",
+      "source": "MLex",
+      "sourceType": "news",
+      "published": "2026-12-14",
+      "found": "2026-12-14",
+      "region": "asia",
+      "jurisdiction": "China",
+      "kind": "guidance",
+      "summary": "China issues guidelines to clarify identification of personal information",
+      "summaryBy": "source"
+    },
+    {
+      "id": "373eafc518d3",
+      "track": "privacy",
+      "title": "South Korea's Naver, Kakao, Coupang CEOs Urge Privacy Regulator to Offer Tax Breaks for Security Spending, Rework AI Agent Rules",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MU185NGliWGxNVVlzQUhaWjV6cmo0YmdmNFExbjBSZUxpbnJwR3M5YUNfcjE1aktwc1VMdG9YbHZQeXk1cGJSVzQ4S3dXb252UWZTVE5BN1hjblFIZHRjaHdUSDhhOExQY1liZDFQSHpWOTJzY2c?oc=5",
+      "source": "BigGo Finance",
+      "sourceType": "news",
+      "published": "2026-12-14",
+      "found": "2026-12-14",
+      "region": "asia",
+      "jurisdiction": "South Korea",
+      "kind": "regulation",
+      "summary": "South Korea's Naver, Kakao, Coupang CEOs Urge Privacy Regulator to Offer Tax Breaks for Security Spending, Rework AI Agent Rules",
+      "summaryBy": "source"
+    },
     {
       "id": "917c8eb89934",
       "track": "privacy",
@@ -258,6 +288,96 @@
       "summaryBy": "source"
     },
     {
+      "id": "7221265c3827",
+      "track": "privacy",
+      "title": "Belgian privacy regulator finds 5 GDPR breaches at bailiff, imposes no fine",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSVhJMWkwMmZBRjB6eDBGREV0RDZDUl90Q2xCdS03ZEF4TklrSWs4WTFOVFBxTWhIWjkxSXlhTnZVc1o2Zzh3d3BjanpCa090MGtodjY3WGxPS0poNEl2RWNVaFhtR2hJdS1KNGtyTFRNdWowcld5OHI4SVJUSmpoUDFFTjE1eEtnT0pUaGh0djhlRlNDTFd3?oc=5",
+      "source": "PPC Land",
+      "sourceType": "news",
+      "published": "2026-12-13",
+      "found": "2026-12-14",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "enforcement",
+      "summary": "Belgian privacy regulator finds 5 GDPR breaches at bailiff, imposes no fine",
+      "summaryBy": "source"
+    },
+    {
+      "id": "935d63c53b5f",
+      "track": "privacy",
+      "title": "Data protection officer who refused to report loses post, Munich court rules",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZV9pdE9ZeWJJbFJMVXFjV2ZmS1A5M1NYNl9ZM3p0MmYtckRWcXlTclhPVVJqdEFpZWd5bkYtNEZpM2NacFRGbmx2aUVObU5zQnI1eHZYRGhVRDRNOEVSZHR3eXBESTc5clo2bHN2R2FKZWxocFZ5N2ZrTDl6R2Z0V2xzMzc0c1NTQ2hDc2Nsb0YybXRPWmJ1Zg?oc=5",
+      "source": "PPC Land",
+      "sourceType": "news",
+      "published": "2026-12-13",
+      "found": "2026-12-14",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "court",
+      "summary": "Data protection officer who refused to report loses post, Munich court rules",
+      "summaryBy": "source"
+    },
+    {
+      "id": "fac203356a41",
+      "track": "privacy",
+      "title": "Analytics firm faces German top court ruling over cookies set without consent",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVXQ0dE12QjJnZW81T3JnTExJSkVTWHZWWGNndXJzckpxSnRzUDh2X0tKMkZrei10ZXFtLVhDeFBQZW5IQVZMT2hEYVV6SXpwd0tEWmFfMWg5U2k0bGVYVUd3dmViMnRxRmR3OTdUemlSemtPNDhvLXJSNkoyZTIxZGUtYURLU3dnQVhLZ1NZU0pCWDc0Sy1kUVYwVQ?oc=5",
+      "source": "PPC Land",
+      "sourceType": "news",
+      "published": "2026-12-13",
+      "found": "2026-12-14",
+      "region": "eu",
+      "jurisdiction": "Germany",
+      "kind": "court",
+      "summary": "Analytics firm faces German top court ruling over cookies set without consent",
+      "summaryBy": "source"
+    },
+    {
+      "id": "84f7fb35c070",
+      "track": "privacy",
+      "title": "One Conjunction, Wider Protection: Indonesia’s Constitutional Court and the Duty to Appoint Data Protection Officers -By Bayu Dwi Wijayanto",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYVZZVUItMTJDYmlyY3BZLWIwR0NFN3RKRkstZDBCTDBTWExuRERqX3VRU0FJVlFwZnJhN3VWNlBDR0hDSGhZYkw2TzR2b2NwdGl0U2lvcUlaSmlidkdrTW10ZEFrQVBaRUludG5XZlZPQ1R2elRLeE5fQzFqYWxqNTVhSmRUcGlSYkdOSXpCcGNna3FrRHJzNWp3UUw3WGh2ZElUOFNycHJTb09WYTZJRV9LdUltSXNXS1ZKV2VwQ0ZyTWRyaE9BamRYT2N1ME1oREx1ZUg3TW15ck9SYURwSmRiSEtUMnBrLTlGQVdDdERrM2RyQlN1S0R6UQ?oc=5",
+      "source": "Opinion Nigeria",
+      "sourceType": "news",
+      "published": "2026-12-13",
+      "found": "2026-12-14",
+      "region": "asia",
+      "jurisdiction": "Indonesia",
+      "kind": "court",
+      "summary": "One Conjunction, Wider Protection: Indonesia’s Constitutional Court and the Duty to Appoint Data Protection Officers -By Bayu Dwi Wijayanto",
+      "summaryBy": "source"
+    },
+    {
+      "id": "a6d4b1596d47",
+      "track": "privacy",
+      "title": "California's privacy fines get a 7% cost-of-living raise",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LYU9VMjQ4bDFRZjhaUk5zTWEyaFQzNTJaU0RjRFNCY2NtNVJ0WVBMTHZGUFhWRmxGcmxtRUtZQmVablBVdUpkQjNqaldmVFpUc1B5bmV0c09aUGIzSmJGT0d2amREdDc1WHZBQ0t4WmZNRXZRbGNlb2ZsNFQ?oc=5",
+      "source": "PPC Land",
+      "sourceType": "news",
+      "published": "2026-12-13",
+      "found": "2026-12-14",
+      "region": "us",
+      "jurisdiction": "California",
+      "kind": "enforcement",
+      "summary": "California's privacy fines get a 7% cost-of-living raise",
+      "summaryBy": "source"
+    },
+    {
+      "id": "3bb4963a12ec",
+      "track": "privacy",
+      "title": "China's standards body counts ad IDs and 'likes' as personal information",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU21vSjNaTVJiNjh4VFRrc3UtVHpRS1NURV9Bbk9ERUlLMWRmb3lPWHRHMkxNWHVmbE5lYUJTeDZ1enNWZmxaT3drYjN1eVAyXzZlSzZTaUpTSFhhYkJ4d2huY3E0UWdhc1lmZmlWaGRhUXVLeWhZY0o5VHRqMk5nbm52WVNLMG1GR3dVd0RWU0I?oc=5",
+      "source": "PPC Land",
+      "sourceType": "news",
+      "published": "2026-12-13",
+      "found": "2026-12-14",
+      "region": "asia",
+      "jurisdiction": "China",
+      "kind": "standard",
+      "summary": "China's standards body counts ad IDs and 'likes' as personal information",
+      "summaryBy": "source"
+    },
+    {
       "id": "84aa3eb1786b",
       "track": "privacy",
       "title": "Australia weighs EU-style privacy rules after major data breaches",
@@ -270,6 +390,21 @@
       "jurisdiction": "Australia",
       "kind": "regulation",
       "summary": "Australia weighs EU-style privacy rules after major data breaches",
+      "summaryBy": "source"
+    },
+    {
+      "id": "b08fb4f9d4ca",
+      "track": "privacy",
+      "title": "Review Finds Telecom IoT Privacy Rules Lag Behind Innovation",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaG9LSV85REVPYlU4M0tkWGxTYWRIUXZ3dUV1V3huZWFkbk00MFpDV3NmcG5QV1Q3Y29tVjNkdnFsdzFVME9kZk5hWGRCZ2NoY2RmQnlOMjQtWXgyY1RNdjBDSGNmSDFsRW5zc2kzMmhPWEo0UjZvNGZFbjYwd2ZyRnREbjZKYzVzZ2Zoemtn?oc=5",
+      "source": "Bioengineer.org",
+      "sourceType": "news",
+      "published": "2026-12-12",
+      "found": "2026-12-14",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "regulation",
+      "summary": "Review Finds Telecom IoT Privacy Rules Lag Behind Innovation",
       "summaryBy": "source"
     },
     {
@@ -600,6 +735,51 @@
       "jurisdiction": "United States",
       "kind": "court",
       "summary": "Supreme Court revives online privacy lawsuit. What it could mean for your personal data",
+      "summaryBy": "source"
+    },
+    {
+      "id": "f710f77b4f95",
+      "track": "privacy",
+      "title": "An old video privacy law just got new life. Here’s why internet users should care",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVEdWWEJDeXgxQnVqLUltclhIcjNCYTh0dUdqaEN2Qy1jNUkzWWZ6OU5HQkR6eFdwRDNacU41a1RuWnVFcTF2UjctWnctSHFGZ1dDc05yVERBMkFoNFFGajVuTUdiM0g4X1hlbnZXMlFGenFEV25NYm1yUTdDMmpiazN4WXd6cUd2emVLYVVUWQ?oc=5",
+      "source": "Yahoo",
+      "sourceType": "news",
+      "published": "2026-12-10",
+      "found": "2026-12-14",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "An old video privacy law just got new life. Here’s why internet users should care",
+      "summaryBy": "source"
+    },
+    {
+      "id": "203f7d39bc8b",
+      "track": "privacy",
+      "title": "The DPDP Act: Are Indian businesses prepared for the biggest shift in data privacy?",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTkN3Y25ob1ZPOWRqa2tKV2lqeVpna2tXMDI3M18wQ2NDdktoVlItNUVIdUZ1NHZvYVRybGNSWHBzWUROSU16NnpvVEh4eUo5WF80N3hUYlBYZmxjRlg1dzNVYWY0c1hhaldYRmprYWR3NnJGTGN0YXYtQzhmMWV4VHNhdDhnOXRpZjFRdzZiZ0hXOXI4UWh3ZTZod19vYmphT3BJVVczTlBoX01uMjNpaHJ0aGlsUFd2S0NHeUYxcXlMcWt0X3NPVmlGR3M5bmtBWDBxSDNyVGc5NDFtUFNIRlgzU21NbjU5TjIwWHQ0NzNhNEZu0gH6AUFVX3lxTFBnMkNfQms0LTVITXBUaWhPS2dmcndjSGMxU2VYZkRxVDR4bC1FMDh1YklxTlhhWTRibDZSTWVRQ0tBRjJURlZsbGVIR3JwNU1LZk5vRXY3dldkQnVZbXNlSXEwaVNxRTNrYnM2dXZDWm5FQXMtSkhIbVhPd2xXNmcwaEI1d0h2SzJ6WHBuX1paUXBfOExwOC1xM1dBWHlQZkM4alBDWWU1YU44MzRWbU1ibFA1QkxkSHJzMmdlMkZNTENhXzBxb3J2RE94MkN2X2I1eDVoQVN6TG5VZGVRUFFIWDJoZlpxaEhGd2lISG1WSnBJd3R2djV0eEE?oc=5",
+      "source": "The Week",
+      "sourceType": "news",
+      "published": "2026-12-10",
+      "found": "2026-12-14",
+      "region": "asia",
+      "jurisdiction": "India",
+      "kind": "legislation",
+      "summary": "The DPDP Act: Are Indian businesses prepared for the biggest shift in data privacy?",
+      "summaryBy": "source"
+    },
+    {
+      "id": "413577c245c0",
+      "track": "privacy",
+      "title": "DNLU Jabalpur, IALA launch 3rd batch of live course on Data Privacy Law, DPDP implementation and AI: Register now!",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUUxTU2pMQmRfRXBRdkJzWktXOFFQekNTdmV4VklJVlJXWXRMSHRZRUl1TVFxeEpMUjhqZHk3YXdkLWtZWnhnY1V4cEo1U1hwZDk0b2dPU2Izc0xqZ1NsQ0UyemUxVms5QVRVWkxhQlpEWlFOanR2N3RiN29PaG9VZlRqRDZjRVp6NTg3aV90T1JKZXoxeEFta0JCX0l6R3lKem5nSlBiV0dzNWxJWnBmNFE4cDl6SF9pR19WWkV6S3VneUhXbVBLSS1iSVFOdVBVMER1VDJSNk1UTlJoc0RVZE1ZWdIB8AFBVV95cUxOUEtKWl8xdHhsb0tiUWExS0lvUG5HMmV4UmVTdmpuWm5VRjlZdXN6U2doSVRVQXQ3eTVmUUJnSXFCNFctRE5BYTNjSGdqN0s4dWhVd1IxeVNsTEVyWUJCX1VVUU9YVFVZZWJ0OGEyVnY4b05BRThuVWwwSklvZnhQRnliSFV2VkhXTlRIaWxIMnZ3ZnNIby1OXzhOYU1uaWxVdWM2ZnV6c2pXQWRuZ2tVa2pmN29waVY1eHZ2MDZfZno3NkV1RFVickJLMHBmdU1xVGphWXFfdU4zdVoxWXJKbDFlWmdQZkJMWlJoamowa2U?oc=5",
+      "source": "Bar and Bench",
+      "sourceType": "news",
+      "published": "2026-12-10",
+      "found": "2026-12-14",
+      "region": "asia",
+      "jurisdiction": "India",
+      "kind": "legislation",
+      "summary": "DNLU Jabalpur, IALA launch 3rd batch of live course on Data Privacy Law, DPDP implementation and AI: Register now!",
       "summaryBy": "source"
     },
     {
