@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-12-15T15:45:21.648Z",
+  "checked": "2026-12-16T09:38:19.332Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -20,7 +20,7 @@
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
       "ok": true,
-      "found": 56,
+      "found": 70,
       "read": 100,
       "error": null
     },
@@ -38,7 +38,7 @@
       "name": "CNIL (France)",
       "type": "official",
       "ok": true,
-      "found": 2,
+      "found": 3,
       "read": 10,
       "error": null
     },
@@ -55,10 +55,10 @@
       "id": "opc-canada",
       "name": "Office of the Privacy Commissioner of Canada",
       "type": "official",
-      "ok": false,
+      "ok": true,
       "found": 0,
-      "read": 0,
-      "error": "UND_ERR_CONNECT_TIMEOUT"
+      "read": 680,
+      "error": null
     },
     {
       "id": "federal-register",
@@ -92,7 +92,7 @@
       "name": "Congress bills (GovInfo)",
       "type": "official",
       "ok": true,
-      "found": 95,
+      "found": 100,
       "read": 100,
       "error": null
     },
@@ -101,7 +101,7 @@
       "name": "California Attorney General",
       "type": "official",
       "ok": true,
-      "found": 5,
+      "found": 7,
       "read": 10,
       "error": null
     },
@@ -110,7 +110,7 @@
       "name": "Hong Kong Government press releases",
       "type": "official",
       "ok": true,
-      "found": 89,
+      "found": 98,
       "read": 100,
       "error": null
     },
@@ -128,7 +128,7 @@
       "name": "Future of Privacy Forum",
       "type": "analysis",
       "ok": true,
-      "found": 2,
+      "found": 3,
       "read": 10,
       "error": null
     },
@@ -137,7 +137,7 @@
       "name": "Inside Privacy (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 0,
+      "found": 2,
       "read": 10,
       "error": null
     },
@@ -173,7 +173,7 @@
       "name": "Hunton Privacy & Information Security Law",
       "type": "analysis",
       "ok": true,
-      "found": 0,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -182,7 +182,7 @@
       "name": "Privacy World (Squire Patton Boggs)",
       "type": "analysis",
       "ok": true,
-      "found": 2,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -191,7 +191,7 @@
       "name": "Debevoise Data Blog",
       "type": "analysis",
       "ok": true,
-      "found": 2,
+      "found": 1,
       "read": 200,
       "error": null
     },
@@ -208,18 +208,18 @@
       "id": "law-asia",
       "name": "Law.asia",
       "type": "analysis",
-      "ok": true,
-      "found": 10,
-      "read": 10,
-      "error": null
+      "ok": false,
+      "found": 0,
+      "read": 0,
+      "error": "HTTP 403"
     },
     {
       "id": "gnews-eu",
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 64,
-      "read": 64,
+      "found": 65,
+      "read": 65,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 31,
-      "read": 31,
+      "found": 36,
+      "read": 36,
       "error": null
     },
     {
@@ -236,12 +236,72 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 121,
-      "read": 121,
+      "found": 116,
+      "read": 116,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "eecb6704d42c",
+      "track": "privacy",
+      "title": "Hong Kong proposes 48-hour data breach reporting rule and multimillion-dollar fines",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa3UzYXZfc2cyWEZPcURzRWxJWjFkZVN0bnF6NjJaU0pmVy1DcXAzWXN2aGZJRGFva3JmUGlaeEo1dnU2bHRMazZxTnJqd1k4d0cxakFWM3cwS0p3cVcxMnB1YVZZU2ZsN1VYR1I5RVFDMmxLNnVhUk9rOWRWYlc4N3lvbVFVOTNwbEFHUkpoc011TENqZVVXS1gwZ196b1hBYzNWcGQxa3hWRktOTGhqaW95aG53QWdRcUNYbkF6VThsTUExSDZXLWlwMGFCQms?oc=5",
+      "source": "The Standard (HK)",
+      "sourceType": "news",
+      "published": "2026-12-16",
+      "found": "2026-12-16",
+      "region": "asia",
+      "jurisdiction": "Hong Kong",
+      "kind": "enforcement",
+      "summary": "Hong Kong proposes 48-hour data breach reporting rule and multimillion-dollar fines",
+      "summaryBy": "source"
+    },
+    {
+      "id": "2f9ecfe52784",
+      "track": "privacy",
+      "title": "Law report - The price of free: Personal data as payment under EU Consumer Protection Law",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaFUxUllhNk00WVVfcnpuWm5wVjJYWDRqRmw2bXZoYkZYRHowcjFJVTRnbFdjNG1EVVNnRndsbXpDR2F3VmZ4SWtJWi1RMnM1OVN5RWFETDBSWmlyLWYwS3Fla2hCVHdhb2pfWDlkNWFNVDUwei1ncVYxOXVrclMwcWpXVDFwV1FMLWNUMnJDekl5ckE5SkZucXZlVUI0VkhQNkFOalQ2aENlNXNCSmZ2VGZFd09Ma2hub1FNT3gxQlJfcnU4VUZOd1hfcHRSOF9rU3lFS0RNQm9kS2lsM2stTXdkRnVOVlBBS0psdzF6cnA?oc=5",
+      "source": "The Malta Independent Online",
+      "sourceType": "news",
+      "published": "2026-12-16",
+      "found": "2026-12-16",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "legislation",
+      "summary": "Law report - The price of free: Personal data as payment under EU Consumer Protection Law",
+      "summaryBy": "source"
+    },
+    {
+      "id": "2afbc62d29fe",
+      "track": "privacy",
+      "title": "Cyberattack surge puts Hong Kong SAR's data protection law reform back in focus",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4R1FOMzFsNW1taGdVNmVhUnMyUVdnTlhZQzlRdnlWNXdteUtOT3RQTVZKQTdHNzNzaUROTXdRdWtXZTlGS2JLb0lLelJ4Z2pXdkt5T3JyQk9LU2ZVSjNDNlBFTW1vdjdqbzNSX0IxbVZTRzRWOVo0OA?oc=5",
+      "source": "Pinsent Masons",
+      "sourceType": "news",
+      "published": "2026-12-16",
+      "found": "2026-12-16",
+      "region": "asia",
+      "jurisdiction": "Hong Kong",
+      "kind": "legislation",
+      "summary": "Cyberattack surge puts Hong Kong SAR's data protection law reform back in focus",
+      "summaryBy": "source"
+    },
+    {
+      "id": "b9045ec68ffa",
+      "track": "privacy",
+      "title": "Digital Ministry: 7,224 data protection complaints received, seven cases taken to court",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNWt2UXp6R0w1Y0FueXFfdk5oNU80VlNjckd4UV9MY1lvQmF1ck85bjE1SDFlcndPOWgzQXJaVmVralVUeXliQW1nLXNvYTV6ZE45bmpzaGFrbHlCVEhfY3FwclNlM1B5NkhlcmprS2FHd0p0RFpzUjhCb0pCQ2ZSbV9rNTNXTmJ5N1RKTGJuTWZYeUNkUmRScE5jZFFpcGVMNlBmNzV3ajVTTzdmMzVrdHZyck5ucE00NWFfR3BsVWlUZlc4S3ljclpyODdaR1JFM3BFV1A2ejlMQQ?oc=5",
+      "source": "Malay Mail",
+      "sourceType": "news",
+      "published": "2026-12-16",
+      "found": "2026-12-16",
+      "region": "asia",
+      "jurisdiction": "Asia",
+      "kind": "court",
+      "summary": "Digital Ministry: 7,224 data protection complaints received, seven cases taken to court",
+      "summaryBy": "source"
+    },
     {
       "id": "fa28008cf21d",
       "track": "privacy",
@@ -300,6 +360,111 @@
       "jurisdiction": "India",
       "kind": "legislation",
       "summary": "DPDP Act: Why Indian companies face an uphill task to meet even basic data protection requirements",
+      "summaryBy": "source"
+    },
+    {
+      "id": "b7836f0c88d8",
+      "track": "privacy",
+      "title": "FPF releases report on Emerging Trends for Data Protection Enforcement in Latin America",
+      "url": "https://fpf.org/blog/fpf-releases-report-on-emerging-trends-for-data-protection-enforcement-in-latin-america/",
+      "source": "Future of Privacy Forum",
+      "sourceType": "analysis",
+      "published": "2026-12-15",
+      "found": "2026-12-16",
+      "region": "other",
+      "jurisdiction": "Brazil",
+      "kind": "enforcement",
+      "summary": "Author: Francia Pietrasanta This report examines selected data protection decisions and enforcement actions from Argentina, Brazil, Chile, Colombia, Ecuador, and Peru to show how data protection obligations have been interpreted, tested, and enforced in practice across several jurisdictions in Lati…",
+      "summaryBy": "source"
+    },
+    {
+      "id": "64ec95c82d0b",
+      "track": "privacy",
+      "title": "Colorado Adopts ADMT Rules: Key Requirements for Deployers and Developers of ADMT",
+      "url": "https://www.insideprivacy.com/state-privacy/colorado-adopts-admt-rules-key-requirements-for-deployers-and-developers-of-admt/",
+      "source": "Inside Privacy (Covington)",
+      "sourceType": "analysis",
+      "published": "2026-12-15",
+      "found": "2026-12-16",
+      "region": "us",
+      "jurisdiction": "Colorado",
+      "kind": "legislation",
+      "summary": "On November 19, 2026, the Colorado Department of Law adopted rules to clarify and implement SB 26-189, Colorado’s law governing automated decision-making technology (“ADMT”) used in consequential decisions. SB 26-189 was signed into law in May 2026, to repeal and replace Colorado’s 2024 Artificial…",
+      "summaryBy": "source"
+    },
+    {
+      "id": "9d8deb4f8c99",
+      "track": "privacy",
+      "title": "CalPrivacy Announces 2027 Inflation Adjustments to CCPA Monetary Thresholds, Fine and Penalty Amounts",
+      "url": "https://www.hunton.com/privacy-and-cybersecurity-law-blog/calprivacy-announces-2027-inflation-adjustments-to-ccpa-monetary-thresholds-fine-and-penalty-amounts",
+      "source": "Hunton Privacy & Information Security Law",
+      "sourceType": "analysis",
+      "published": "2026-12-15",
+      "found": "2026-12-16",
+      "region": "us",
+      "jurisdiction": "California",
+      "kind": "enforcement",
+      "summary": "The California Privacy Protection Agency recently announced updated monetary amounts associated with the applicability and enforcement of the California Consumer Privacy Act. The updates reflect changes in the California Consumer Price Index and will take effect on January 1, 2027. Continue Reading…",
+      "summaryBy": "source"
+    },
+    {
+      "id": "f4b79ad27f98",
+      "track": "privacy",
+      "title": "Building the “AI-Bridge”: German regulators offer an early view on the interplay between the GDPR and the AI Act",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQUo5eTZBU0pvXzNDVXJaaHp6THJvNl9tTW85a1NxTUE1a3hIanIwc3E4cnozZ0dGZHNrbjVFRm1RZVo4THZXZUZIY0xaNlp3NjQwWExwbXdHdTVvTDROTW5pNWNXemk4OWN1Mnh0NXZIdm5rLVJMYlN2Mk9HVEhmTkhNb1ZQRDExRmgyVXhlZVF3dVNOUmZxRlU5QzVsWmJDUkFhQ1lZNDF5eUk0QTM2eVlscDhlUFNSbVlIa3NISTAzM0dJN2pyQ2RJSWhwcGRjRlk3aWc4aVRRTFExYi1YaURQMXlacl9tZkE?oc=5",
+      "source": "Freshfields",
+      "sourceType": "news",
+      "published": "2026-12-15",
+      "found": "2026-12-16",
+      "region": "eu",
+      "jurisdiction": "Germany",
+      "kind": "legislation",
+      "summary": "Building the “AI-Bridge”: German regulators offer an early view on the interplay between the GDPR and the AI Act",
+      "summaryBy": "source"
+    },
+    {
+      "id": "0f2a6c9866e9",
+      "track": "privacy",
+      "title": "EDPB Publishes Draft Guidelines On Personal Data In Blockchain And A Report On AI Privacy Risks & Mitigations In Large Language Models",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNVC1WZV9SLXhBcFdBZ3d0VkhLNFZZbXppVWR3dEdEX1dsQWV2ZXdKamFQUURrbGF0Y21tR0E4UG9sRXd2VjRualJUYXBzYUZHeTE5VjJ5ZDV6V1Y1YUZUcXpSblVvRnlTcjA5TUVtdjY0VGdJRGgzemlXZEJiNldXcEs5X3AxY2hUTjRDRnFWOWZ3VWU2OHZjRGtoaVZsdkNoSmRsWWZwajB3ZHlVWDhJSjZrSFRZdVZnUDk5S2RjbUVyMlI0MjVnTUZEUlBWUG43djNVeVpWcXRMWjFqV0doeWhud0lpTHktbF92MWgybWt2UFM4alNZUXdlSnlYVW53RU91d1dDa0lieWVOeTRiTGl0Z0hNbkdJbVgyazQ3dnh2QnM?oc=5",
+      "source": "Legal 500",
+      "sourceType": "news",
+      "published": "2026-12-15",
+      "found": "2026-12-16",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "guidance",
+      "summary": "EDPB Publishes Draft Guidelines On Personal Data In Blockchain And A Report On AI Privacy Risks & Mitigations In Large Language Models",
+      "summaryBy": "source"
+    },
+    {
+      "id": "e6f6731d70a2",
+      "track": "privacy",
+      "title": "The EU Article 29 Working Party’s Draft Contractual Clauses For Processor-To-Subprocessor Data Transfers",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQY0VNRDBwdDhpZzNYTkpjSThaQW40STNReThWcEJSbkVpQlZzUS1pY2xSamNRbHYyNnpISGVJbGN1S2dWTVF2YWpzaUNGN3FlaDVndXJ3UTNoQ092aGtuSldKVUwxMVIyamxzSDlaQXpuQ0hPV2lRbGhKWVdtMklIWTY4bVBKVnhuc1hCbU9Wai1rVmx3NVVkUENLTk8zRHhZcVdsNkN2R2M1blQ1OHh3WGcyM04yR1lnakJBb3RwZHJaUFpwQU9VTHdQeWpxX0RyVEdfazZMTmJhMTFSV25vQmktZks4aHZISFZZazEtUVJqTUVwbzZPX1ZmNUo4QWpwMTFj?oc=5",
+      "source": "Legal 500",
+      "sourceType": "news",
+      "published": "2026-12-15",
+      "found": "2026-12-16",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "other",
+      "summary": "The EU Article 29 Working Party’s Draft Contractual Clauses For Processor-To-Subprocessor Data Transfers",
+      "summaryBy": "source"
+    },
+    {
+      "id": "73a7adc2e9e6",
+      "track": "privacy",
+      "title": "Data Localisation In India Under The DPDP Framework And Sectoral Rules",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTTZ6YTkwUTd1ZEtVeVR1S0owSUJkVmhrV1RQOVJJdWFQM2otQXk3elZ6NWdXLWJPZDVtTVROT2lXUWN5VzZobEd5ZDhQM3ppVTAtSjhIZHNiWEhJQUQ3UHdPamp3Y2FGWXg5VVZWVE9yX3hHNXowRWZkSDd3Nko3UWxLVXV2RXBvVW5XaTJHTENrZTB4Um1tYXRtdUU3YlpDVGJLYzNDdkY0Y0lvbDJfWHJXU29sVm1PUEN5cUNQWQ?oc=5",
+      "source": "Legal 500",
+      "sourceType": "news",
+      "published": "2026-12-15",
+      "found": "2026-12-16",
+      "region": "asia",
+      "jurisdiction": "India",
+      "kind": "regulation",
+      "summary": "Data Localisation In India Under The DPDP Framework And Sectoral Rules",
       "summaryBy": "source"
     },
     {
@@ -495,6 +660,36 @@
       "jurisdiction": "India",
       "kind": "legislation",
       "summary": "Correcting Credit Report Errors In India: CICRA, RBI Guidelines And The DPDP Act Explained",
+      "summaryBy": "source"
+    },
+    {
+      "id": "1bee71228059",
+      "track": "privacy",
+      "title": "California Attorney General's First CCPA Settlement Sends Strong \"Signals\" About Do Not Sell Enforcement",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNllUMl80bFR6WDczaDM3ZjVBb3VoQXkzQUNJTDVKU0FyOFR6M3R2Sk5wSkZZNThXaE1weWtCX2w2XzVxOHNLbVN2Tm4wdE9TektJYzc5NGhocno4Tl9neTFYT1VlNjhEcy1KUzVrSUhKa1B5cmYzVWJqaWxydWlkaFF2X1U2MFhfT0VMNWdXQ21pRW8za0Z4elNKT09KNVZzVkRhQ0E3Ynh3eVlqNzlGVTJ5ZUkwN3RCZHBBTzVxcjJWZ2tDcEt2MzNWRUpCQ1ZIRzdmZVM5aTdIRzNlelVGNUpDQUNXOC14bkswM1lYRXNxTVZX?oc=5",
+      "source": "Legal 500",
+      "sourceType": "news",
+      "published": "2026-12-14",
+      "found": "2026-12-16",
+      "region": "us",
+      "jurisdiction": "California",
+      "kind": "enforcement",
+      "summary": "California Attorney General's First CCPA Settlement Sends Strong \"Signals\" About Do Not Sell Enforcement",
+      "summaryBy": "source"
+    },
+    {
+      "id": "943581a7676d",
+      "track": "privacy",
+      "title": "Oregon Consumer Privacy Law: Businesses Face $7,500 Fines",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcXdEYUlIekRWNEZSaGJWU0s2YjNlQnlvUWJObVlwUXJGV1JSN1NJRWhSRDFEb05ZaWd3YzVnbVctZm9UaWgxemRRZzQ5cWhoVElDZEloTlVqQXNFMEh4RnFrelRZanlUOTRlWFdMTzFrRjBtaURqRFFlUU1BanVnWWpyLVJvX0df?oc=5",
+      "source": "Salem Business Journal",
+      "sourceType": "news",
+      "published": "2026-12-14",
+      "found": "2026-12-16",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "enforcement",
+      "summary": "Oregon Consumer Privacy Law: Businesses Face $7,500 Fines",
       "summaryBy": "source"
     },
     {
