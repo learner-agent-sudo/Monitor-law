@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-12-17T01:56:32.358Z",
+  "checked": "2026-12-18T01:00:59.723Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -20,7 +20,7 @@
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
       "ok": true,
-      "found": 70,
+      "found": 84,
       "read": 100,
       "error": null
     },
@@ -29,7 +29,7 @@
       "name": "European Data Protection Supervisor",
       "type": "official",
       "ok": true,
-      "found": 0,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -38,7 +38,7 @@
       "name": "CNIL (France)",
       "type": "official",
       "ok": true,
-      "found": 3,
+      "found": 4,
       "read": 10,
       "error": null
     },
@@ -57,15 +57,15 @@
       "type": "official",
       "ok": true,
       "found": 0,
-      "read": 680,
+      "read": 681,
       "error": null
     },
     {
       "id": "federal-register",
       "name": "Federal Register",
       "type": "official",
-      "ok": true,
-      "found": 1,
+      "ok": false,
+      "found": 0,
       "read": 1,
       "error": "2 of 3 queries failed: unexpected response shape"
     },
@@ -73,17 +73,17 @@
       "id": "ftc",
       "name": "Federal Trade Commission",
       "type": "official",
-      "ok": false,
-      "found": 0,
-      "read": 0,
-      "error": "HTTP 404"
+      "ok": true,
+      "found": 6,
+      "read": 10,
+      "error": null
     },
     {
       "id": "nist",
       "name": "NIST",
       "type": "official",
       "ok": true,
-      "found": 0,
+      "found": 1,
       "read": 40,
       "error": null
     },
@@ -128,7 +128,7 @@
       "name": "Future of Privacy Forum",
       "type": "analysis",
       "ok": true,
-      "found": 3,
+      "found": 4,
       "read": 10,
       "error": null
     },
@@ -137,7 +137,7 @@
       "name": "Inside Privacy (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 3,
+      "found": 4,
       "read": 10,
       "error": null
     },
@@ -146,7 +146,7 @@
       "name": "Inside Global Tech (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 3,
+      "found": 5,
       "read": 10,
       "error": null
     },
@@ -182,7 +182,7 @@
       "name": "Privacy World (Squire Patton Boggs)",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -200,7 +200,7 @@
       "name": "Global Policy Watch (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 0,
+      "found": 4,
       "read": 10,
       "error": null
     },
@@ -217,27 +217,27 @@
       "id": "gnews-eu",
       "name": "Google News search",
       "type": "news",
-      "ok": true,
-      "found": 63,
-      "read": 63,
-      "error": null
+      "ok": false,
+      "found": 0,
+      "read": 0,
+      "error": "HTTP 429"
     },
     {
       "id": "gnews-us",
       "name": "Google News search",
       "type": "news",
-      "ok": true,
-      "found": 47,
-      "read": 47,
-      "error": null
+      "ok": false,
+      "found": 0,
+      "read": 0,
+      "error": "HTTP 429"
     },
     {
       "id": "gnews-asia",
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 101,
-      "read": 101,
+      "found": 108,
+      "read": 108,
       "error": null
     }
   ],
@@ -270,6 +270,51 @@
       "jurisdiction": "Hong Kong",
       "kind": "enforcement",
       "summary": "Can Hong Kong firms flag data breaches within 48 hours and avoid HK$8m penalties?",
+      "summaryBy": "source"
+    },
+    {
+      "id": "ff798aa8b2db",
+      "track": "privacy",
+      "title": "EDPS releases guidance on derogations to transfer personal data outside the EU",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-releases-guidance-derogations-transfer-personal-data-outside-eu",
+      "source": "European Data Protection Supervisor",
+      "sourceType": "official",
+      "published": "2026-12-17",
+      "found": "2026-12-18",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "guidance",
+      "summary": "ileanjoh Thu, 12/17/2026 - 13:50 17 DEC 2026 The EDPS has published supervisory guidance clarifying when EU institutions may rely on derogations to transfer personal data outside the EU. 1 Read the press release",
+      "summaryBy": "source"
+    },
+    {
+      "id": "9e4a15a251b3",
+      "track": "privacy",
+      "title": "Attorney General Bonta Secures $59 Million in Settlement from AT&T Over Data Breaches Involving Customer Data",
+      "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-59-million-settlement-att-over-data-breaches",
+      "source": "California Attorney General",
+      "sourceType": "official",
+      "published": "2026-12-17",
+      "found": "2026-12-18",
+      "region": "us",
+      "jurisdiction": "California",
+      "kind": "enforcement",
+      "summary": "December 17, 2026 Contact: (916) 210-6000, agpressoffice@doj.ca.gov OAKLAND — California Attorney General Rob Bonta, as part of a coalition of 43 attorneys general, today announced a $59 million settlement and injunctive terms from AT&T, Inc. (AT&T) for failing to protect its customers’ personal an…",
+      "summaryBy": "source"
+    },
+    {
+      "id": "0eb869513440",
+      "track": "privacy",
+      "title": "CA Ranu Gupta Leads DPDP Act Masterclass at WOFA 2026; SARC & DataSurity Highlight Practical Roadmap for Data Protection Compliance",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVS12S1pDYVVSdXBENEZFek5CNldQeGRwcVNPdmVzOHFOdUkxUlBJVDEwTkYxSUVESDhHZlRtaTg1OUpVem95VWYzbjUyWHZaREQxUG80YUlGbHg4Z0kxZkJOTDJWcGVUbWQyVTlvaGtONlU4aFh6b0hWRXZ5RHpwaVRqa3lrZWVubnl5Y2JUV0kwajFVQkQtOWF3X0RZZzY5LVlKMFQ5bXYzLXZyZVVlUHFqNXVJajljZTA1cTlOLUl2MVNESGhsR2J0ZVliNUh2RVZsM1dybDJBMzNaelJQU3d1QnFqVm51TjhOenZwSjFqSVFfNEVFbEJRU1ZQVXNEYlHSAYYCQVVfeXFMUEpna3prd0hBZ0hScXdGMFdiRndxTjlZQjY2WFQ4dE0zX1lZWFE3VmVYRVJ2azBGd0FaTllIM01UNi1uNng0cWk2OUxRLVpQWmxma2pzZ2U4bzY4MXVmMVNWcjQxT2VNdkViNTlySmIzSGtEbGFPNlhVelduNk1GMi0zOHhzeEVpNHhGNlBBMnNldUNSdlM3eVZQMVF3LUthQ0dsYzVnQjVYSzNRdXkxd0NfQjZtWHhCT0wzSjRrajU0Q2ZlOHgwSHlGeW9VOGllVzF4Tl8zekRlNFFHcHROR2E4WTF5b0xuWFFaczBURGN6V3MyS1ptellQdWluSXZDVUZYcEROUQ?oc=5",
+      "source": "The Tribune",
+      "sourceType": "news",
+      "published": "2026-12-17",
+      "found": "2026-12-18",
+      "region": "asia",
+      "jurisdiction": "India",
+      "kind": "legislation",
+      "summary": "CA Ranu Gupta Leads DPDP Act Masterclass at WOFA 2026; SARC & DataSurity Highlight Practical Roadmap for Data Protection Compliance",
       "summaryBy": "source"
     },
     {
@@ -495,6 +540,21 @@
       "jurisdiction": "India",
       "kind": "regulation",
       "summary": "DPDP Consent Managers: New Data Privacy Rules Explained",
+      "summaryBy": "source"
+    },
+    {
+      "id": "20f9b63354cf",
+      "track": "privacy",
+      "title": "CELEX:E2026C0146: EFTA Surveillance Authority Delegated Decision NO 146/26/COL of 12 November 2026 concerning emergency measures in Norway in relation to outbreaks of highly pathogenic avian influenza pursuant to Article 259(1) of Regulation (EU) 2016/429 and Articles 21, 39 and 55 of Delegated Regulation (EU) 2020/687 [2026/2801]",
+      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:E2026C0146",
+      "source": "EU Official Journal (EUR-Lex)",
+      "sourceType": "official",
+      "published": "2026-12-16",
+      "found": "2026-12-18",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "regulation",
+      "summary": "CELEX:E2026C0146: EFTA Surveillance Authority Delegated Decision NO 146/26/COL of 12 November 2026 concerning emergency measures in Norway in relation to outbreaks of highly pathogenic avian influenza pursuant to Article 259(1) of Regulation (EU) 2016/429 and Articles 21, 39 and 55 of Delegated Reg…",
       "summaryBy": "source"
     },
     {
