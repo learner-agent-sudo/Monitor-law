@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-12-19T00:54:56.807Z",
+  "checked": "2026-12-20T00:05:10.939Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -20,7 +20,7 @@
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
       "ok": true,
-      "found": 72,
+      "found": 58,
       "read": 100,
       "error": null
     },
@@ -38,7 +38,7 @@
       "name": "CNIL (France)",
       "type": "official",
       "ok": true,
-      "found": 5,
+      "found": 4,
       "read": 10,
       "error": null
     },
@@ -55,10 +55,10 @@
       "id": "opc-canada",
       "name": "Office of the Privacy Commissioner of Canada",
       "type": "official",
-      "ok": true,
+      "ok": false,
       "found": 0,
-      "read": 681,
-      "error": null
+      "read": 0,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     {
       "id": "federal-register",
@@ -101,7 +101,7 @@
       "name": "California Attorney General",
       "type": "official",
       "ok": true,
-      "found": 9,
+      "found": 8,
       "read": 10,
       "error": null
     },
@@ -128,7 +128,7 @@
       "name": "Future of Privacy Forum",
       "type": "analysis",
       "ok": true,
-      "found": 6,
+      "found": 5,
       "read": 10,
       "error": null
     },
@@ -137,7 +137,7 @@
       "name": "Inside Privacy (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 4,
+      "found": 2,
       "read": 10,
       "error": null
     },
@@ -173,7 +173,7 @@
       "name": "Hunton Privacy & Information Security Law",
       "type": "analysis",
       "ok": true,
-      "found": 2,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -208,18 +208,18 @@
       "id": "law-asia",
       "name": "Law.asia",
       "type": "analysis",
-      "ok": true,
-      "found": 10,
-      "read": 10,
-      "error": null
+      "ok": false,
+      "found": 0,
+      "read": 0,
+      "error": "HTTP 403"
     },
     {
       "id": "gnews-eu",
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 62,
-      "read": 62,
+      "found": 58,
+      "read": 58,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 47,
-      "read": 47,
+      "found": 49,
+      "read": 49,
       "error": null
     },
     {
@@ -236,12 +236,42 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 91,
-      "read": 91,
+      "found": 83,
+      "read": 83,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "d9df940513ae",
+      "track": "privacy",
+      "title": "New Zealand privacy laws 'lagging behind' in face of cyber breaches, experts say",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaTFsR0k5aUFOdjVNcndRb0Vhb2p2T1pfRHltUHMtNzh4UldzMXlHZ0NIZk9ENUgyMzhRamJ2MFE0NGMtakhNQV9XeHh0VEVveHluMXI0eTJDLTR5MUdYQS1Qa1ZwcDVnWlJBS2FfaDNfMjJyLWI0Yzk2NEFRVGQ2aThFaGZpUElWOEVDNjFqelh2YlBydjVSQUgzeUxwaGQtc3M5dkNpRVVhYjBROUsxZDFKYXlsdkt3TGJKN3Fn?oc=5",
+      "source": "RNZ",
+      "sourceType": "news",
+      "published": "2026-12-19",
+      "found": "2026-12-20",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "legislation",
+      "summary": "New Zealand privacy laws 'lagging behind' in face of cyber breaches, experts say",
+      "summaryBy": "source"
+    },
+    {
+      "id": "6a21d56b5031",
+      "track": "privacy",
+      "title": "Trustbusting Has The Spotlight, But We Need A Federal Privacy Law More Than Ever",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORTJCMnZQdWwySVdCQjV0WWNpODgtdmUwN3BVaEl4S19fN3hFdHN5dkhheTZMOFpVci0zRzhfelFVZi1nS2IxZzlaWnJMbWgzU25RNmdMUjVCdU1aREEtWHU4eVdDTlR3X2ItUnJxbmtYMjdscHByWmJ5LUFWRG1jdDF1ak5NRGtRYm9DLVZCdFA4Vi1yTElKbXNnMFRXUDRwY0s4NkkyYWZYVFpkb3JzOEFJNTJyeUk5Z05GQW1COHBBXzJqenhvWXNRdGtxOWYzNGlRTFdB?oc=5",
+      "source": "Legal 500",
+      "sourceType": "news",
+      "published": "2026-12-19",
+      "found": "2026-12-20",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "Trustbusting Has The Spotlight, But We Need A Federal Privacy Law More Than Ever",
+      "summaryBy": "source"
+    },
     {
       "id": "9de8ff261177",
       "track": "privacy",
@@ -360,6 +390,36 @@
       "jurisdiction": "India",
       "kind": "other",
       "summary": "DPDP 2027: Is Your Cybersecurity Ready to Stand Up to Regulatory Scrutiny?",
+      "summaryBy": "source"
+    },
+    {
+      "id": "e881da531f6e",
+      "track": "privacy",
+      "title": "EU General Data Protection Regulation: Are You Prepared?",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM1hEUjNfd2lpYjVvVlZRZ2Vwbm9tdWtYNDd2X3VDVGxKQ2FWVFVrUmNxTllPVXhHR0RSclZleDJEbjlRbXYxWDBrT1UwQU5KOVlsMURpN3dKRU51LWR3bmV1Q0Y1VzY3bDNreFlRbFRQZWxjUDZpZzdxSHVMTk4zTEktUlMwTTJRQVVCbW42SnZnM1loQTJaQU9Rb1hRbTEzdk92YzhDU2J1aTFmTWM3NEtGV2M?oc=5",
+      "source": "Legal 500",
+      "sourceType": "news",
+      "published": "2026-12-18",
+      "found": "2026-12-20",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "regulation",
+      "summary": "EU General Data Protection Regulation: Are You Prepared?",
+      "summaryBy": "source"
+    },
+    {
+      "id": "9acb2cc558ba",
+      "track": "privacy",
+      "title": "Hungary's privacy regulator puts smart-glasses wearers on the hook for fines",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMEJLRXBUb0lzNVFUd2FzZk8xMzhyTC1aMVBuR2swRlFmREZUdEIyV2E2R3NZaTN2Y09adjJxemRhc09jQ3pGamxldVJVdnIxdTc5OHN3dHQtS1B0Zmg4SDNIOWlINWFDQ0pIVTNZNWZXUkpKX083dG54RE9DX0ZTcXhjUFQ3Yl84ai1sMWFFZTZkTFYzQ1FKTg?oc=5",
+      "source": "PPC Land",
+      "sourceType": "news",
+      "published": "2026-12-18",
+      "found": "2026-12-20",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "enforcement",
+      "summary": "Hungary's privacy regulator puts smart-glasses wearers on the hook for fines",
       "summaryBy": "source"
     },
     {
@@ -630,6 +690,21 @@
       "jurisdiction": "United States",
       "kind": "legislation",
       "summary": "A New Push For Federal Privacy Law: What To Know About SECURE And GUARD",
+      "summaryBy": "source"
+    },
+    {
+      "id": "7eceb69c4cbf",
+      "track": "privacy",
+      "title": "Colorado Consumer Data Privacy Law Is In Effect",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNckxNRnFRdnRoRHR0ZDJCOEhFWXhvOTAxcHN6X0dKS2VQTXBjZXQ5Ymx5ZE04a0VnZEVLYjkySGJKLU9laWZjU2NTSFoycC1nQmdsdEhpWHlvczVHeFZ2cjJTb1JwQWlrcWRaWEZiMmhqdG9rbV9LUkNFSkcydE9xdG9hTjljbXM3UWp6NXlVNWY1SXNobTljQkk4dTMtMllrVkRRNjdxVk5xeW8?oc=5",
+      "source": "Legal 500",
+      "sourceType": "news",
+      "published": "2026-12-17",
+      "found": "2026-12-20",
+      "region": "us",
+      "jurisdiction": "Colorado",
+      "kind": "legislation",
+      "summary": "Colorado Consumer Data Privacy Law Is In Effect",
       "summaryBy": "source"
     },
     {
