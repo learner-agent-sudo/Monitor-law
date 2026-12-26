@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-12-25T01:54:00.631Z",
+  "checked": "2026-12-26T01:49:18.800Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -20,7 +20,7 @@
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
       "ok": true,
-      "found": 33,
+      "found": 24,
       "read": 100,
       "error": null
     },
@@ -29,7 +29,7 @@
       "name": "European Data Protection Supervisor",
       "type": "official",
       "ok": true,
-      "found": 2,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -38,7 +38,7 @@
       "name": "CNIL (France)",
       "type": "official",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -74,7 +74,7 @@
       "name": "Federal Trade Commission",
       "type": "official",
       "ok": true,
-      "found": 4,
+      "found": 3,
       "read": 10,
       "error": null
     },
@@ -101,7 +101,7 @@
       "name": "California Attorney General",
       "type": "official",
       "ok": true,
-      "found": 9,
+      "found": 5,
       "read": 10,
       "error": null
     },
@@ -110,7 +110,7 @@
       "name": "Hong Kong Government press releases",
       "type": "official",
       "ok": true,
-      "found": 100,
+      "found": 95,
       "read": 100,
       "error": null
     },
@@ -128,7 +128,7 @@
       "name": "Future of Privacy Forum",
       "type": "analysis",
       "ok": true,
-      "found": 2,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -137,7 +137,7 @@
       "name": "Inside Privacy (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 3,
+      "found": 2,
       "read": 10,
       "error": null
     },
@@ -182,7 +182,7 @@
       "name": "Privacy World (Squire Patton Boggs)",
       "type": "analysis",
       "ok": true,
-      "found": 3,
+      "found": 2,
       "read": 10,
       "error": null
     },
@@ -191,7 +191,7 @@
       "name": "Debevoise Data Blog",
       "type": "analysis",
       "ok": true,
-      "found": 2,
+      "found": 1,
       "read": 200,
       "error": null
     },
@@ -218,8 +218,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 34,
-      "read": 34,
+      "found": 33,
+      "read": 33,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 64,
-      "read": 64,
+      "found": 65,
+      "read": 65,
       "error": null
     },
     {
@@ -236,12 +236,42 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 119,
-      "read": 119,
+      "found": 120,
+      "read": 120,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "db36b31b9bad",
+      "track": "privacy",
+      "title": "H.R. 11472 (IH) - Rare disease Advancement, surveillance Research, and Education Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11472ih",
+      "source": "Congress bills (GovInfo)",
+      "sourceType": "official",
+      "published": "2026-12-25",
+      "found": "2026-12-26",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+      "summaryBy": "source"
+    },
+    {
+      "id": "aa76f7ac8475",
+      "track": "privacy",
+      "title": "Poland Fines DPD & Glovo €4.13M in GDPR Crackdown",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FVTBXMzdfbmNjQkMySEJRaDJ0YnN2V2FnS3V2Sld5MFUyeXBRcGs2WGc3eFdpMTdGWnN5N1g4UXNOeEhHTXd3bEpIblJCcEdRa21NUVBXaExQaEtXT0hKNE5UNkEyUHNHYWx4WElyOU1WNS1MRlQyRXpLMDZyZnc?oc=5",
+      "source": "shattered.io",
+      "sourceType": "news",
+      "published": "2026-12-25",
+      "found": "2026-12-26",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "enforcement",
+      "summary": "Poland Fines DPD & Glovo €4.13M in GDPR Crackdown",
+      "summaryBy": "source"
+    },
     {
       "id": "2e718a627904",
       "track": "privacy",
@@ -375,6 +405,36 @@
       "jurisdiction": "India",
       "kind": "regulation",
       "summary": "India Tightens Online Safety Rules for Children: New Data Protection Measures Explained",
+      "summaryBy": "source"
+    },
+    {
+      "id": "bea5b64e77dc",
+      "track": "privacy",
+      "title": "Roblox and GM pay $75M and $52.5M to settle Texas privacy and safety suits",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLXNUTElGakVDdXViMlB4VUxDcWs0ZmdQRVNGR0NLUDhLMjkwTlVEZ0diZHBsTGZnUVhqU3dFQXc4NV9XckFTbWR5c0V0R2NGazBfLTRzeW5ROXVyZHdQcTVNODgtaGVuQmpINGcwVl9tQ3llSnlWdjg2QTJJcl92SlJxcHMxYUJrSThrdlRvZ25OanZSUktFRldxM2ZaQnlm?oc=5",
+      "source": "MLQ.ai",
+      "sourceType": "news",
+      "published": "2026-12-24",
+      "found": "2026-12-26",
+      "region": "us",
+      "jurisdiction": "Texas",
+      "kind": "other",
+      "summary": "Roblox and GM pay $75M and $52.5M to settle Texas privacy and safety suits",
+      "summaryBy": "source"
+    },
+    {
+      "id": "f943e5887ef9",
+      "track": "privacy",
+      "title": "India’s DPDP rules put festive lead generation under scrutiny",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNUxCM25LbmYwcS1qY2FQUFpBRFlaeWgtUl9RaHpGTXFibVZnemdQbEhfeDdtUnA1azhVV3lBZTBfd1YwTGVoR01iZWUtbkpOTld3VVNhZWFIZVBqWlNGS0RYQ1BYNFpQRnZQSk15QnhEZ2xPYjFkdXBXaGYtUWtXRGRqalpiZGVUSFNMbHlvdVprRG_SAZMBQVVfeXFMTzVMQjNuS25mMHEtamNhUFBaQURZWnloLVJfUWh6Rk1xYm1WZ3pnUGxIX3g3bVJwNWs4VVd5QWUwX3dWMExlaEdNYmVlLW5KTk5Xd1VTYWVhSGVQalpTRktEWENQWDRaUEZ2UEpNeUJ4RGdsT2IxZHVwV2hmLVFrV0RkampaYmRlVEhTTGx5b3Vaa0Rv?oc=5",
+      "source": "DQ",
+      "sourceType": "news",
+      "published": "2026-12-24",
+      "found": "2026-12-26",
+      "region": "asia",
+      "jurisdiction": "India",
+      "kind": "regulation",
+      "summary": "India’s DPDP rules put festive lead generation under scrutiny",
       "summaryBy": "source"
     },
     {
@@ -825,6 +885,21 @@
       "jurisdiction": "Illinois",
       "kind": "court",
       "summary": "Illinois Supreme Court Clears Path For More Biometric Data Privacy Lawsuits",
+      "summaryBy": "source"
+    },
+    {
+      "id": "3878616ab02e",
+      "track": "privacy",
+      "title": "India introduces strict law for digital data protection, violators face fines up to 4 billion",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ01FZ1p6UVV2dlNHUmRLX3B1UmN3cnFxLTRMWi16cU5RbEExY0RMdERzU1lMRHRXbHpJZk93N3lkakRhX0Z3MzV2bXZ5LXFnRnpRM3NLdFlfQWgweHVMUjlMTmJJX1puVUtOUHdlY1RSVHZWS091OVNFRDIweG45eTQzS0ZLeFZzRHpWX1h1OExmelNMczVETDhuU3U1cENzbXNXcFFZYUdPZTA3aG1XSnJFWHhLT1Ri?oc=5",
+      "source": "TechPana",
+      "sourceType": "news",
+      "published": "2026-12-22",
+      "found": "2026-12-26",
+      "region": "asia",
+      "jurisdiction": "India",
+      "kind": "enforcement",
+      "summary": "India introduces strict law for digital data protection, violators face fines up to 4 billion",
       "summaryBy": "source"
     },
     {
@@ -6165,81 +6240,6 @@
       "jurisdiction": "United States",
       "kind": "court",
       "summary": "Meta faces July trial in Washington, DC data privacy lawsuit",
-      "summaryBy": "source"
-    },
-    {
-      "id": "e85575800604",
-      "track": "privacy",
-      "title": "Ransomware Without Data Theft Can Still Trigger Mandatory Breach Reporting Under India’s DPDP Law: K7 CyberSecurity",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNREI1LTBiV0tGNVFBOHlBUjhtbVBHUDhoaHBGMk9uanliZ1c2d1ZaaHp1dFV0LXhxN0FfeXJPblF1c0ZhX2pQT19faUlUSzZ6ZEhKY2dYNXB5MnNIS3lLUmRJeVVxR0Rjc2FPZHU0SkRsS2hzTzY0TzU3ZzFobVExOXNKdjlubFZLTGhfQTlJRXJlRzIzbVhZY1VReTNkU3gwUk9kaHlxVDVWc2lMX1ZoRlo0X0JxTmFFNlpaRm5uZ1ZPRDVvb044TnFqQWtJYjRTUGYtZmJtMmZNbnRlRm12VEtTaw?oc=5",
-      "source": "CXOToday.com",
-      "sourceType": "news",
-      "published": "2026-11-12",
-      "found": "2026-11-13",
-      "region": "asia",
-      "jurisdiction": "India",
-      "kind": "legislation",
-      "summary": "Ransomware Without Data Theft Can Still Trigger Mandatory Breach Reporting Under India’s DPDP Law: K7 CyberSecurity",
-      "summaryBy": "source"
-    },
-    {
-      "id": "2f9299c4a41c",
-      "track": "privacy",
-      "title": "Motorists Allege License Plate Tracking Violates California Privacy Law",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdGUyRGx0bHRXZFEzcEJVV2xMU1FNb2RLUnFWSE1CN05LNzhYNlNaNmI5NFZMbk9IU0FTNjJ4dGlrZ3lUa0YxOHVHcFgtMU5mOEZaLWgtM3ViR1EzMmdUdEhRZjNHYlNETVpJdEY0WFNtOW5TWUk5UHBwcDJ3UXQ0X3BzTVhNR0c4TnRoalNFSmxKdDlmX0xQaG5aWkpsamNYMzVhcHZ2QkU4Ymd1d1dpOFE3cnFmSmQyZlJzUUhXWV9hMkhzYjNGYkRYYzVKZmg1X0FwLUx6cTLSAWJBVV95cUxPSUttZnZJMEpteTdMNEJ2TGVZWDVmMGRPcjBaU2hmeFZITFc1MkRINlFBaVZzU2RlLVdYU3YyQVpPTDVkbXpJcjV5UmZaUEFqdTJHVnJOUng1N0pkbmJMUXJNUQ?oc=5",
-      "source": "Mealey's",
-      "sourceType": "news",
-      "published": "2026-11-12",
-      "found": "2026-11-13",
-      "region": "us",
-      "jurisdiction": "California",
-      "kind": "legislation",
-      "summary": "Motorists Allege License Plate Tracking Violates California Privacy Law",
-      "summaryBy": "source"
-    },
-    {
-      "id": "cb1c7d4684fa",
-      "track": "privacy",
-      "title": "When journalism meets adtech: Where does DPDP Act draw the line?",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTW5MQ3JCRG5XdkhTUG11R19NQmx1MDBubnR3bjFXZ0VGLWpldVlpUjAyWEVXQmVnNTFiTW9oUjlSXzVSS3hpSmVOeXA1Q3FDZWp0bVNmQS1nUDRxQnpNQXczNE9KdkNIbVRfcFBFUUhqVndDWkxZM1lIbVBXeGJ0cVZqWEd5LU1BTm9Obk1IMTRCdXRQQWRsR3EwU25ZX2s4V2xXWjJSQ0ZiU0NKUzJqc0ZyRUN2eThuMVE?oc=5",
-      "source": "Exchange4Media",
-      "sourceType": "news",
-      "published": "2026-11-12",
-      "found": "2026-11-15",
-      "region": "asia",
-      "jurisdiction": "India",
-      "kind": "legislation",
-      "summary": "When journalism meets adtech: Where does DPDP Act draw the line?",
-      "summaryBy": "source"
-    },
-    {
-      "id": "ff76001bcc9c",
-      "track": "privacy",
-      "title": "Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/five-states-join-ftc-lawsuit-alleging-hims-hers-engaged-deceptive-unlawful-privacy-practices",
-      "source": "Federal Trade Commission",
-      "sourceType": "official",
-      "published": "2026-11-10",
-      "found": "2026-11-12",
-      "region": "us",
-      "jurisdiction": "United States",
-      "kind": "court",
-      "summary": "The Federal Trade Commission filed an amended complaint adding five states as co-plaintiffs in its lawsuit alleging that telehealth provider Hims and Hers shared consumers’ sensitive health information with third-party advertising platforms, despite claiming its services maintain consumers’ privacy…",
-      "summaryBy": "source"
-    },
-    {
-      "id": "73a921dd2f2c",
-      "track": "privacy",
-      "title": "S. 5594 (IS) - Data Protection Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119s5594is",
-      "source": "Congress bills (GovInfo)",
-      "sourceType": "official",
-      "published": "2026-11-10",
-      "found": "2026-11-12",
-      "region": "us",
-      "jurisdiction": "United States",
-      "kind": "legislation",
-      "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
       "summaryBy": "source"
     }
   ]
