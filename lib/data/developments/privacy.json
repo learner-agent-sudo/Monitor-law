@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-12-26T01:49:18.800Z",
+  "checked": "2026-12-27T01:02:53.766Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -19,10 +19,10 @@
       "id": "eur-lex-oj",
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
-      "ok": true,
-      "found": 24,
-      "read": 100,
-      "error": null
+      "ok": false,
+      "found": 0,
+      "read": 0,
+      "error": "response is not a feed"
     },
     {
       "id": "edps",
@@ -47,7 +47,7 @@
       "name": "GOV.UK news",
       "type": "official",
       "ok": true,
-      "found": 20,
+      "found": 14,
       "read": 20,
       "error": null
     },
@@ -74,7 +74,7 @@
       "name": "Federal Trade Commission",
       "type": "official",
       "ok": true,
-      "found": 3,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -110,7 +110,7 @@
       "name": "Hong Kong Government press releases",
       "type": "official",
       "ok": true,
-      "found": 95,
+      "found": 80,
       "read": 100,
       "error": null
     },
@@ -182,7 +182,7 @@
       "name": "Privacy World (Squire Patton Boggs)",
       "type": "analysis",
       "ok": true,
-      "found": 2,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -191,7 +191,7 @@
       "name": "Debevoise Data Blog",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 200,
       "error": null
     },
@@ -218,8 +218,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 33,
-      "read": 33,
+      "found": 34,
+      "read": 34,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 65,
-      "read": 65,
+      "found": 44,
+      "read": 44,
       "error": null
     },
     {
@@ -236,12 +236,72 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 120,
-      "read": 120,
+      "found": 107,
+      "read": 107,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "592c8e0c6742",
+      "track": "privacy",
+      "title": "French regulator fines Google $57 million for GDPR violations",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb1NCeVBnbDVHaUtDSHJHcFF3NG9mamo0ZldQVEgzVVY1T3FhRngzQzRnTmZxajRicmdMeFpibnFjeERPQ3dQSlJ2aVp6eXM5QzFNVDJ2R3V5cE1vTWRRVTNpcllJc1VmVXdWYl9vRGxQbjM5ZUZySGQzQWpDMDNzeHpXNVVoc2M?oc=5",
+      "source": "Mashable",
+      "sourceType": "news",
+      "published": "2026-12-26",
+      "found": "2026-12-27",
+      "region": "eu",
+      "jurisdiction": "France",
+      "kind": "enforcement",
+      "summary": "French regulator fines Google $57 million for GDPR violations",
+      "summaryBy": "source"
+    },
+    {
+      "id": "d0d76913e4ba",
+      "track": "privacy",
+      "title": "Gov. Hochul vetos healthcare information privacy bill for second consecutive year",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeERCdU03czkzR2lMbHNKdzNrbzV0MnR5blNrNDkzVjVjX01YTmdVek5NMXV5OXJpb0Q2Q24xU0gyVHJESzdmaFl4bDFsYTRxQVhJOGE4aG9IQU01cXpLOWVud1hZby1JZjRPOGVaT2QwaVEyS3Z2Tk15c0JQVm5JVDZ0R0loRWg4NDgwRmpjRnpuaHkyQUVSWVZ6YjdWU29qTmliYW9BVC1ZeGlxQnVUT2VFTHFUQzRlZUt4ZFRteHY?oc=5",
+      "source": "North Country Now",
+      "sourceType": "news",
+      "published": "2026-12-26",
+      "found": "2026-12-27",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "Gov. Hochul vetos healthcare information privacy bill for second consecutive year",
+      "summaryBy": "source"
+    },
+    {
+      "id": "26a8d3a5273d",
+      "track": "privacy",
+      "title": "Wyoming briefs: Measles cases confirmed; taxpayer privacy bill advances",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbTRSZ3h3RHBaelBvUXVtTFhvS20ydGNIbUFvMEJNQ1JvM0JBT05UVkVtZTJKQV85djV4cnYtT1dFTXhwc3lOcUl5VEVYMFN0M21ZbTBHSmh1TGVvRHhrTEh4R0psd3JkSGNDWFc3TENQcDJnSWlPS1ExWVdfdld2elRhSlJPVmdWdHdYOWktNA?oc=5",
+      "source": "Casper Star-Tribune",
+      "sourceType": "news",
+      "published": "2026-12-26",
+      "found": "2026-12-27",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "Wyoming briefs: Measles cases confirmed; taxpayer privacy bill advances",
+      "summaryBy": "source"
+    },
+    {
+      "id": "acd41d0e8847",
+      "track": "privacy",
+      "title": "Secure Data ROI Announces Data Consent Steps Ahead Of 2027 State Privacy Laws",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObFQ3dWVCaW9CdDdHME9IZ0s4MkVjekJ0MlhoZnFRcFFaNDRrdHUxX19VR3FMUnZXWnpmSHFzS0hvVDNnV2toenZwRmZkUFoyM0txNFpPSWlManN3VjlhbVFFSEtSWDNoNVdxdk1NVmc1RzNZQVJEeFYxRUNWSXpkRERiYnNqSUI2MG45dnBta1pXOHBHTzV1WTYxSFllTW9yREdrbTBXcEk3Y250VkYxZ0wwYTAzbkZJZHpzdjQ4NG5uZXZjNkhpTg?oc=5",
+      "source": "USA Today",
+      "sourceType": "news",
+      "published": "2026-12-26",
+      "found": "2026-12-27",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "Secure Data ROI Announces Data Consent Steps Ahead Of 2027 State Privacy Laws",
+      "summaryBy": "source"
+    },
     {
       "id": "db36b31b9bad",
       "track": "privacy",
@@ -6180,66 +6240,6 @@
       "jurisdiction": "European Union",
       "kind": "guidance",
       "summary": "Caught in the middle: EDPB finalises guidance on the interplay between the DSA and GDPR (via Passle)",
-      "summaryBy": "source"
-    },
-    {
-      "id": "8219404601c9",
-      "track": "privacy",
-      "title": "India's DPDP Law Faces Legal Scrutiny",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02YnRadEl6SzFGQVdKOWE2MUhvbE5HQzYyMnY4VmxzVFBPWlpxRGUwelVRX3RZcXI4Q25DWHZKWHhDZldTU1ZsR0Q5QmVFdmVocVpjay10S3hpdjdTb0psNEE4bjgzdFQ0Slh3Sy1rWVVrRFpVOFE?oc=5",
-      "source": "varindia",
-      "sourceType": "news",
-      "published": "2026-11-12",
-      "found": "2026-11-12",
-      "region": "asia",
-      "jurisdiction": "India",
-      "kind": "legislation",
-      "summary": "India's DPDP Law Faces Legal Scrutiny",
-      "summaryBy": "source"
-    },
-    {
-      "id": "4ad9e9994936",
-      "track": "privacy",
-      "title": "Indias DPDP Rules Put Ransomware Attacks Under The Scanner, K7 CyberSecurity Flags Hidden Compliance Risks",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSEFueUpLOHVEQ0NXVTJfX3llRzBJU2hSaEJwclZxOVhMUUlVVjVEWHRmWmlaX3d6cGhKZEV1V1NXVjdYM1JRVjZ5enI1ckc2cHdPLTdqNV82R3ZnWTNpaWpIYV81SGo3ZmJPbUFSa0lJVjI2amU5YzA5S0FDNE5rUnVfN3FGNHp4M1Blc0k1MmM4Z0tMV2xBYUQ1WmRCNXZmOXIzdVhrdnl0SHRXVlhVYnJPRGUwT0hpdG9rODZqekRzMjRGNWo5YzhVNGJDamhvVXl5cXl0MEVybkhEUncyaWRIQkpVdHh4aVBWTE1HNFdMVGfSAfgBQVVfeXFMT1ROSzJ1dVV5MGtpbTB3alZGaDVudU1VTVAzWHpLZlFUdDdFWlpaNGV2bGI1ZXNlZXhEVmtxaW1Bak5lVDhSX282emNNdnhJcUpvLWJCeGNKZ2FPVEtnd09sOVRMOEI2U09GcWc5NzNUZzJUdE9rNzJha3pPX3BwSUgySC1pQUJScngzMXhrV0EyUDY3YW5MOHo1YW1DLVNNVUlzVXBSemFuTDdxTmhPc01GM1Z0VzBtQ1hMQk5vMG9lMVNEdFJJQ3JiWDRBWTVNQjhQT2dYTXZIWlY1aElGb1NxVzI0dW9qMGpsZ2pIMG1uamVwS2hZY00?oc=5",
-      "source": "Free Press Journal",
-      "sourceType": "news",
-      "published": "2026-11-12",
-      "found": "2026-11-12",
-      "region": "asia",
-      "jurisdiction": "India",
-      "kind": "regulation",
-      "summary": "Indias DPDP Rules Put Ransomware Attacks Under The Scanner, K7 CyberSecurity Flags Hidden Compliance Risks",
-      "summaryBy": "source"
-    },
-    {
-      "id": "1ae6a274fdcf",
-      "track": "privacy",
-      "title": "As the New Congress Turns to AI, it Must Finally Pass a Comprehensive Federal Privacy Law",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYXdjZ09BYTY2dmlKLWdLaG5qUWNYcU1rMGdCQlBLc2FKU0ctdFlneE5STTdXVVhtOEhiMjFWX2tnY0JZaTBpTEtHc1ZXMHlJTlFRbjF1aGJaZ0FmUUlkMFg3OHhNdHlUaXplNXZHSEIxNXd2MjM1NUtOYzRILUcxVjVPSG5WSndpS3F4aUwyai02UGlBZUZ0eXhjVnJLUm5QZVE5SHZxZVg3b1FyTV8ySnBpeGw?oc=5",
-      "source": "Center for Democracy and Technology",
-      "sourceType": "news",
-      "published": "2026-11-12",
-      "found": "2026-11-13",
-      "region": "us",
-      "jurisdiction": "United States",
-      "kind": "legislation",
-      "summary": "As the New Congress Turns to AI, it Must Finally Pass a Comprehensive Federal Privacy Law",
-      "summaryBy": "source"
-    },
-    {
-      "id": "d1b5eda5c2d2",
-      "track": "privacy",
-      "title": "Meta faces July trial in Washington, DC data privacy lawsuit",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb1pnQWExd3MyREZOb29RMGZkN2pQc0paZFI0SEFjRmdCYW54aFRjOUlYUTAxckxUenRLMml2VHo1V3dwTXJWbjFxaFRMNzNXZVh5S0JrcDRsRG90YTVHR3Zqbmp1OEZCUEllTmhRY0tUNTYyNWRNbXNFMF9PUGNmbmxJUmFhT0JOcnp6UnBZU0dsN20wTGxNdl9UNWM5NWpHelI3dmxlWGgyek15dnc?oc=5",
-      "source": "Reuters",
-      "sourceType": "news",
-      "published": "2026-11-12",
-      "found": "2026-11-13",
-      "region": "us",
-      "jurisdiction": "United States",
-      "kind": "court",
-      "summary": "Meta faces July trial in Washington, DC data privacy lawsuit",
       "summaryBy": "source"
     }
   ]
