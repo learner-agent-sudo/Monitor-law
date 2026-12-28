@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-12-27T01:02:53.766Z",
+  "checked": "2026-12-28T01:43:51.520Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -19,10 +19,10 @@
       "id": "eur-lex-oj",
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
-      "ok": false,
+      "ok": true,
       "found": 0,
-      "read": 0,
-      "error": "response is not a feed"
+      "read": 100,
+      "error": null
     },
     {
       "id": "edps",
@@ -47,7 +47,7 @@
       "name": "GOV.UK news",
       "type": "official",
       "ok": true,
-      "found": 14,
+      "found": 9,
       "read": 20,
       "error": null
     },
@@ -92,7 +92,7 @@
       "name": "Congress bills (GovInfo)",
       "type": "official",
       "ok": true,
-      "found": 100,
+      "found": 70,
       "read": 100,
       "error": null
     },
@@ -101,7 +101,7 @@
       "name": "California Attorney General",
       "type": "official",
       "ok": true,
-      "found": 5,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -110,8 +110,8 @@
       "name": "Hong Kong Government press releases",
       "type": "official",
       "ok": true,
-      "found": 80,
-      "read": 100,
+      "found": 61,
+      "read": 90,
       "error": null
     },
     {
@@ -137,7 +137,7 @@
       "name": "Inside Privacy (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 2,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -146,7 +146,7 @@
       "name": "Inside Global Tech (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 2,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -164,7 +164,7 @@
       "name": "Privacy Matters (DLA Piper)",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -182,7 +182,7 @@
       "name": "Privacy World (Squire Patton Boggs)",
       "type": "analysis",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "read": 10,
       "error": null
     },
@@ -200,7 +200,7 @@
       "name": "Global Policy Watch (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 5,
+      "found": 4,
       "read": 10,
       "error": null
     },
@@ -209,7 +209,7 @@
       "name": "Law.asia",
       "type": "analysis",
       "ok": true,
-      "found": 10,
+      "found": 8,
       "read": 10,
       "error": null
     },
@@ -218,8 +218,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 34,
-      "read": 34,
+      "found": 33,
+      "read": 33,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 44,
-      "read": 44,
+      "found": 33,
+      "read": 33,
       "error": null
     },
     {
@@ -236,8 +236,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 107,
-      "read": 107,
+      "found": 90,
+      "read": 90,
       "error": null
     }
   ],
