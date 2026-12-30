@@ -1,6 +1,6 @@
 {
   "track": "privacy",
-  "checked": "2026-12-29T04:01:54.251Z",
+  "checked": "2026-12-30T02:16:55.024Z",
   "analysis": {
     "mode": "keywords",
     "reason": "no AI model answered (GitHub Models returned a non-JSON reply)"
@@ -20,7 +20,7 @@
       "name": "EU Official Journal (EUR-Lex)",
       "type": "official",
       "ok": true,
-      "found": 29,
+      "found": 35,
       "read": 100,
       "error": null
     },
@@ -47,7 +47,7 @@
       "name": "GOV.UK news",
       "type": "official",
       "ok": true,
-      "found": 3,
+      "found": 6,
       "read": 20,
       "error": null
     },
@@ -92,7 +92,7 @@
       "name": "Congress bills (GovInfo)",
       "type": "official",
       "ok": true,
-      "found": 11,
+      "found": 27,
       "read": 100,
       "error": null
     },
@@ -101,7 +101,7 @@
       "name": "California Attorney General",
       "type": "official",
       "ok": true,
-      "found": 0,
+      "found": 2,
       "read": 10,
       "error": null
     },
@@ -110,8 +110,8 @@
       "name": "Hong Kong Government press releases",
       "type": "official",
       "ok": true,
-      "found": 62,
-      "read": 98,
+      "found": 73,
+      "read": 87,
       "error": null
     },
     {
@@ -121,7 +121,7 @@
       "ok": false,
       "found": 0,
       "read": 0,
-      "error": "response is not a feed"
+      "error": "HTTP 520"
     },
     {
       "id": "fpf",
@@ -146,7 +146,7 @@
       "name": "Inside Global Tech (Covington)",
       "type": "analysis",
       "ok": true,
-      "found": 0,
+      "found": 1,
       "read": 10,
       "error": null
     },
@@ -211,15 +211,15 @@
       "ok": false,
       "found": 0,
       "read": 0,
-      "error": "timed out"
+      "error": "HTTP 403"
     },
     {
       "id": "gnews-eu",
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 45,
-      "read": 45,
+      "found": 51,
+      "read": 51,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 27,
-      "read": 27,
+      "found": 40,
+      "read": 40,
       "error": null
     },
     {
@@ -236,12 +236,87 @@
       "name": "Google News search",
       "type": "news",
       "ok": true,
-      "found": 57,
-      "read": 57,
+      "found": 30,
+      "read": 30,
       "error": "1 of 2 queries failed: HTTP 429"
     }
   ],
   "items": [
+    {
+      "id": "960f65a9dcf0",
+      "track": "privacy",
+      "title": "DIFC Introduces New AI Regulations for Personal Data Protection",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbUdLRWJtRUdTWldQeVZTeFVybDJEWjNYVThYYmhXb3NTWFJGZVJNYUdzTXNKRko3YVV0ZXpCSS1TNUtLUmdFeFR6YjI1QVJrZTVkUTFJRDRWUEctWXJrLWNCNWlsSk56VFdydEw0YUpfSWVXTEV4d1RGRVd3QldjUlp5MHJnbVliSVZTQXVkd3ktUGNfeV9VYlR5dw?oc=5",
+      "source": "CairoScene",
+      "sourceType": "news",
+      "published": "2026-12-29",
+      "found": "2026-12-30",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "regulation",
+      "summary": "DIFC Introduces New AI Regulations for Personal Data Protection",
+      "summaryBy": "source"
+    },
+    {
+      "id": "f6a31aa17fbb",
+      "track": "privacy",
+      "title": "One wrote back, one went silent. Poland's privacy regulator fined both",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa0ltSGZrWlp6V2pKTmgybFh2UkpuWUZYaEdLZ3JuQzRfbGp0aXBDdXhfTEpJZU9VdWwzbFEwUExzZGRhNnM1LWhGWDBXSTlxa1RtQThhZHdnWGt1cDlXTXRlV01HOWtlMnFqLWpTeENDanNlWDJjWHpBbWcwbldtRjNiWGk1dnRFdHhwWVN3?oc=5",
+      "source": "PPC Land",
+      "sourceType": "news",
+      "published": "2026-12-29",
+      "found": "2026-12-30",
+      "region": "eu",
+      "jurisdiction": "European Union",
+      "kind": "enforcement",
+      "summary": "One wrote back, one went silent. Poland's privacy regulator fined both",
+      "summaryBy": "source"
+    },
+    {
+      "id": "efadb752bab1",
+      "track": "privacy",
+      "title": "Where India's Data Protection Law Falls Short On CCTV Processing",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSEpWNHE3ajU5bkMxY2VDN3RUaV9JVHBYUk9oWnRoZUFLMWlUdHdwcHh6bkQxV1RfWlZmZy1rUW0xYi1OOUxVdjRqTUpublVGVnJEXzZWa2EwUzZ2dHBtSE05VVc4WFlybXJweFVEaURHNGlsTDNDMDNnYnNTVmhQZVVtQTNUZUs1MXBCamFndEZYb2JhNkd3?oc=5",
+      "source": "Live Law",
+      "sourceType": "news",
+      "published": "2026-12-29",
+      "found": "2026-12-30",
+      "region": "asia",
+      "jurisdiction": "India",
+      "kind": "legislation",
+      "summary": "Where India's Data Protection Law Falls Short On CCTV Processing",
+      "summaryBy": "source"
+    },
+    {
+      "id": "f144d5214ff9",
+      "track": "privacy",
+      "title": "Supreme Court Broadens Video Privacy Law But Leaves Key Defenses Open",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcUlEZ0dTdGRDRlNIX25jOFVEcG95aks3LUlLMzd3dWpiblVSbWhFYTgzY1A0TTRkTDhPY25Ba0p5Y2JoSVRWNUhYaW8zSUdiRzlPdHl2bFA4amJwZVluNXBRX2NBNUZqbFZPakw1d3Bka1U2cmhBczdBWWNFMGpUYy05N09zcEp5eE9MeEtreFBjWjFzQXRCSU1wc2pYNy1abmhkUmUzZS1wNTBQbXNmT0ZFZUlFZW1YTy1kMUJjaTRfNFhTWjdiTg?oc=5",
+      "source": "Legal 500",
+      "sourceType": "news",
+      "published": "2026-12-29",
+      "found": "2026-12-30",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "court",
+      "summary": "Supreme Court Broadens Video Privacy Law But Leaves Key Defenses Open",
+      "summaryBy": "source"
+    },
+    {
+      "id": "eefc21dc4295",
+      "track": "privacy",
+      "title": "Japan Draft Rules Would Bar School Staff From Entering Personal Data Into Some AI",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ2hjVG1jaHY5Ml9hYTFVR25CWVRuWWtNM1M3cEtxaVIwdktEbmJyeDRxWkhSOHo0a0VEWTlMc0xiMF9DczVWMkgwQ3M4SGtmVFZsYkl1empUUk5GUFc4V0dXa3NyVVhKQ2hvbjl5T0JpS1NUMWtYMGdQUnplaTNJZktITUFQcDdVUnl3V0F0UFhZZElzcHY1eDJVRGw1b1k1a19haVJJbWZvUFNJWEs3bl9acWdwdw?oc=5",
+      "source": "About Chromebooks",
+      "sourceType": "news",
+      "published": "2026-12-29",
+      "found": "2026-12-30",
+      "region": "asia",
+      "jurisdiction": "Japan",
+      "kind": "regulation",
+      "summary": "Japan Draft Rules Would Bar School Staff From Entering Personal Data Into Some AI",
+      "summaryBy": "source"
+    },
     {
       "id": "316a5fcd856a",
       "track": "privacy",
@@ -390,6 +465,21 @@
       "jurisdiction": "South Korea",
       "kind": "regulation",
       "summary": "South Korea Sets Rules for AI Agents Handling Personal Data on Users’ Behalf",
+      "summaryBy": "source"
+    },
+    {
+      "id": "f0ff9a4c07b4",
+      "track": "privacy",
+      "title": "Mexico's 2025 Privacy Law: Rules for Phone Collection at Checkout",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWtMWV8wSmFxYnVJdmYzM2RFeUF4c0M5eEY5Qk05SnpSV045aU1yTFJHcWNwcWNtYUJnbENmZkF3Y2VEb3ZubTZZWHI1ZmszRmJ4OGRmbU5FNHJPR3A3UXlHdW4xd2ZqTy1RajFOanNaSFd3a2J5bUpjeWx3aDZnZHI4eHpwcHBuZ0c5SEE1MDNGSk9LU3k1a1FqNy1DWGI2?oc=5",
+      "source": "Mexico Business News",
+      "sourceType": "news",
+      "published": "2026-12-28",
+      "found": "2026-12-30",
+      "region": "us",
+      "jurisdiction": "United States",
+      "kind": "legislation",
+      "summary": "Mexico's 2025 Privacy Law: Rules for Phone Collection at Checkout",
       "summaryBy": "source"
     },
     {
@@ -6150,96 +6240,6 @@
       "jurisdiction": "European Union",
       "kind": "enforcement",
       "summary": "Maldives bill sets MVR 10 million cap on data protection fines",
-      "summaryBy": "source"
-    },
-    {
-      "id": "74f9c4eef336",
-      "track": "privacy",
-      "title": "High Court questions ODPC's authority to award compensation for data privacy violations",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BdEFxbnZJbEdHZXlZQzRodkFKMFNRUUNDQTNFdnNrVnVWUWM2VlJtOUdwdVBFM3ZZc3lFR09vZEhnLW93b2lOankzT1hoQ3NxLUtIZUJNMG11cjZRT3l0YTNRQTlkOThqUmlGdTI4NDc?oc=5",
-      "source": "TechTrendsKE",
-      "sourceType": "news",
-      "published": "2026-11-15",
-      "found": "2026-11-16",
-      "region": "eu",
-      "jurisdiction": "European Union",
-      "kind": "court",
-      "summary": "High Court questions ODPC's authority to award compensation for data privacy violations",
-      "summaryBy": "source"
-    },
-    {
-      "id": "a7b8c514e708",
-      "track": "privacy",
-      "title": "Facebook: Data Protection Authority fines Meta €805 million. The company says: ‘We will appeal’",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM25DT2UyLWU1ZkIyV29kemJhaFhCWHB0UHJtemduUFFobVpWYVd4bHpPdmxDYjNrOFBaMVk3djlUdkozbkZydzR2bTVoMzlxVlcyTGNYX1VjaERPeFFMbzAzZ1FULWhOQUVZejJOVFpaalB0ZVFzN1hfalB3WGVtX2FQclFkYWxfWjM1OXJkRm5tZ1pNMm9qZ2w0ckRERzg?oc=5",
-      "source": "Il Sole 24 ORE",
-      "sourceType": "news",
-      "published": "2026-11-14",
-      "found": "2026-11-15",
-      "region": "eu",
-      "jurisdiction": "European Union",
-      "kind": "enforcement",
-      "summary": "Facebook: Data Protection Authority fines Meta €805 million. The company says: ‘We will appeal’",
-      "summaryBy": "source"
-    },
-    {
-      "id": "999487c6e728",
-      "track": "privacy",
-      "title": "Italy hits Meta with €805m fine over privacy law violation",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd3luSjI1NXRuVzIzTmJRcEJLVElQZlE1NG8tMEg5WDFoU2NvUktYV0J5NTQ2Zk9KQ2JEUjRIS3BlX0pORGZOZzRvVkkxTC14LUN4ZGNldWRmSF9JblJYRl9JTFFram9IUlU2SDdLWnZoTUs4cG9mdlU4N1NuWDVUVzBLeDZOSmNlcVRGVThTdHA2QUxiVVE?oc=5",
-      "source": "POLITICO.eu",
-      "sourceType": "news",
-      "published": "2026-11-14",
-      "found": "2026-11-15",
-      "region": "eu",
-      "jurisdiction": "Italy",
-      "kind": "enforcement",
-      "summary": "Italy hits Meta with €805m fine over privacy law violation",
-      "summaryBy": "source"
-    },
-    {
-      "id": "d1ab25a80ff3",
-      "track": "privacy",
-      "title": "Digital Personal Data Protection Act, 2023 (DPDP Act): Your Data, Your Privacy — Or The State’s Surveillance?",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN0xHUGVxTWRBZEVkbTZGdUR5ampHNS1idFcxVG5iekQxWldLQzByUndFTWQ0Q3lpcUx5bTFzWGI5WHllelkwVFVETy1IcXJDZmw5TEhkUENPcUlJRGh6d3puZlViUlZKVERuVU45enhadFcwbGZXTDM3NGN3MFM3c3hXMVUzYjRGNzFxYkY3VzREdlFYcmc3OEstUkg4al9sMFdCSG9HVVlvbVprZHd3aUFkQTNKaEh2d2FidmpScUFRVFQ5eF9FLVhMM3Y3TDVBWWpoNQ?oc=5",
-      "source": "Kashmir Reader",
-      "sourceType": "news",
-      "published": "2026-11-14",
-      "found": "2026-11-15",
-      "region": "asia",
-      "jurisdiction": "India",
-      "kind": "legislation",
-      "summary": "Digital Personal Data Protection Act, 2023 (DPDP Act): Your Data, Your Privacy — Or The State’s Surveillance?",
-      "summaryBy": "source"
-    },
-    {
-      "id": "00ae48a22033",
-      "track": "privacy",
-      "title": "Ireland’s watchdog fines Tinder parent for user data breach",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUHp6WjJHTEtWQzRwTGNlT0pfaHNhdEVDNGlFdFpELXdoUF9BZFFudFlIdmp1LXZhVkJJbjBSVE9JcVVINjlTLVF3T0Q0aFAxV25RUjFsRmI1aVhoUmJDSlFMY1NpNkhSS2gwTXZsZktSWFQxZkctaFdUWXRua0JCUXVDVTR0ZUk0SzVFSDdienNsQXM4SW14Um5fLVFwdDVncU5Id0M0d3A?oc=5",
-      "source": "Big News Network.com",
-      "sourceType": "news",
-      "published": "2026-11-14",
-      "found": "2026-11-15",
-      "region": "eu",
-      "jurisdiction": "Ireland",
-      "kind": "enforcement",
-      "summary": "Ireland’s watchdog fines Tinder parent for user data breach",
-      "summaryBy": "source"
-    },
-    {
-      "id": "d975f92cb402",
-      "track": "privacy",
-      "title": "Who are Consent Managers? Centre opens registration portal under India’s new Data Protection Law",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTVlFUjNVdWdOc2k2b1JOWGZGWmN0Y1ZTMVVHbzhZZURrRVF6R1VfSkNBTnVsbEpPNzVIWnRNcEtqSjRGRGJodC1fb0Y2ai0xRmhfQ1hwejE4ZW90WGFDc1paZS1razRyU01xQ3lELXdCVkVaRmREbnRiTU52VlZJX1ZNQk5tYzBUX2NuYmpEZWFxX2dwbnhUWWw5VEMwdTB4YkhTRGN2WHJqTkRLSkN0al9WQlJnSEJSQkJEY0lGRkhEV2dDQkZZYTlLczViMlFubHNPbkh2LVA3UE13bVhvQ1VYRjlzdlNwQkphSkc2MWxuN09PeGc?oc=5",
-      "source": "Babushahi.com",
-      "sourceType": "news",
-      "published": "2026-11-14",
-      "found": "2026-11-15",
-      "region": "asia",
-      "jurisdiction": "India",
-      "kind": "legislation",
-      "summary": "Who are Consent Managers? Centre opens registration portal under India’s new Data Protection Law",
       "summaryBy": "source"
     }
   ]
